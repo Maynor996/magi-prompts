@@ -421,6 +421,8 @@ def render_readme(meta: dict, sources_status: list[dict]) -> str:
         "",
         "> 自动聚合 GitHub 上精选的 Sand.ai **MAGI-2** / **MAGI-2.5** 视频生成提示词仓库，每日同步更新、统一格式、去重索引。",
         "",
+        "🔗 **相关站点：** [https://norcanvas.com/](https://norcanvas.com/)",
+        "",
         f"🕒 **最近更新：** `{meta['generated_at']}` (UTC) · ⏱️ 每日自动更新（北京时间 06:00）",
         "",
         "## 📊 统计",
