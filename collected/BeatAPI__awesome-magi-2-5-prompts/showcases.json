@@ -1,0 +1,77 @@
+[
+  {
+    "specs": "10s · 1080p · 16:9",
+    "clips": [
+      {
+        "src": "https://cdn.beatapi.io/model-pages/af07f3496ae2d840ced4f6adcf30be0e0a5ff0d25d30d6c93fef827519e644b3.webm",
+        "poster": "https://cdn.beatapi.io/model-pages/27430d5cf3e3dc690f318c27fa165d428db03197718b12cb63e0c6ad4e08b213.webp"
+      }
+    ],
+    "en": {
+      "title": "Kyoto rainy coffee bar: close-up acting and synced dialogue",
+      "alt": "Original 10-second 1080p MAGI-2.5 clip of a Kyoto coffee bar pour-over cutting to a woman speaking at the counter",
+      "notes": "Follow three timed beats across 10 seconds: 0–4s holds the copper kettle pour-over steam and steady drip foley, 4–7s pushes cleanly onto the guest lifting her cup, and 7–10s locks lip-sync on the spoken English line while soft rain continues on the window glass.",
+      "use_case": "Useful for short-drama dialogue takes, café or beverage spots, and close-up acting tests where voice pacing and ambient sound need to stay in lockstep.",
+      "prompt": "Cinematic 35mm film, 16:9, warm tungsten interior of a quiet late-night Kyoto kissaten coffee bar while soft rain streaks down the dark wooden window behind the counter. 0-4s: Medium close-up of a calm Japanese barista in a dark linen apron pouring a thin, steady stream of hot water from a gooseneck copper kettle into a ceramic pour-over dripper; wisps of steam rise cleanly into the amber pendant light. 4-7s: Gentle slow push-in toward a young woman in a camel wool coat seated at the varnished walnut counter as she lifts the warm stoneware cup, inhales the aroma, and glances slightly off-camera with a quiet, knowing smile. 7-10s: Intimate close-up as she speaks softly in clear, natural English: \"Every time it rains in this city, time slows down.\" Audio: gentle rainfall tapping on glass, crisp trickle of pour-over coffee, soft ceramic clink on wood, quiet warm jazz vinyl crackle in the far background, and natural close-mic voice with accurate lip-sync. Natural skin texture, subtle film grain, shallow depth of field, zero text or watermarks."
+    },
+    "zh": {
+      "title": "京都雨夜手冲咖啡馆：近景演技与自然口型对白",
+      "alt": "MAGI-2.5 生成的 10 秒 1080p 原创视频：京都咖啡馆手冲切至吧台女性说台词",
+      "notes": "按三段节奏细看 10 秒成片：0–4 秒铜壶注水蒸汽与水流声稳定输出，4–7 秒镜头慢推到客人端杯轻笑，7–10 秒特写说英语台词时口型贴合，窗外细雨与杯盘轻碰声始终连贯。",
+      "use_case": "适合短剧对白特写、饮品或生活方式广告，以及需要验证人声口型与环境音效同步精度的镜头。",
+      "prompt": "电影感 35mm 胶片，16:9，深夜安静的京都咖啡馆温暖钨丝灯室内，细雨沿着吧台后的深色木窗滑落。0-4秒：中近景，穿着深色亚麻围裙的日本咖啡师神态平静，用细嘴铜壶向陶瓷手冲滤杯注入细长稳定的热水，白色蒸汽在琥珀色吊灯下清晰升腾。4-7秒：镜头轻缓推进至坐在深色核桃木吧台前的年轻女性，她身穿驼色羊毛大衣，端起温热的粗陶杯轻嗅香气，目光微偏出画外并露出克制的微笑。7-10秒：近距离特写，她用清晰自然的英语轻声说道：“Every time it rains in this city, time slows down.” 音频：窗玻璃上的轻柔雨滴声、清脆的手冲水流声、瓷杯轻放木台的微响、远处柔和的黑胶爵士底噪，以及贴近麦克风的自然人声与准确口型。自然肤质、细腻胶片颗粒、浅景深，无任何文字或水印。"
+    }
+  },
+  {
+    "specs": "10s · 1080p · 16:9",
+    "clips": [
+      {
+        "src": "https://cdn.beatapi.io/model-pages/d4c7d5df761ae266a33e4801eee87386798a58c5e24ecde94f0374b4eaccfec7.webm",
+        "poster": "https://cdn.beatapi.io/model-pages/1acf5c6b0dded8c901d8ffdaa2f56b619b1123d3fe9452f98015a12c4349b94e.webp"
+      }
+    ],
+    "en": {
+      "title": "Swiss alpine dawn train: interior-to-aerial cut and sound shift",
+      "alt": "Original 10-second 1080p MAGI-2.5 clip moving from a sunlit alpine train cabin to an aerial viaduct tracking shot",
+      "notes": "Watch the 5-second cut boundary. The opening half tracks along brass racks and a vibrating porcelain teacup with tight cabin rail clack; the second half cuts straight to an exterior side-tracking aerial over a stone viaduct while the mix opens into mountain wind and river noise.",
+      "use_case": "Built for travel promos, establishing-to-interior storyboards, and timed audio-transition checks across two distinct camera setups in one generation.",
+      "prompt": "Cinematic anamorphic 16:9 film shot at golden dawn inside a vintage wood-paneled Swiss alpine train carriage moving smoothly through snow-dusted pine valleys. 0-5s: Steady tracking shot along the polished brass luggage rack and wide frosted window; warm sunrise light cuts diagonally across red velvet seats and a steaming porcelain teacup resting on a linen table, gently vibrating with the train rhythm while sunlit mountain peaks glide past outside. 5-10s: Clean cut to a wide exterior aerial side-tracking shot keeping pace beside the deep crimson train crossing a stone viaduct arch above a misty turquoise river valley, pale morning fog drifting through tall evergreens as golden sun flares across the carriage windows. Audio: rhythmic steel-on-rail clack, gentle cabin hum, delicate spoon vibration against porcelain, then crisp open-air alpine wind and distant rushing river after the cut. Natural colors, crisp 1080p film detail, no text or overlays."
+    },
+    "zh": {
+      "title": "阿尔卑斯清晨列车：车厢内至航拍石拱桥切镜与音场切换",
+      "alt": "MAGI-2.5 生成的 10 秒 1080p 原创视频：复古列车晨光车厢切至航拍红车过石拱桥",
+      "notes": "重点看第 5 秒的切镜点。前半段沿黄铜行李架与冒热气的瓷茶杯平稳推进，车厢内铁轨节奏和汤匙轻颤清晰。第 5 秒干脆切到车外航拍跟拍红车驶过石拱桥，音场同步切换为开阔山风与河谷水声。",
+      "use_case": "适合文旅宣传片、内景切外景双镜头分镜，以及检验单次生成中画面硬切与声场切换是否对齐。",
+      "prompt": "电影感宽银幕 16:9，金色破晓时分，一列复古木饰面瑞士阿尔卑斯列车平稳驶过积雪松林山谷。0-5秒：镜头沿抛光黄铜行李架与宽大微霜车窗平稳跟移，温暖的晨光斜切过红色丝绒座椅和亚麻桌布上冒着热气的瓷茶杯，茶杯随列车节奏微微震动，窗外阳光照耀的雪峰缓缓掠过。5-10秒：干脆切至车外宽景航拍侧跟镜头，与深红色列车并速掠过雾气缭绕的碧绿河谷石拱桥，淡金色晨雾在高大常青树间浮动，朝阳在车窗上拉出自然光晕。音频：有节奏的车轮撞轨声、柔和车厢低鸣、汤匙轻碰瓷杯的细微震颤，切镜后立刻转为清冽的高山风声与远处奔流河水声。自然色彩、清晰 1080p 胶片质感，无文字或贴片。"
+    }
+  },
+  {
+    "specs": "30s · 1080p · @video1",
+    "clips": [
+      {
+        "src": "https://cdn.beatapi.io/blog/what-is-magi-2-5/demo-archer-anime.webm",
+        "poster": "https://cdn.beatapi.io/blog/what-is-magi-2-5/demo-archer-anime-poster.webp"
+      },
+      {
+        "src": "https://cdn.beatapi.io/blog/what-is-magi-2-5/demo-archer-magi.webm",
+        "poster": "https://cdn.beatapi.io/blog/what-is-magi-2-5/demo-archer-magi-poster.webp"
+      }
+    ],
+    "en": {
+      "title": "30-second anime clip remade as live-action footage",
+      "input_alt": "Original 30-second anime source clip passed into MAGI-2.5 as @Video 1",
+      "output_alt": "MAGI-2.5 30-second live-action remake preserving framing, blocking, and cut timing",
+      "notes": "Play both clips side by side to check how @Video 1 carries shot order, character stance, red scarf movement, and split-screen cut points from 2D animation into wet concrete, overcast daylight, and real fabric without redrawing the edit.",
+      "use_case": "Practical for turning anime animatics, 3D previs blockouts, or existing ad footage into live-action pitch reels and seasonal refreshes via reference_videos.",
+      "prompt": "Remake @Video 1 as live-action footage. Keep the order of shots, the framing, the staging and the timing of every action. The archer is a real young woman with a short silver bob, a black sleeveless top and a pale jacket. The creature is a real man with a red scarf, running on all fours, with too many teeth. The place is a real concrete pier under a heavy grey sky, wet from the sea. Overcast daylight, natural skin, real fabric, real water. No drawn lines, no cel shading, no speed lines, no text."
+    },
+    "zh": {
+      "title": "30 秒动漫片段改绘为实拍质感镜头",
+      "input_alt": "作为 @Video 1 传入 MAGI-2.5 的 30 秒原始动漫片段",
+      "output_alt": "MAGI-2.5 输出的 30 秒实拍改绘版本，保留原镜头顺序、走位与剪辑点",
+      "notes": "把左右两段视频并排播放，对照观察 @Video 1 如何把二维动画里的镜头顺序、弓箭手站姿、红围巾动态和分屏节奏直接迁移到湿润混凝土码头、阴天自然光和真实布料质感中，不用重新剪辑。",
+      "use_case": "适合通过 reference_videos 把动漫动态分镜、3D 灰模预演或现有广告素材直接改绘为实拍样片，或做换季换景改版。",
+      "prompt": "将 @Video 1 重制为实拍镜头。完整保留原有镜头顺序、景别构图、人物走位与每个动作的时间点。弓箭手是一位留着银色短波波头的真实年轻女性，身穿黑色无袖上衣与浅色外套。怪物是一名围着红围巾、四肢着地狂奔且牙齿密集的真实男子。场景为厚重阴云下被海风打湿的真实混凝土码头。阴天自然光、真实皮肤质感、真实织物与真实海水。不要线条描边、不要赛璐珞着色、不要速度线、不要任何文字。"
+    }
+  }
+]

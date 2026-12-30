@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-12-30 08:49:47",
+  "sources": [
+    {
+      "id": "sandai-official-skill",
+      "owner": "SandAI-org",
+      "repo": "magi-skills",
+      "model": "MAGI-2",
+      "label": "MAGI-2 Prompt Guide (官方 Skill 示例)",
+      "license": "Sand.ai 官方发布",
+      "url": "https://github.com/SandAI-org/magi-skills",
+      "files": 5,
+      "entries": 1,
+      "status": "ok"
+    },
+    {
+      "id": "caho1-cases",
+      "owner": "Caho1",
+      "repo": "magi-2-prompt-templates",
+      "model": "MAGI-2",
+      "label": "MAGI 2 Prompts & Real Cases",
+      "license": "MIT (仓库代码/文档); 案例提示词版权归原作者",
+      "url": "https://github.com/Caho1/magi-2-prompt-templates",
+      "files": 1,
+      "entries": 115,
+      "status": "ok"
+    },
+    {
+      "id": "caho1-templates",
+      "owner": "Caho1",
+      "repo": "magi-2-prompt-templates",
+      "model": "MAGI-2",
+      "label": "MAGI 2 Starter Templates",
+      "license": "MIT (仓库代码/文档); 模板提示词版权归原作者",
+      "url": "https://github.com/Caho1/magi-2-prompt-templates",
+      "files": 1,
+      "entries": 26,
+      "status": "ok"
+    },
+    {
+      "id": "beatapi-magi2",
+      "owner": "BeatAPI",
+      "repo": "awesome-magi-2-prompts",
+      "model": "MAGI-2",
+      "label": "Awesome MAGI-2 Prompts",
+      "license": "详见源仓库 LICENSE.md; 提示词版权归原作者",
+      "url": "https://github.com/BeatAPI/awesome-magi-2-prompts",
+      "files": 1,
+      "entries": 100,
+      "status": "ok"
+    },
+    {
+      "id": "raphael-magi2",
+      "owner": "RaphaelAI-OpenLab",
+      "repo": "awesome-magi-2-prompts",
+      "model": "MAGI-2",
+      "label": "MAGI-2 提示词大全",
+      "license": "MIT (仓库代码/模板); 第三方提示词归原作者",
+      "url": "https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts",
+      "files": 1,
+      "entries": 254,
+      "status": "ok"
+    },
+    {
+      "id": "magi2-ai-guides",
+      "owner": "magi-2-ai",
+      "repo": "awesome-magi-2",
+      "model": "MAGI-2",
+      "label": "Awesome MAGI-2 (6-field templates & directing guide)",
+      "license": "详见源仓库 LICENSE; 第三方社区资源",
+      "url": "https://github.com/magi-2-ai/awesome-magi-2",
+      "files": 2,
+      "entries": 2,
+      "status": "ok"
+    },
+    {
+      "id": "cheercheung-2.5",
+      "owner": "cheercheung",
+      "repo": "awesome-magi-2.5-use-cases-and-prompts",
+      "model": "MAGI-2.5",
+      "label": "Awesome MAGI-2.5 Use Cases and Prompts",
+      "license": "详见源仓库 LICENSE; 提示词归原作者",
+      "url": "https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts",
+      "files": 680,
+      "entries": 30,
+      "status": "ok"
+    },
+    {
+      "id": "beatapi-2.5",
+      "owner": "BeatAPI",
+      "repo": "awesome-magi-2-5-prompts",
+      "model": "MAGI-2.5",
+      "label": "MAGI-2.5 Video Examples and Prompts",
+      "license": "详见源仓库; 提示词归原作者",
+      "url": "https://github.com/BeatAPI/awesome-magi-2-5-prompts",
+      "files": 1,
+      "entries": 6,
+      "status": "ok"
+    },
+    {
+      "id": "freebeatfit-2.5",
+      "owner": "freebeatfit",
+      "repo": "awesome-magi-2-5-prompts",
+      "model": "MAGI-2.5",
+      "label": "Awesome MAGI-2.5 Prompts (52)",
+      "license": "MIT; 提示词归原作者",
+      "url": "https://github.com/freebeatfit/awesome-magi-2-5-prompts",
+      "files": 1,
+      "entries": 52,
+      "status": "ok"
+    },
+    {
+      "id": "freebeatfit-2.5-guides",
+      "owner": "freebeatfit",
+      "repo": "awesome-magi-2-5-prompts",
+      "model": "MAGI-2.5",
+      "label": "Awesome MAGI-2.5 Prompts (分类模板)",
+      "license": "MIT; 提示词归原作者",
+      "url": "https://github.com/freebeatfit/awesome-magi-2-5-prompts",
+      "files": 10,
+      "entries": 10,
+      "status": "ok"
+    },
+    {
+      "id": "moonxw-2.5",
+      "owner": "MoonXW",
+      "repo": "magi-2.5",
+      "model": "MAGI-2.5",
+      "label": "MAGI-2.5 Prompt Playbook",
+      "license": "详见源仓库 LICENSE",
+      "url": "https://github.com/MoonXW/magi-2.5",
+      "files": 3,
+      "entries": 3,
+      "status": "ok"
+    }
+  ]
+}

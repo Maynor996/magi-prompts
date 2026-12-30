@@ -1,0 +1,641 @@
+#!/usr/bin/env python3
+"""Aggregate MAGI-2 / MAGI-2.5 prompts from curated GitHub repositories.
+
+Zero third-party dependencies (Python 3.9+ standard library only).
+Reads sources.json, mirrors source files into collected/, normalizes prompt
+entries into data/prompts.json, and regenerates README.md + catalog/*.md.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCES_FILE = ROOT / "sources.json"
+COLLECTED_DIR = ROOT / "collected"
+DATA_DIR = ROOT / "data"
+CATALOG_DIR = ROOT / "catalog"
+
+TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
+API_BASE = "https://api.github.com"
+RAW_BASE = "https://raw.githubusercontent.com"
+SHA_FILE = DATA_DIR / "source-sha.json"
+
+MAX_WORKERS = 3
+TIMEOUT = 15
+RETRIES = 2
+
+ARGS = argparse.Namespace(offline_cache=False)
+SHA_CACHE: dict[str, dict[str, str]] = {}
+TREE_CACHE: dict[str, dict[str, str]] = {}
+
+
+def log(msg: str) -> None:
+    print(f"[aggregate] {msg}", flush=True)
+
+
+def http_get(url: str, *, api: bool = False, binary: bool = False):
+    headers = {
+        "User-Agent": "awesome-magi-prompts-aggregator/1.0",
+        "Accept": "application/vnd.github+json" if api else "*/*",
+    }
+    if api and TOKEN:
+        headers["Authorization"] = f"Bearer {TOKEN}"
+    last_err = None
+    for attempt in range(1, RETRIES + 1):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                raw = resp.read()
+                return raw if binary else raw.decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as exc:
+            last_err = exc
+            if exc.code in (403, 429) and api:
+                log(f"API rate limited on {url}; retry {attempt}/{RETRIES}")
+                time.sleep(2 * attempt)
+                continue
+            if exc.code == 404:
+                raise
+            log(f"HTTP {exc.code} on {url}; retry {attempt}/{RETRIES}")
+            time.sleep(1.5 * attempt)
+        except Exception as exc:  # noqa: BLE001
+            last_err = exc
+            log(f"Request failed ({exc}) on {url}; retry {attempt}/{RETRIES}")
+            time.sleep(1.5 * attempt)
+    raise RuntimeError(f"Failed to fetch {url}: {last_err}")
+
+
+def gh_api(path: str):
+    return json.loads(http_get(API_BASE + path, api=True))
+
+
+def write_if_changed(rel_path: str, content: str) -> Path:
+    target = COLLECTED_DIR / rel_path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if target.exists() and target.read_text(encoding="utf-8", errors="replace") == content:
+        return target
+    target.write_text(content, encoding="utf-8")
+    return target
+
+
+def raw_url(src: dict, file_path: str) -> str:
+    return f"{RAW_BASE}/{src['owner']}/{src['repo']}/{src['branch']}/{file_path}"
+
+
+def blob_url(src: dict, file_path: str) -> str:
+    return f"https://github.com/{src['owner']}/{src['repo']}/blob/{src['branch']}/{urllib.parse.quote(file_path)}"
+
+
+def source_home(src: dict) -> str:
+    return f"https://github.com/{src['owner']}/{src['repo']}"
+
+
+def tree_sha_map(src: dict) -> dict[str, str]:
+    """Fetch blob SHA map for one repository (one API call)."""
+    key = f"{src['owner']}/{src['repo']}@{src['branch']}"
+    if key in TREE_CACHE:
+        return TREE_CACHE[key]
+    try:
+        tree = gh_api(
+            f"/repos/{src['owner']}/{src['repo']}/git/trees/"
+            f"{urllib.parse.quote(src['branch'])}?recursive=1"
+        )
+        if tree.get("truncated"):
+            log(f" WARNING: git tree truncated for {key}")
+        result = {item["path"]: item.get("sha", "") for item in tree.get("tree", []) if item.get("type") == "blob"}
+    except Exception as exc:  # noqa: BLE001
+        log(f" tree SHA API failed for {key}: {exc}")
+        result = {}
+    TREE_CACHE[key] = result
+    return result
+
+
+def list_files(src: dict) -> list[tuple[str, str]]:
+    """Return (path, blob_sha) pairs for files to mirror from a source."""
+    prefix = src["path"].rstrip("/")
+    suffix = src.get("suffix", "")
+    max_files = int(src.get("max_files", 300))
+    sha_map = tree_sha_map(src)
+
+    # Some repositories publish a machine-readable index of the exact files to fetch.
+    if src.get("path_from_json"):
+        index = json.loads(http_get(raw_url(src, src["path_from_json"])))
+        template = src.get("path_template", "{slug}.md")
+        cases = index.get("cases", index) if isinstance(index, dict) else index
+        candidates = [template.format(**item) for item in cases if isinstance(item, dict) and "{slug}" in template]
+        candidates = sorted(set(candidates))
+        if len(candidates) > max_files:
+            candidates = candidates[:max_files]
+        if src.get("extra_files"):
+            candidates = sorted(set(candidates) | set(src["extra_files"]))
+        return [(p, sha_map.get(p, "")) for p in candidates]
+
+    if not src.get("recursive", False):
+        candidates = [prefix]
+    else:
+        candidates = [
+            p for p, sha in sha_map.items()
+            if p.startswith(prefix + "/") and p.endswith(suffix)
+        ]
+        if not candidates:
+            log(f" tree API unavailable for {src['id']}, falling back to contents API")
+            contents = gh_api(
+                f"/repos/{src['owner']}/{src['repo']}/contents/"
+                f"{urllib.parse.quote(prefix)}?ref={urllib.parse.quote(src['branch'])}"
+            )
+            candidates = [
+                item["path"] for item in contents
+                if item.get("type") == "file" and item["path"].endswith(suffix)
+            ]
+
+    candidates = sorted(candidates)
+    if len(candidates) > max_files:
+        log(f" {src['id']}: {len(candidates)} files found, capping at {max_files}")
+        candidates = candidates[:max_files]
+    return [(p, sha_map.get(p, "")) for p in candidates]
+
+
+def pick(data, *keys, default=""):
+    for key in keys:
+        if isinstance(data, dict) and data.get(key) not in (None, ""):
+            return data[key]
+    return default
+
+
+def local_text(value, lang: str = "en") -> str:
+    if isinstance(value, str):
+        return value.strip()
+    if not isinstance(value, dict):
+        return ""
+    for key in (lang, "en", "zh-CN", "zh", "zh-TW", "ja"):
+        if isinstance(value.get(key), str) and value[key].strip():
+            return value[key].strip()
+    for val in value.values():
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    return ""
+
+
+def normalize_prompt(text: str) -> str:
+    return re.sub(r"\s+", " ", text or "").strip().lower()
+
+
+def prompt_hash(text: str) -> str:
+    return hashlib.sha256(normalize_prompt(text).encode("utf-8")).hexdigest()[:16]
+
+
+def make_entry(src: dict, *, title: str, prompt: str, category: str = "",
+               language: str = "", author: str = "", original_url: str = "",
+               file_path: str = "", extra_tags: list | None = None) -> dict | None:
+    prompt = (prompt or "").strip()
+    if len(prompt) < 20:
+        return None
+    title = (title or "").strip() or Path(file_path).stem.replace("-", " ").replace("_", " ").title()
+    return {
+        "id": f"{src['id']}:{prompt_hash(prompt)}",
+        "model": src["model"],
+        "kind": src.get("kind", "case"),
+        "source_id": src["id"],
+        "source_repo": f"{src['owner']}/{src['repo']}",
+        "source_url": blob_url(src, file_path) if file_path else source_home(src),
+        "original_url": original_url,
+        "title": title,
+        "category": (category or "uncategorized").strip(),
+        "language": language or "",
+        "author": author or "",
+        "tags": extra_tags or [],
+        "prompt": prompt,
+        "prompt_hash": prompt_hash(prompt),
+        "also_in": [],
+    }
+
+
+def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
+    data = json.loads(text)
+    fmt = src["format"]
+    entries = []
+
+    if fmt == "caho1_cases":
+        items = data.get("cases", []) if isinstance(data, dict) else data
+        for item in items:
+            post_id = item.get("source_post_id")
+            entries.append(make_entry(
+                src,
+                title=local_text({"en": item.get("title_en"), "zh": item.get("title_zh")})
+                or pick(item, "title", "title_en", "title_zh"),
+                prompt=pick(item, "prompt", "structured_prompt"),
+                category=pick(item, "category"),
+                language=pick(item, "language"),
+                author=pick(item, "author", "creator"),
+                original_url=f"https://x.com/i/status/{post_id}" if post_id else "",
+                file_path=file_path,
+            ))
+    elif fmt == "caho1_templates":
+        items = data.get("templates", []) if isinstance(data, dict) else data
+        for item in items:
+            entries.append(make_entry(
+                src,
+                title=pick(item, "title"),
+                prompt=pick(item, "prompt", "structured_prompt"),
+                category=pick(item, "category"),
+                language=pick(item, "language"),
+                file_path=file_path,
+                extra_tags=[item.get("mode")] if item.get("mode") else [],
+            ))
+    elif fmt == "beatapi_videos":
+        items = data if isinstance(data, list) else data.get("videos", [])
+        for item in items:
+            title = local_text(item.get("title")) or pick(item, "slug")
+            desc = local_text(item.get("description"))
+            author = ""
+            m = re.search(r"@([A-Za-z0-9_]+)", desc)
+            if m:
+                author = "@" + m.group(1)
+            entries.append(make_entry(
+                src,
+                title=title,
+                prompt=pick(item, "prompt", "full_prompt"),
+                category=pick(item, "category", "categoryLabel"),
+                language="en",
+                author=author,
+                original_url=pick(item, "post_url", "source_url", "video_url"),
+                file_path=file_path,
+                extra_tags=[t for t in (item.get("duration"), item.get("aspectRatio")) if t],
+            ))
+    elif fmt == "raphael_prompts":
+        items = data if isinstance(data, list) else data.get("prompts", [])
+        for item in items:
+            entries.append(make_entry(
+                src,
+                title=local_text(item.get("title")),
+                prompt=pick(item, "structured_prompt", "short_prompt", "prompt"),
+                category=pick(item, "category"),
+                language=pick(item, "prompt_language"),
+                original_url=pick(item, "source_url", "video_url", "post_url"),
+                file_path=file_path,
+                extra_tags=item.get("tags", []) if isinstance(item.get("tags"), list) else [],
+            ))
+    elif fmt == "beatapi25_showcases":
+        items = data if isinstance(data, list) else data.get("showcases", [])
+        for item in items:
+            for lang in ("en", "zh"):
+                block = item.get(lang)
+                if not isinstance(block, dict) or not block.get("prompt"):
+                    continue
+                entries.append(make_entry(
+                    src,
+                    title=block.get("title", ""),
+                    prompt=block.get("prompt", ""),
+                    category="example",
+                    language="zh" if lang == "zh" else "en",
+                    file_path=file_path,
+                    extra_tags=[item.get("specs")] if item.get("specs") else [],
+                ))
+    elif fmt == "freebeatfit_prompts":
+        items = data if isinstance(data, list) else data.get("prompts", [])
+        for item in items:
+            entries.append(make_entry(
+                src,
+                title=pick(item, "title"),
+                prompt=pick(item, "prompt"),
+                category=pick(item, "category"),
+                language=pick(item, "language"),
+                author=pick(item, "creator"),
+                original_url=pick(item, "post_url", "source_url"),
+                file_path=file_path,
+            ))
+    return [e for e in entries if e]
+
+
+def parse_markdown_entries(src: dict, text: str, file_path: str) -> list[dict]:
+    title = ""
+    for line in text.splitlines():
+        m = re.match(r"^#\s+(.+?)\s*$", line)
+        if m:
+            title = m.group(1).strip()
+            break
+    category = ""
+    m = re.search(r"\*\*Category:\*\*\s*(.+)", text)
+    if m:
+        category = m.group(1).strip()
+    author = ""
+    m = re.search(r"\*\*(?:Posting account|Creator|Author):\*\*\s*\[@?([^\]]+)\]", text)
+    if m:
+        author = "@" + m.group(1).strip()
+    else:
+        m = re.search(r"\*\*(?:Posting account|Creator|Author):\*\*\s*(.+)", text)
+        if m:
+            author = m.group(1).strip()
+    original_url = ""
+    for label in ("Original source", "Watch full video", "Source", "Post"):
+        m = re.search(rf"\[{label}\]\((https?://[^)]+)\)", text)
+        if m:
+            original_url = m.group(1)
+            break
+
+    prompt = ""
+    idx = text.find("## Prompt")
+    if idx >= 0:
+        tail = text[idx:]
+        blocks = re.findall(r"```[^\n]*\n(.*?)\n```", tail, re.S)
+        if blocks:
+            prompt = blocks[0].strip()
+        else:
+            section = re.split(r"\n##\s+", tail, maxsplit=1)[0]
+            section = re.sub(r"^##\s*Prompt\s*\n", "", section).strip()
+            if len(section) >= 20:
+                prompt = section
+    if not prompt:
+        blocks = re.findall(r"```[^\n]*\n(.*?)\n```", text, re.S)
+        if blocks:
+            prompt = blocks[0].strip()
+
+    entry = make_entry(
+        src,
+        title=title,
+        prompt=prompt,
+        category=category or src.get("kind", "guide"),
+        language="en" if re.search(r"[A-Za-z]{4}", prompt[:200]) else "zh",
+        author=author,
+        original_url=original_url,
+        file_path=file_path,
+    )
+    return [entry] if entry else []
+
+
+def fetch_source_files(src: dict) -> list[tuple[str, str]]:
+    items = list_files(src)
+    rel_root = f"{src['owner']}__{src['repo']}"
+    src_shas = SHA_CACHE.setdefault(src["id"], {})
+    tasks = []
+
+    def work(item: tuple[str, str]):
+        file_path, sha = item
+        rel_path = f"{rel_root}/{file_path}"
+        cached = COLLECTED_DIR / rel_path
+        unchanged = bool(sha) and sha == src_shas.get(file_path) and cached.is_file()
+        if unchanged or (ARGS.offline_cache and cached.is_file()):
+            return file_path, sha, cached.read_text(encoding="utf-8", errors="replace")
+        content = http_get(raw_url(src, file_path))
+        write_if_changed(rel_path, content)
+        return file_path, sha, content
+
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+        futures = {pool.submit(work, item): item[0] for item in items}
+        for fut in as_completed(futures):
+            p = futures[fut]
+            try:
+                file_path, sha, content = fut.result()
+                tasks.append((file_path, content))
+                if sha:
+                    src_shas[file_path] = sha
+            except Exception as exc:  # noqa: BLE001
+                log(f" SKIP {src['id']}:{p} ({exc})")
+    tasks.sort(key=lambda x: x[0])
+    return tasks
+
+
+def esc(text: str) -> str:
+    return (text or "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def render_readme(meta: dict, sources_status: list[dict]) -> str:
+    by_model = meta["by_model"]
+    by_source = meta["by_source"]
+    by_category = meta["by_category"]
+    lines = [
+        "# Awesome MAGI-2 & MAGI-2.5 Prompts",
+        "",
+        "> 自动聚合 GitHub 上精选的 Sand.ai **MAGI-2** / **MAGI-2.5** 视频生成提示词仓库，每日同步更新、统一格式、去重索引。",
+        "",
+        f"🕒 **最近更新：** `{meta['generated_at']}` (UTC) · ⏱️ 每日自动更新（北京时间 06:00）",
+        "",
+        "## 📊 统计",
+        "",
+        "| 指标 | 数量 |",
+        "| --- | ---: |",
+        f"| 提示词总数（去重后） | **{meta['total']}** |",
+        f"| MAGI-2 | {by_model.get('MAGI-2', 0)} |",
+        f"| MAGI-2.5 | {by_model.get('MAGI-2.5', 0)} |",
+        f"| 合并重复条目 | {meta['duplicates_merged']} |",
+        f"| 聚合源数量 | {len(sources_status)} |",
+        "",
+        "## 📚 快速浏览",
+        "",
+        "- [MAGI-2 提示词目录](catalog/MAGI-2.md)",
+        "- [MAGI-2.5 提示词目录](catalog/MAGI-2.5.md)",
+        "- [结构化数据 data/prompts.json](data/prompts.json)（便于程序调用）",
+        "- [按模型拆分：MAGI-2](data/magi-2.json) · [MAGI-2.5](data/magi-2.5.json)",
+        "",
+        "## 🔗 聚合来源",
+        "",
+        "| 来源 | 模型 | 条目数 | 说明 |",
+        "| --- | --- | ---: | --- |",
+    ]
+    src_map = {s["id"]: s for s in sources_status}
+    for sid, count in sorted(by_source.items(), key=lambda kv: -kv[1]):
+        s = src_map.get(sid, {})
+        repo = s.get("repo", sid)
+        lines.append(
+            f"| [{repo}]({s.get('url', '')}) | {s.get('model', '')} | {count} | "
+            f"{esc(s.get('label', ''))} |"
+        )
+
+    lines += [
+        "",
+        "## 🏷️ 热门分类",
+        "",
+        "| 分类 | 数量 |",
+        "| --- | ---: |",
+    ]
+    for cat, count in Counter(by_category).most_common(20):
+        lines.append(f"| `{esc(cat)}` | {count} |")
+
+    lines += [
+        "",
+        "## ⚙️ 更新机制",
+        "",
+        "`.github/workflows/daily-update.yml` 每天定时执行 `scripts/aggregate.py`：",
+        "1. 按 `sources.json` 拉取上游提示词与模板文件，镜像保存到 `collected/`；",
+        "2. 解析为统一结构（标题 / 模型 / 分类 / 来源 / 作者 / 提示词正文）；",
+        "3. 按提示词内容哈希去重，保留优先级更高的来源，并记录重复来源；",
+        "4. 重新生成 `data/*.json`、`catalog/*.md` 与本 `README.md`，有变更则自动提交。",
+        "",
+        "也可以手动在 Actions 页面点击 **Run workflow** 立即同步。",
+        "",
+        "## 📄 版权与署名",
+        "",
+        "本仓库仅做**索引与整理**，不主张任何提示词的所有权。所有提示词版权归原作者及原仓库所有，",
+        "每条记录均保留源仓库链接与原帖链接；请遵守各上游仓库的 License 与署名要求。",
+        "本仓库自身的聚合脚本与文档采用 MIT License。",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def render_catalog(model: str, entries: list[dict]) -> str:
+    groups = defaultdict(list)
+    for e in entries:
+        groups[e["category"]].append(e)
+    lines = [
+        f"# {model} 提示词目录",
+        "",
+        f"> 共 **{len(entries)}** 条（去重后）· 按分类排列 · 点击「展开提示词」复制全文",
+        "",
+    ]
+    for cat in sorted(groups, key=lambda c: (-len(groups[c]), c)):
+        lines += [f"## {cat} ({len(groups[cat])})", ""]
+        for e in sorted(groups[cat], key=lambda x: x["title"].lower()):
+            meta = [f"来源：[{e['source_repo']}]({e['source_url']})"]
+            if e.get("original_url"):
+                meta.append(f"[原帖]({e['original_url']})")
+            if e.get("author"):
+                meta.append(f"作者：{esc(e['author'])}")
+            if e.get("language"):
+                meta.append(f"语言：{e['language']}")
+            if e.get("also_in"):
+                meta.append("另见于：" + ", ".join(e["also_in"]))
+            lines += [
+                f"### {e['title']}",
+                "",
+                " · ".join(meta),
+                "",
+                "<details>",
+                "<summary>展开提示词</summary>",
+                "",
+                "```text",
+                e["prompt"],
+                "```",
+                "",
+                "</details>",
+                "",
+            ]
+    return "\n".join(lines)
+
+
+def main() -> int:
+    global ARGS
+    parser = argparse.ArgumentParser(description="Aggregate MAGI-2 / MAGI-2.5 prompts")
+    parser.add_argument("--offline-cache", action="store_true",
+                        help="Reuse already mirrored files without re-downloading (local debugging only)")
+    ARGS = parser.parse_args()
+
+    if SHA_FILE.is_file():
+        try:
+            SHA_CACHE.update(json.loads(SHA_FILE.read_text(encoding="utf-8")))
+        except Exception as exc:  # noqa: BLE001
+            log(f"Could not read SHA cache: {exc}")
+
+    config = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
+    sources = sorted(config["sources"], key=lambda s: (s.get("priority", 99), s["id"]))
+    COLLECTED_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    CATALOG_DIR.mkdir(parents=True, exist_ok=True)
+
+    all_entries: list[dict] = []
+    sources_status: list[dict] = []
+
+    for src in sources:
+        log(f"Fetching {src['id']} ({src['owner']}/{src['repo']}:{src['path']}) ...")
+        try:
+            files = fetch_source_files(src)
+        except Exception as exc:  # noqa: BLE001
+            log(f" FAILED to fetch {src['id']}: {exc}")
+            sources_status.append({**src, "url": source_home(src), "files": 0, "entries": 0, "status": f"error: {exc}"})
+            continue
+
+        entries: list[dict] = []
+        for file_path, content in files:
+            try:
+                if src["format"] == "markdown_prompts":
+                    entries.extend(parse_markdown_entries(src, content, file_path))
+                else:
+                    entries.extend(parse_json_entries(src, content, file_path))
+            except Exception as exc:  # noqa: BLE001
+                log(f" PARSE ERROR {src['id']}:{file_path}: {exc}")
+        log(f" -> {len(files)} files, {len(entries)} entries")
+        all_entries.extend(entries)
+        sources_status.append({
+            "id": src["id"],
+            "owner": src["owner"],
+            "repo": src["repo"],
+            "model": src["model"],
+            "label": src["label"],
+            "license": src.get("license", ""),
+            "url": source_home(src),
+            "files": len(files),
+            "entries": len(entries),
+            "status": "ok",
+        })
+
+    # Deduplicate by normalized prompt hash, keeping highest-priority source
+    unique: dict[str, dict] = {}
+    duplicates_merged = 0
+    for entry in all_entries:
+        key = entry["prompt_hash"]
+        if key not in unique:
+            unique[key] = entry
+        else:
+            duplicates_merged += 1
+            also = unique[key]["also_in"]
+            label = f"{entry['source_repo']} ({entry['source_id']})"
+            if label not in also and label != unique[key]["source_repo"]:
+                also.append(label)
+
+    prompts = sorted(unique.values(), key=lambda e: (e["model"], e["category"], e["title"].lower()))
+    by_model = Counter(e["model"] for e in prompts)
+    by_source = Counter(e["source_id"] for e in prompts)
+    by_category = Counter(e["category"] for e in prompts)
+
+    meta = {
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
+        "total": len(prompts),
+        "raw_total": len(all_entries),
+        "duplicates_merged": duplicates_merged,
+        "by_model": dict(by_model),
+        "by_source": dict(by_source),
+        "by_category": dict(by_category.most_common()),
+        "sources": sources_status,
+    }
+
+    (DATA_DIR / "prompts.json").write_text(
+        json.dumps({**meta, "prompts": prompts}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    for model, filename in (("MAGI-2", "magi-2.json"), ("MAGI-2.5", "magi-2.5.json")):
+        subset = [e for e in prompts if e["model"] == model]
+        (DATA_DIR / filename).write_text(
+            json.dumps({"model": model, "generated_at": meta["generated_at"], "total": len(subset), "prompts": subset},
+                       ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+    (DATA_DIR / "sources-status.json").write_text(
+        json.dumps({"generated_at": meta["generated_at"], "sources": sources_status}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    if not ARGS.offline_cache:
+        SHA_FILE.write_text(json.dumps(SHA_CACHE, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (ROOT / "README.md").write_text(render_readme(meta, sources_status), encoding="utf-8")
+    for model in ("MAGI-2", "MAGI-2.5"):
+        subset = [e for e in prompts if e["model"] == model]
+        (CATALOG_DIR / f"{model}.md").write_text(render_catalog(model, subset), encoding="utf-8")
+
+    log(f"DONE: {len(prompts)} unique prompts ({duplicates_merged} duplicates merged)")
+    log(f"  MAGI-2: {by_model.get('MAGI-2', 0)} | MAGI-2.5: {by_model.get('MAGI-2.5', 0)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
