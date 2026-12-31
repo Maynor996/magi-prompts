@@ -477,17 +477,10 @@ def render_showcase(prompts: list[dict], model: str, limit: int) -> list[str]:
     illustrated = sum(1 for e in selected if e.get("image"))
     lines = [f"### {model}（展示 {len(selected)} 条，其中 {illustrated} 条含预览图）", ""]
     for idx, e in enumerate(selected, 1):
-        meta_parts = [f"分类：`{esc(e['category'])}`", f"来源：[{e['source_repo']}]({e['source_url']})"]
-        if e.get("original_url"):
-            meta_parts.append(f"[原帖]({e['original_url']})")
-        if e.get("author"):
-            meta_parts.append(f"作者：{esc(e['author'])}")
         lines += [f"#### {idx}. {esc(e['title'])}", ""]
         if e.get("image"):
             lines += [f"![{esc(e['title'])}]({e['image']})", ""]
         lines += [
-            " · ".join(meta_parts),
-            "",
             "````text",
             e["prompt"],
             "````",
@@ -540,22 +533,6 @@ def render_readme(meta: dict, sources_status: list[dict], prompts: list[dict] | 
         lines += render_showcase(prompts, "MAGI-2.5", 30)
         lines += ["", "---", ""]
     lines += [
-        "## 🔗 聚合来源",
-        "",
-        "| 来源 | 模型 | 条目数 | 说明 |",
-        "| --- | --- | ---: | --- |",
-    ]
-    src_map = {s["id"]: s for s in sources_status}
-    for sid, count in sorted(by_source.items(), key=lambda kv: -kv[1]):
-        s = src_map.get(sid, {})
-        repo = s.get("repo", sid)
-        lines.append(
-            f"| [{repo}]({s.get('url', '')}) | {s.get('model', '')} | {count} | "
-            f"{esc(s.get('label', ''))} |"
-        )
-
-    lines += [
-        "",
         "## 🏷️ 热门分类",
         "",
         "| 分类 | 数量 |",
@@ -579,7 +556,7 @@ def render_readme(meta: dict, sources_status: list[dict], prompts: list[dict] | 
         "## 📄 版权与署名",
         "",
         "本仓库仅做**索引与整理**，不主张任何提示词的所有权。所有提示词版权归原作者及原仓库所有，",
-        "每条记录均保留源仓库链接与原帖链接；请遵守各上游仓库的 License 与署名要求。",
+        "每条记录的源仓库链接与原帖链接完整保留在 `catalog/*.md` 与 `data/*.json` 中；请遵守各上游仓库的 License 与署名要求。",
         "本仓库自身的聚合脚本与文档采用 MIT License。",
         "",
     ]
