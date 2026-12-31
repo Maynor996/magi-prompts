@@ -445,39 +445,47 @@ def esc(text: str) -> str:
 
 
 def pick_showcase(prompts: list[dict], model: str, limit: int) -> list[dict]:
-    """Pick diverse, illustrated entries for inline display in README."""
+    """Pick diverse entries for inline display in README (illustrated first)."""
     candidates = [
         e for e in prompts
-        if e["model"] == model and e.get("image") and 60 <= len(e["prompt"]) <= 4000
+        if e["model"] == model and 60 <= len(e["prompt"]) <= 8000
     ]
-    by_src = defaultdict(list)
-    for e in candidates:
-        by_src[e["source_id"]].append(e)
-    for lst in by_src.values():
-        lst.sort(key=lambda x: (x["category"], x["title"].lower()))
-    keys = sorted(by_src, key=lambda k: -len(by_src[k]))
-    picked = []
-    while len(picked) < limit and any(by_src[k] for k in keys):
-        for k in keys:
-            if by_src[k] and len(picked) < limit:
-                picked.append(by_src[k].pop(0))
-    return picked
+
+    def round_robin(pool: list[dict], cap: int) -> list[dict]:
+        if cap <= 0:
+            return []
+        by_src = defaultdict(list)
+        for e in pool:
+            by_src[e["source_id"]].append(e)
+        for lst in by_src.values():
+            lst.sort(key=lambda x: (x["category"], x["title"].lower()))
+        keys = sorted(by_src, key=lambda k: -len(by_src[k]))
+        picked = []
+        while len(picked) < cap and any(by_src[k] for k in keys):
+            for k in keys:
+                if by_src[k] and len(picked) < cap:
+                    picked.append(by_src[k].pop(0))
+        return picked
+
+    illustrated = round_robin([e for e in candidates if e.get("image")], limit)
+    plain = round_robin([e for e in candidates if not e.get("image")], limit - len(illustrated))
+    return illustrated + plain
 
 
 def render_showcase(prompts: list[dict], model: str, limit: int) -> list[str]:
     selected = pick_showcase(prompts, model, limit)
-    lines = [f"### {model}（展示 {len(selected)} 条）", ""]
+    illustrated = sum(1 for e in selected if e.get("image"))
+    lines = [f"### {model}（展示 {len(selected)} 条，其中 {illustrated} 条含预览图）", ""]
     for idx, e in enumerate(selected, 1):
         meta_parts = [f"分类：`{esc(e['category'])}`", f"来源：[{e['source_repo']}]({e['source_url']})"]
         if e.get("original_url"):
             meta_parts.append(f"[原帖]({e['original_url']})")
         if e.get("author"):
             meta_parts.append(f"作者：{esc(e['author'])}")
+        lines += [f"#### {idx}. {esc(e['title'])}", ""]
+        if e.get("image"):
+            lines += [f"![{esc(e['title'])}]({e['image']})", ""]
         lines += [
-            f"#### {idx}. {esc(e['title'])}",
-            "",
-            f"![{esc(e['title'])}]({e['image']})",
-            "",
             " · ".join(meta_parts),
             "",
             "````text",
@@ -527,9 +535,9 @@ def render_readme(meta: dict, sources_status: list[dict], prompts: list[dict] | 
             f"> 共 **{with_image}** 条附带预览图；下方直接展示精选图文，完整 {meta['total']} 条请进入上方目录。",
             "",
         ]
-        lines += render_showcase(prompts, "MAGI-2", 15)
+        lines += render_showcase(prompts, "MAGI-2", 30)
         lines += ["", "---", ""]
-        lines += render_showcase(prompts, "MAGI-2.5", 15)
+        lines += render_showcase(prompts, "MAGI-2.5", 30)
         lines += ["", "---", ""]
     lines += [
         "## 🔗 聚合来源",
