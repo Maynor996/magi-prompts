@@ -95,6 +95,7 @@
       "format": "markdown_prompts",
       "path": "prompts",
       "path_from_json": "data/content-layout.json",
+      "layout_json": "data/content-layout.json",
       "path_template": "prompts/{slug}.md",
       "extra_files": ["data/content-layout.json", "data/ingested_tweets.json"],
       "max_files": 800,

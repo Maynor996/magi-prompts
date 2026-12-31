@@ -18,10 +18,24 @@
 
 ## 📚 快速浏览
 
-- [MAGI-2 提示词目录](catalog/MAGI-2.md)
-- [MAGI-2.5 提示词目录](catalog/MAGI-2.5.md)
+- [MAGI-2 提示词目录（含全部图片与提示词）](catalog/MAGI-2.md)
+- [MAGI-2.5 提示词目录（含全部图片与提示词）](catalog/MAGI-2.5.md)
 - [结构化数据 data/prompts.json](data/prompts.json)（便于程序调用）
 - [按模型拆分：MAGI-2](data/magi-2.json) · [MAGI-2.5](data/magi-2.5.json)
+
+## 🖼️ 精选案例：图片 + 提示词
+
+> 共 **0** 条附带预览图；下方直接展示精选图文，完整 407 条请进入上方目录。
+
+### MAGI-2（展示 0 条）
+
+
+---
+
+### MAGI-2.5（展示 0 条）
+
+
+---
 
 ## 🔗 聚合来源
 

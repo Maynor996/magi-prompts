@@ -199,7 +199,7 @@ def prompt_hash(text: str) -> str:
 
 def make_entry(src: dict, *, title: str, prompt: str, category: str = "",
                language: str = "", author: str = "", original_url: str = "",
-               file_path: str = "", extra_tags: list | None = None) -> dict | None:
+               file_path: str = "", image: str = "", extra_tags: list | None = None) -> dict | None:
     prompt = (prompt or "").strip()
     if len(prompt) < 20:
         return None
@@ -216,11 +216,22 @@ def make_entry(src: dict, *, title: str, prompt: str, category: str = "",
         "category": (category or "uncategorized").strip(),
         "language": language or "",
         "author": author or "",
+        "image": (image or "").strip(),
         "tags": extra_tags or [],
         "prompt": prompt,
         "prompt_hash": prompt_hash(prompt),
         "also_in": [],
     }
+
+
+def raw_asset_url(src: dict, rel_path: str) -> str:
+    """Resolve a relative asset path inside an upstream repository."""
+    rel_path = (rel_path or "").strip()
+    if not rel_path:
+        return ""
+    if rel_path.startswith(("http://", "https://", "data:")):
+        return rel_path
+    return f"{RAW_BASE}/{src['owner']}/{src['repo']}/{src['branch']}/{rel_path.lstrip('/')}"
 
 
 def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
@@ -232,6 +243,8 @@ def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
         items = data.get("cases", []) if isinstance(data, dict) else data
         for item in items:
             post_id = item.get("source_post_id")
+            preview = item.get("preview") or {}
+            image = raw_asset_url(src, pick(preview, "animated", "poster")) if isinstance(preview, dict) else ""
             entries.append(make_entry(
                 src,
                 title=local_text({"en": item.get("title_en"), "zh": item.get("title_zh")})
@@ -242,6 +255,7 @@ def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
                 author=pick(item, "author", "creator"),
                 original_url=f"https://x.com/i/status/{post_id}" if post_id else "",
                 file_path=file_path,
+                image=image,
             ))
     elif fmt == "caho1_templates":
         items = data.get("templates", []) if isinstance(data, dict) else data
@@ -273,11 +287,14 @@ def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
                 author=author,
                 original_url=pick(item, "post_url", "source_url", "video_url"),
                 file_path=file_path,
+                image=pick(item, "thumbnail", "poster"),
                 extra_tags=[t for t in (item.get("duration"), item.get("aspectRatio")) if t],
             ))
     elif fmt == "raphael_prompts":
         items = data if isinstance(data, list) else data.get("prompts", [])
         for item in items:
+            preview = item.get("preview") or {}
+            image = raw_asset_url(src, pick(preview, "path")) if isinstance(preview, dict) else ""
             entries.append(make_entry(
                 src,
                 title=local_text(item.get("title")),
@@ -286,11 +303,14 @@ def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
                 language=pick(item, "prompt_language"),
                 original_url=pick(item, "source_url", "video_url", "post_url"),
                 file_path=file_path,
+                image=image,
                 extra_tags=item.get("tags", []) if isinstance(item.get("tags"), list) else [],
             ))
     elif fmt == "beatapi25_showcases":
         items = data if isinstance(data, list) else data.get("showcases", [])
         for item in items:
+            clips = item.get("clips") or []
+            poster = pick(clips[0], "poster") if clips and isinstance(clips[0], dict) else ""
             for lang in ("en", "zh"):
                 block = item.get(lang)
                 if not isinstance(block, dict) or not block.get("prompt"):
@@ -302,6 +322,7 @@ def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
                     category="example",
                     language="zh" if lang == "zh" else "en",
                     file_path=file_path,
+                    image=poster,
                     extra_tags=[item.get("specs")] if item.get("specs") else [],
                 ))
     elif fmt == "freebeatfit_prompts":
@@ -316,11 +337,13 @@ def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
                 author=pick(item, "creator"),
                 original_url=pick(item, "post_url", "source_url"),
                 file_path=file_path,
+                image=pick(item, "thumbnail", "poster"),
             ))
     return [e for e in entries if e]
 
 
-def parse_markdown_entries(src: dict, text: str, file_path: str) -> list[dict]:
+def parse_markdown_entries(src: dict, text: str, file_path: str,
+                           image_map: dict | None = None) -> list[dict]:
     title = ""
     for line in text.splitlines():
         m = re.match(r"^#\s+(.+?)\s*$", line)
@@ -363,6 +386,14 @@ def parse_markdown_entries(src: dict, text: str, file_path: str) -> list[dict]:
         if blocks:
             prompt = blocks[0].strip()
 
+    slug = Path(file_path).stem
+    image = ""
+    if image_map and slug in image_map:
+        image = pick(image_map[slug], "preview", "poster")
+    if not image:
+        m = re.search(r'<img\s+[^>]*src=["\'](https?://[^"\']+)["\']', text)
+        if m:
+            image = m.group(1)
     entry = make_entry(
         src,
         title=title,
@@ -372,6 +403,7 @@ def parse_markdown_entries(src: dict, text: str, file_path: str) -> list[dict]:
         author=author,
         original_url=original_url,
         file_path=file_path,
+        image=image,
     )
     return [entry] if entry else []
 
@@ -412,7 +444,51 @@ def esc(text: str) -> str:
     return (text or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
-def render_readme(meta: dict, sources_status: list[dict]) -> str:
+def pick_showcase(prompts: list[dict], model: str, limit: int) -> list[dict]:
+    """Pick diverse, illustrated entries for inline display in README."""
+    candidates = [
+        e for e in prompts
+        if e["model"] == model and e.get("image") and 60 <= len(e["prompt"]) <= 4000
+    ]
+    by_src = defaultdict(list)
+    for e in candidates:
+        by_src[e["source_id"]].append(e)
+    for lst in by_src.values():
+        lst.sort(key=lambda x: (x["category"], x["title"].lower()))
+    keys = sorted(by_src, key=lambda k: -len(by_src[k]))
+    picked = []
+    while len(picked) < limit and any(by_src[k] for k in keys):
+        for k in keys:
+            if by_src[k] and len(picked) < limit:
+                picked.append(by_src[k].pop(0))
+    return picked
+
+
+def render_showcase(prompts: list[dict], model: str, limit: int) -> list[str]:
+    selected = pick_showcase(prompts, model, limit)
+    lines = [f"### {model}（展示 {len(selected)} 条）", ""]
+    for idx, e in enumerate(selected, 1):
+        meta_parts = [f"分类：`{esc(e['category'])}`", f"来源：[{e['source_repo']}]({e['source_url']})"]
+        if e.get("original_url"):
+            meta_parts.append(f"[原帖]({e['original_url']})")
+        if e.get("author"):
+            meta_parts.append(f"作者：{esc(e['author'])}")
+        lines += [
+            f"#### {idx}. {esc(e['title'])}",
+            "",
+            f"![{esc(e['title'])}]({e['image']})",
+            "",
+            " · ".join(meta_parts),
+            "",
+            "````text",
+            e["prompt"],
+            "````",
+            "",
+        ]
+    return lines
+
+
+def render_readme(meta: dict, sources_status: list[dict], prompts: list[dict] | None = None) -> str:
     by_model = meta["by_model"]
     by_source = meta["by_source"]
     by_category = meta["by_category"]
@@ -437,11 +513,25 @@ def render_readme(meta: dict, sources_status: list[dict]) -> str:
         "",
         "## 📚 快速浏览",
         "",
-        "- [MAGI-2 提示词目录](catalog/MAGI-2.md)",
-        "- [MAGI-2.5 提示词目录](catalog/MAGI-2.5.md)",
+        "- [MAGI-2 提示词目录（含全部图片与提示词）](catalog/MAGI-2.md)",
+        "- [MAGI-2.5 提示词目录（含全部图片与提示词）](catalog/MAGI-2.5.md)",
         "- [结构化数据 data/prompts.json](data/prompts.json)（便于程序调用）",
         "- [按模型拆分：MAGI-2](data/magi-2.json) · [MAGI-2.5](data/magi-2.5.json)",
         "",
+    ]
+    if prompts:
+        with_image = sum(1 for e in prompts if e.get("image"))
+        lines += [
+            "## 🖼️ 精选案例：图片 + 提示词",
+            "",
+            f"> 共 **{with_image}** 条附带预览图；下方直接展示精选图文，完整 {meta['total']} 条请进入上方目录。",
+            "",
+        ]
+        lines += render_showcase(prompts, "MAGI-2", 15)
+        lines += ["", "---", ""]
+        lines += render_showcase(prompts, "MAGI-2.5", 15)
+        lines += ["", "---", ""]
+    lines += [
         "## 🔗 聚合来源",
         "",
         "| 来源 | 模型 | 条目数 | 说明 |",
@@ -492,10 +582,11 @@ def render_catalog(model: str, entries: list[dict]) -> str:
     groups = defaultdict(list)
     for e in entries:
         groups[e["category"]].append(e)
+    with_image = sum(1 for e in entries if e.get("image"))
     lines = [
         f"# {model} 提示词目录",
         "",
-        f"> 共 **{len(entries)}** 条（去重后）· 按分类排列 · 点击「展开提示词」复制全文",
+        f"> 共 **{len(entries)}** 条（去重后，其中 **{with_image}** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文",
         "",
     ]
     for cat in sorted(groups, key=lambda c: (-len(groups[c]), c)):
@@ -510,9 +601,11 @@ def render_catalog(model: str, entries: list[dict]) -> str:
                 meta.append(f"语言：{e['language']}")
             if e.get("also_in"):
                 meta.append("另见于：" + ", ".join(e["also_in"]))
+            lines += [f"### {e['title']}", ""]
+            if e.get("image"):
+                alt = esc(e["title"]).replace('"', "&quot;")
+                lines += [f'<img src="{e["image"]}" alt="{alt}" width="360" />', ""]
             lines += [
-                f"### {e['title']}",
-                "",
                 " · ".join(meta),
                 "",
                 "<details>",
@@ -560,10 +653,20 @@ def main() -> int:
             continue
 
         entries: list[dict] = []
+        image_map = None
+        if src.get("layout_json"):
+            layout_path = COLLECTED_DIR / f"{src['owner']}__{src['repo']}" / src["layout_json"]
+            if layout_path.is_file():
+                try:
+                    layout = json.loads(layout_path.read_text(encoding="utf-8"))
+                    cases = layout.get("cases", layout) if isinstance(layout, dict) else layout
+                    image_map = {c["slug"]: c for c in cases if isinstance(c, dict) and c.get("slug")}
+                except Exception as exc:  # noqa: BLE001
+                    log(f" LAYOUT ERROR {src['id']}: {exc}")
         for file_path, content in files:
             try:
                 if src["format"] == "markdown_prompts":
-                    entries.extend(parse_markdown_entries(src, content, file_path))
+                    entries.extend(parse_markdown_entries(src, content, file_path, image_map))
                 else:
                     entries.extend(parse_json_entries(src, content, file_path))
             except Exception as exc:  # noqa: BLE001
@@ -629,7 +732,7 @@ def main() -> int:
     )
     if not ARGS.offline_cache:
         SHA_FILE.write_text(json.dumps(SHA_CACHE, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (ROOT / "README.md").write_text(render_readme(meta, sources_status), encoding="utf-8")
+    (ROOT / "README.md").write_text(render_readme(meta, sources_status, prompts), encoding="utf-8")
     for model in ("MAGI-2", "MAGI-2.5"):
         subset = [e for e in prompts if e["model"] == model]
         (CATALOG_DIR / f"{model}.md").write_text(render_catalog(model, subset), encoding="utf-8")
