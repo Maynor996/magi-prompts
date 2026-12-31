@@ -1,6 +1,6 @@
 # MAGI-2.5 提示词目录
 
-> 共 **70** 条（去重后，其中 **0** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
+> 共 **70** 条（去重后，其中 **15** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
 
 ## action (7)
 
@@ -106,6 +106,8 @@ Documentary-style vertical camera clipped awkwardly behind a swaying climber's h
 
 ### 30 秒动漫片段改绘为实拍质感镜头
 
+<img src="https://cdn.beatapi.io/blog/what-is-magi-2-5/demo-archer-anime-poster.webp" alt="30 秒动漫片段改绘为实拍质感镜头" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-5-prompts](https://github.com/BeatAPI/awesome-magi-2-5-prompts/blob/main/showcases.json) · 语言：zh
 
 <details>
@@ -118,6 +120,8 @@ Documentary-style vertical camera clipped awkwardly behind a swaying climber's h
 </details>
 
 ### 30-second anime clip remade as live-action footage
+
+<img src="https://cdn.beatapi.io/blog/what-is-magi-2-5/demo-archer-anime-poster.webp" alt="30-second anime clip remade as live-action footage" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-5-prompts](https://github.com/BeatAPI/awesome-magi-2-5-prompts/blob/main/showcases.json) · 语言：en
 
@@ -132,6 +136,8 @@ Remake @Video 1 as live-action footage. Keep the order of shots, the framing, th
 
 ### Kyoto rainy coffee bar: close-up acting and synced dialogue
 
+<img src="https://cdn.beatapi.io/model-pages/27430d5cf3e3dc690f318c27fa165d428db03197718b12cb63e0c6ad4e08b213.webp" alt="Kyoto rainy coffee bar: close-up acting and synced dialogue" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-5-prompts](https://github.com/BeatAPI/awesome-magi-2-5-prompts/blob/main/showcases.json) · 语言：en
 
 <details>
@@ -144,6 +150,8 @@ Cinematic 35mm film, 16:9, warm tungsten interior of a quiet late-night Kyoto ki
 </details>
 
 ### Swiss alpine dawn train: interior-to-aerial cut and sound shift
+
+<img src="https://cdn.beatapi.io/model-pages/1acf5c6b0dded8c901d8ffdaa2f56b619b1123d3fe9452f98015a12c4349b94e.webp" alt="Swiss alpine dawn train: interior-to-aerial cut and sound shift" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-5-prompts](https://github.com/BeatAPI/awesome-magi-2-5-prompts/blob/main/showcases.json) · 语言：en
 
@@ -158,6 +166,8 @@ Cinematic anamorphic 16:9 film shot at golden dawn inside a vintage wood-paneled
 
 ### 京都雨夜手冲咖啡馆：近景演技与自然口型对白
 
+<img src="https://cdn.beatapi.io/model-pages/27430d5cf3e3dc690f318c27fa165d428db03197718b12cb63e0c6ad4e08b213.webp" alt="京都雨夜手冲咖啡馆：近景演技与自然口型对白" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-5-prompts](https://github.com/BeatAPI/awesome-magi-2-5-prompts/blob/main/showcases.json) · 语言：zh
 
 <details>
@@ -170,6 +180,8 @@ Cinematic anamorphic 16:9 film shot at golden dawn inside a vintage wood-paneled
 </details>
 
 ### 阿尔卑斯清晨列车：车厢内至航拍石拱桥切镜与音场切换
+
+<img src="https://cdn.beatapi.io/model-pages/1acf5c6b0dded8c901d8ffdaa2f56b619b1123d3fe9452f98015a12c4349b94e.webp" alt="阿尔卑斯清晨列车：车厢内至航拍石拱桥切镜与音场切换" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-5-prompts](https://github.com/BeatAPI/awesome-magi-2-5-prompts/blob/main/showcases.json) · 语言：zh
 
@@ -845,6 +857,8 @@ Image 1 is the lead guitarist and vocalist (keep his messy bangs, silver ring, a
 
 ### Fall, Acceleration and Impact Comparison
 
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-210-b91c8d7f9980.gif" alt="Fall, Acceleration and Impact Comparison" width="360" />
+
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/fall-acceleration-and-impact-comparison.md) · [原帖](https://x.com/vladimircherner/status/2129436996221169996) · 作者：@vladimircherner · 语言：en
 
 <details>
@@ -921,6 +935,8 @@ ACTIONS:
 
 ### Five physics events compared with Seedance 2.5
 
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-062-b1ffdd143851.gif" alt="Five physics events compared with Seedance 2.5" width="360" />
+
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/five-physics-events-compared-with-seedance-2-5.md) · [原帖](https://x.com/Khazix0918/status/2125443929093075394#:~:text=iPhone%E6%89%8B%E6%8C%81%E7%9B%B4%E5%87%BA%E5%AE%9E%E6%8B%8D%E8%B4%A8%E6%84%9F) · 作者：@Khazix0918 · 语言：en
 
 <details>
@@ -934,6 +950,8 @@ iPhone手持直出实拍质感，真实日常自然光，无电影调色与特�
 </details>
 
 ### Three Reference Images Across Models
+
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-420-d27a1766168f.gif" alt="Three Reference Images Across Models" width="360" />
 
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/three-reference-images-across-models.md) · [原帖](https://x.com/ertanlabs/status/2128086965870338468) · 作者：@ertanlabs · 语言：en
 
@@ -1016,6 +1034,8 @@ Audio: Rolling bowling ball, scattered pins clattering in the distance, lively r
 
 ### A paper plane flies through a school
 
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-046-4923c6f610a0.gif" alt="A paper plane flies through a school" width="360" />
+
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/a-paper-plane-flies-through-a-school.md) · [原帖](https://x.com/Khazix0918/status/2125443929093075394#:~:text=iPhone%E5%8E%9F%E7%9B%B8%E6%9C%BA%E6%8B%8D%E6%91%84) · 作者：@Khazix0918 · 语言：en
 
 <details>
@@ -1030,6 +1050,8 @@ iPhone原相机拍摄，光线自然，黄昏晚霞，一镜到底，场景空�
 </details>
 
 ### An orbiting camera follows a coat model
+
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-045-2cae1ac8504c.gif" alt="An orbiting camera follows a coat model" width="360" />
 
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/an-orbiting-camera-follows-a-coat-model.md) · [原帖](https://x.com/Khazix0918/status/2125443929093075394#:~:text=iPhone%E7%9B%B8%E6%9C%BA%E6%8B%8D%E6%91%84) · 作者：@Khazix0918 · 语言：en
 
@@ -1048,6 +1070,8 @@ iPhone相机拍摄：从侧面平稳跟拍身着大衣的女模特全身，移�
 
 ### A paper-cut koi becomes a dragon
 
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-057-60505ad29fb6.gif" alt="A paper-cut koi becomes a dragon" width="360" />
+
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/a-paper-cut-koi-becomes-a-dragon.md) · [原帖](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E9%9D%9E%E9%81%97%E5%A4%9A%E5%B1%82%E9%95%82%E7%A9%BA%E5%89%AA%E7%BA%B8%E5%8A%A8%E7%94%BB%E9%A3%8E%E6%A0%BC) · 作者：@Khazix0918 · 语言：zh
 
 <details>
@@ -1060,6 +1084,8 @@ iPhone相机拍摄：从侧面平稳跟拍身着大衣的女模特全身，移�
 </details>
 
 ### A red sailboat in thick oil paint
+
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-058-5a4bf3b972e1.gif" alt="A red sailboat in thick oil paint" width="360" />
 
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/a-red-sailboat-in-thick-oil-paint.md) · [原帖](https://x.com/Khazix0918/status/2125443929093075394#:~:text=%E6%B5%93%E9%83%81%E5%8E%9A%E6%B6%82%E6%B2%B9%E7%94%BB%E5%8A%A8%E7%94%BB%E9%A3%8E%E6%A0%BC) · 作者：@Khazix0918 · 语言：zh
 
@@ -1076,6 +1102,8 @@ iPhone相机拍摄：从侧面平稳跟拍身着大衣的女模特全身，移�
 
 ### Two Dancers from a Blank Rig
 
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-355-bfb4e6d6086b.gif" alt="Two Dancers from a Blank Rig" width="360" />
+
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/two-dancers-from-a-blank-rig.md) · [原帖](https://x.com/lgwny0120/status/2128347077298233682) · 作者：@lgwny0120 · 语言：en
 
 <details>
@@ -1091,6 +1119,8 @@ Two young East Asian women perform a synchronized duo dance, following the refer
 ## Stories and Characters (1)
 
 ### A Timed Neo-Noir Action Sequence
+
+<img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-639-367e5ea87135.gif" alt="A Timed Neo-Noir Action Sequence" width="360" />
 
 来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/a-timed-neo-noir-action-sequence.md) · [原帖](https://x.com/OxbfnoHome/status/2126935935355162832) · 作者：@OxbfnoHome · 语言：en
 

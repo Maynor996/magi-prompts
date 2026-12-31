@@ -1,10 +1,12 @@
 # MAGI-2 提示词目录
 
-> 共 **337** 条（去重后，其中 **0** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
+> 共 **337** 条（去重后，其中 **295** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
 
 ## product-commercials (63)
 
 ### 一剑斩开葡萄酒杯
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d09a3455/preview.jpg" alt="一剑斩开葡萄酒杯" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/443628a4-c704-43ec-ad89-cb23c6062c32.mp4) · 语言：en
 
@@ -22,6 +24,8 @@ Shot 04(5 seconds) : close up over the shoulder face side profile shot of the ma
 </details>
 
 ### 三维动画女孩跳出显示器
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-130dda2d/preview.jpg" alt="三维动画女孩跳出显示器" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/04f52c18-f3e7-45e9-b41f-32b4cf678bb3.mp4) · 语言：en
 
@@ -51,6 +55,8 @@ Sound: quiet room tone, mechanical keyboard clacks and rapid mouse clicks, the t
 </details>
 
 ### 两名小巫师的魔法失误
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9a2404c5/preview.jpg" alt="两名小巫师的魔法失误" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/527d8856-1676-4f69-a816-94efaf5d6e0e.mp4) · 语言：en
 
@@ -82,6 +88,8 @@ Sound: quiet room tone, mechanical keyboard clacks and rapid mouse clicks, the t
 </details>
 
 ### 五组时装姿势与光影残像（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-4dd7c3fb/preview.jpg" alt="五组时装姿势与光影残像（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/975ec72c-d972-4310-89cf-a5ae9ad23bf2.mp4) · 语言：zh-CN
 
@@ -158,6 +166,8 @@ image1 は主人公。顔、髪型、体型、衣装、靴は、この画像に�
 
 ### 从海滩到烟火的三段流行音乐短片
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-aa4fdb64/preview.jpg" alt="从海滩到烟火的三段流行音乐短片" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4c18487f-1be1-4ff6-b4de-816645acfcd0.mp4) · 语言：en
 
 <details>
@@ -208,6 +218,8 @@ On-screen text: none. No subtitles, no logos.
 
 ### 从眼部微距拉到完整人像
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-21727c6a/preview.jpg" alt="从眼部微距拉到完整人像" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/a7a09773-f475-47e0-b6c6-16d483463adf.mp4) · 语言：en
 
 <details>
@@ -232,6 +244,8 @@ On-screen text: none. No subtitles, no logos.
 
 ### 从铅笔素描跃入动漫城市
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b899defc/preview.jpg" alt="从铅笔素描跃入动漫城市" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4914464c-2025-452f-a2a7-abbb0b9386fb.mp4) · 语言：en
 
 <details>
@@ -244,6 +258,8 @@ The pencil sketch on the desk comes alive. The pencil lines start to move, ink f
 </details>
 
 ### 六人排练室的四段硬切
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d4b8e74f/preview.jpg" alt="六人排练室的四段硬切" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2217cf43-f9a0-4f10-b9f7-f8eea88d4531.mp4) · 语言：en
 
@@ -273,6 +289,8 @@ SOUND: natural on-set sound effects only. No music, no dialogue. Quiet room tone
 </details>
 
 ### 再多一分钟：门口的离别（三模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-74c4c28c/preview.jpg" alt="再多一分钟：门口的离别（三模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/1c1ad1e2-7978-4c53-a933-42259cbd6681.mp4) · 语言：en
 
@@ -486,6 +504,8 @@ The finished result must feel like a professionally directed live-action relatio
 
 ### 反派与英雄的圣诞礼物
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9d8de37d/preview.jpg" alt="反派与英雄的圣诞礼物" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7f123fab-f305-4b97-b720-e1ee28ba5774.mp4) · 语言：en
 
 <details>
@@ -506,6 +526,8 @@ Candid, cinematic 27-second holiday comedy compilation in warm, cozy living room
 </details>
 
 ### 和纸拼贴里的日本之旅
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-41ed6225/preview.jpg" alt="和纸拼贴里的日本之旅" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f84d8c2c-82a1-4dbf-85a7-efdc4ea841e5.mp4) · 语言：en
 
@@ -559,6 +581,8 @@ FINAL OUTPUT:
 </details>
 
 ### 圣诞树旁的捣蛋猫
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-fe4cc918/preview.jpg" alt="圣诞树旁的捣蛋猫" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/aa2c6296-62e0-4481-b829-5a00cd648513.mp4) · 语言：en
 
@@ -641,6 +665,8 @@ Restrictions:
 
 ### 地下拳馆的环绕长镜头
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-bc19da9a/preview.jpg" alt="地下拳馆的环绕长镜头" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3cdcc82f-aa5c-4566-95d3-af69c3bb920b.mp4) · 语言：en
 
 <details>
@@ -684,6 +710,8 @@ Important constraints:
 
 ### 小狗开饭了
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-180650c8/preview.jpg" alt="小狗开饭了" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/20e06731-7072-4ee9-b2f9-0045ab37ba72.mp4) · 语言：zh-CN
 
 <details>
@@ -697,6 +725,8 @@ Important constraints:
 </details>
 
 ### 尼日利亚中学的毕业回忆
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d8c59aa2/preview.jpg" alt="尼日利亚中学的毕业回忆" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/faaf26b5-1dc3-4833-9868-779762ac6180.mp4) · 语言：en
 
@@ -727,6 +757,8 @@ At the end of the day, golden sunset light fills the empty classroom. The boy pa
 
 ### 山寺道场的空手道转身（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9a53c0b5/preview.jpg" alt="山寺道场的空手道转身（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ac834c43-d78a-45e5-bd43-e523cf513a56.mp4) · 语言：en
 
 <details>
@@ -739,6 +771,8 @@ One uninterrupted ten-second live-action shot of a solo kata-inspired karate per
 </details>
 
 ### 巨齿鲨从深海掠过潜水员
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ba87dde1/preview.jpg" alt="巨齿鲨从深海掠过潜水员" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f202d3ca-73f9-4176-ac6f-03a0c61b035b.mp4) · 语言：en
 
@@ -764,6 +798,8 @@ No text. No subtitles. Photorealistic cinematic deep-sea horror footage, dark an
 </details>
 
 ### 废车场里的拾荒女孩与机器巨人
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-62c092a4/preview.jpg" alt="废车场里的拾荒女孩与机器巨人" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2bc6364b-f37e-49a3-92d4-f06838e3b45c.mp4) · 语言：en
 
@@ -851,6 +887,8 @@ LOCKS: the action runs in order — tube pull, waking, hand landing, arm run, cl
 
 ### 彩绘玻璃蜂鸟复活（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ef2b5739/preview.jpg" alt="彩绘玻璃蜂鸟复活（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/39fd876c-de76-428a-916b-f6abcc45d87e.mp4) · 语言：en
 
 <details>
@@ -863,6 +901,8 @@ A stained-glass hummingbird in a gothic cathedral window comes to life: the colo
 </details>
 
 ### 日本夏祭的山顶烟花
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-12725593/preview.jpg" alt="日本夏祭的山顶烟花" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7d88517a-936b-43be-83bf-88a25bd0a402.mp4) · 语言：en
 
@@ -895,6 +935,8 @@ Main character (keep identical in every shot): a teenage anime girl with shoulde
 
 ### 日落沙丘上的皮卡广告
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-c1a0d46b/preview.jpg" alt="日落沙丘上的皮卡广告" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/df1d048b-03a7-49c5-923a-8da3435cd6be.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
 <details>
@@ -907,6 +949,8 @@ Main character (keep identical in every shot): a teenage anime girl with shoulde
 </details>
 
 ### 曼哈顿天际线的黄金时刻（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-eaf9e80b/preview.jpg" alt="曼哈顿天际线的黄金时刻（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/18aafc90-f042-4a20-a773-9a70438a8426.mp4) · 语言：en
 
@@ -939,6 +983,8 @@ AVOID: text, logos, watermarks, warped buildings, flickering windows, morphing b
 
 ### 村庄怪物场景｜MAGI-2 四模型对比
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-119768c9/preview.jpg" alt="村庄怪物场景｜MAGI-2 四模型对比" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/42886892-6b5d-430d-a394-1f9e5390ef09.mp4) · 语言：en
 
 <details>
@@ -951,6 +997,8 @@ SEEDANCE 2.5: 「포수」 블록 14 마을 습격: 부엌을 뜯고 가마솥�
 </details>
 
 ### 棒球场边的冰镇葡萄汽水
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-8615c286/preview.jpg" alt="棒球场边的冰镇葡萄汽水" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/1c95eb4a-6814-42ac-a148-1aa4604ea923.mp4) · 语言：zh-CN
 
@@ -974,6 +1022,8 @@ SEEDANCE 2.5: 「포수」 블록 14 마을 습격: 부엌을 뜯고 가마솥�
 </details>
 
 ### 棚拍时装与巨幅动效字（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b0986bc8/preview.jpg" alt="棚拍时装与巨幅动效字（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ceb6f3b5-f52e-4dc6-a657-08995db3b545.mp4) · 语言：en
 
@@ -1001,6 +1051,8 @@ Sound: Follow the punchy 808 sub-bass, crisp snare snaps, and rolling hi-hat gro
 </details>
 
 ### 橙味芬达的幸运一刻
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-a5b7ce03/preview.jpg" alt="橙味芬达的幸运一刻" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c437bb4a-f97c-4c5d-bfc3-bc4e047a26e8.mp4) · 语言：en
 
@@ -1066,6 +1118,8 @@ Cinematic tracking shot. Smooth dolly movement. Close-up coin insertion. Close-u
 
 ### 橙色圆点的循环字体动效
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-cbca8340/preview.jpg" alt="橙色圆点的循环字体动效" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d6c97243-5ed2-4490-b7db-68d5af40e312.mp4) · 语言：en
 
 <details>
@@ -1078,6 +1132,8 @@ Cinematic tracking shot. Smooth dolly movement. Close-up coin insertion. Close-u
 </details>
 
 ### 死神来敲门，奶奶另有打算
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7261324e/preview.jpg" alt="死神来敲门，奶奶另有打算" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d79ec144-180f-459f-ad3a-90266fc0c225.mp4) · 语言：en
 
@@ -1185,6 +1241,8 @@ NEGATIVE: no music, no score, no comedic sting, no sound cue; no extra or change
 
 ### 气态巨行星云层中的隐秘舰队
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-af1ab639/preview.jpg" alt="气态巨行星云层中的隐秘舰队" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9d02dcac-ce0e-466c-87cb-bd8a39c1171c.mp4) · 语言：en
 
 <details>
@@ -1215,6 +1273,8 @@ Maintain consistent spacecraft geometry and recognizable ship silhouettes. The b
 </details>
 
 ### 沙发上的误会
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-590dccc5/preview.jpg" alt="沙发上的误会" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/12372916-cf61-47b3-a1d0-71d47648f9fb.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -1268,6 +1328,8 @@ Quiet room tone, a cushion creak, lace sliding against upholstery, the suitcase 
 
 ### 沙暴化作金色鸟群
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1fbc3d99/preview.jpg" alt="沙暴化作金色鸟群" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/29b42e45-ee36-4e5e-b790-622f7ae860a8.mp4) · 语言：en
 
 <details>
@@ -1281,6 +1343,8 @@ A vast desert at golden hour. A colossal tornado of sand rises from the dunes. A
 
 ### 洛克菲勒中心的圣诞滑冰（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-07ad6cc7/preview.jpg" alt="洛克菲勒中心的圣诞滑冰（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c805895a-61f3-49c5-adf1-f641344a9b16.mp4) · 语言：en
 
 <details>
@@ -1293,6 +1357,8 @@ Christmas evening, 2006, Rockefeller Center, New York City, the sky a deep bruis
 </details>
 
 ### 津巴布韦创作者的复合维生素开箱
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-16b7f575/preview.jpg" alt="津巴布韦创作者的复合维生素开箱" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d54e7fe8-06ab-4035-b203-3215d31a48ff.mp4) · 语言：en
 
@@ -1382,6 +1448,8 @@ The final result should look like a genuine viral product-review video filmed by
 
 ### 浮空石桥上的双翼追逐
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-68f92871/preview.jpg" alt="浮空石桥上的双翼追逐" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/e0f3cf9e-dcd2-4c77-a745-1b3e10b8868e.mp4) · 语言：en
 
 <details>
@@ -1432,6 +1500,8 @@ FORMAT: 16:9, 30s, dynamic motion, sharp focus, edge-to-edge frame. The action k
 
 ### 海滨山城的 BMX 下坡动画
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9c63a79d/preview.jpg" alt="海滨山城的 BMX 下坡动画" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/bd11a01b-31fc-47a8-b792-5143e1f12622.mp4) · 语言：en
 
 <details>
@@ -1468,6 +1538,8 @@ Sound: one coherent fast playful breakbeat with syncopated percussion, sustained
 </details>
 
 ### 火元素与巨浪冲浪广告
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-70d216ef/preview.jpg" alt="火元素与巨浪冲浪广告" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9411a8b4-4446-4a41-a725-6131786cd3a2.mp4) · 语言：en
 
@@ -1529,6 +1601,8 @@ Premium cinematic advertising, ARRI Alexa 35 look, vibrant summer colors, realis
 
 ### 灰烬中变形的魔神
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7ef72a9a/preview.jpg" alt="灰烬中变形的魔神" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9f435cc4-6d40-44c1-8a18-0d19e71ecdf3.mp4) · 语言：en
 
 <details>
@@ -1579,6 +1653,8 @@ Audio: roaring fire, sharp snaps and air whips on each jerk, ember crackle on ea
 </details>
 
 ### 烛光餐厅的三场约会
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-a1baa303/preview.jpg" alt="烛光餐厅的三场约会" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/db161e86-3512-492a-a5d9-e53e49e012dc.mp4) · 语言：en
 
@@ -1730,6 +1806,8 @@ Restrictions:
 
 ### 热带湿地的瀑布闹剧
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-187e1fe1/preview.jpg" alt="热带湿地的瀑布闹剧" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/215333d1-7a85-48a4-81a4-f85e59e2571d.mp4) · 语言：en
 
 <details>
@@ -1770,6 +1848,8 @@ Rich, crisp cartoon sound design: splashes, boings, squeaks, rolling coconut sou
 </details>
 
 ### 燃烧机库的五组同提示词对照
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b93fc32c/preview.jpg" alt="燃烧机库的五组同提示词对照" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/eff61521-737e-41bd-9bfb-1ce7d497e258.mp4) · 语言：en
 
@@ -1850,6 +1930,8 @@ Sound design: DIEGETIC ONLY: <uneven boots on wet steel>, <clothing movement>, <
 
 ### 石厅红毯与花瓣一镜到底（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-01ab7bf0/preview.jpg" alt="石厅红毯与花瓣一镜到底（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7bb489b2-6db4-462f-9105-275cf0d106d5.mp4) · 语言：en
 
 <details>
@@ -1870,6 +1952,8 @@ The carpet never rolls back up, and no second roll appears.
 </details>
 
 ### 红色雪橇冲过崩冰峡谷（制作对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-837bd3c9/preview.jpg" alt="红色雪橇冲过崩冰峡谷（制作对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3222d83f-51eb-4193-8adb-1a6a8e039672.mp4) · 语言：en
 
@@ -1912,6 +1996,8 @@ Urgent runner hiss, wind rush, crate hardware rattle and tightly mixed original 
 
 ### 纳扎雷巨浪冲浪一镜到底（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-dde7f81e/preview.jpg" alt="纳扎雷巨浪冲浪一镜到底（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/359c38f2-dd91-4d6f-88ce-9a2ee5e49c97.mp4) · 语言：en
 
 <details>
@@ -1935,6 +2021,8 @@ Sound: the roar of the wave, the jet ski engine, wind on the mic, the crowd fain
 </details>
 
 ### 罪恶都市的海滨假日分镜
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-493a3a8b/preview.jpg" alt="罪恶都市的海滨假日分镜" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/67daf557-5147-47df-a669-f03d9df2e9b4.mp4) · 语言：en
 
@@ -1970,6 +2058,8 @@ Exactly nine clearly separated panels. Perfect 3×3 grid, consistent protagonist
 </details>
 
 ### 荒野越野车电影广告
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ac9ac4a7/preview.jpg" alt="荒野越野车电影广告" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/842d978d-dbf3-437a-a559-726c3d105f52.mp4) · 语言：zh-CN
 
@@ -2068,6 +2158,8 @@ Exactly nine clearly separated panels. Perfect 3×3 grid, consistent protagonist
 
 ### 蓝调时刻的末班电车
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-779455dd/preview.jpg" alt="蓝调时刻的末班电车" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/29ece39e-3cb3-4b4c-9d10-9c8464d244e5.mp4) · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -2085,6 +2177,8 @@ Sound starts close with wheel hum and a soft rail-joint clack, then fades with d
 </details>
 
 ### 赌气时的拥抱（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ef40ee28/preview.jpg" alt="赌气时的拥抱（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5bafd362-35dd-475b-9eaa-e49a42941d8b.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -2123,6 +2217,8 @@ Quiet bedroom ambience, one small huff, a soft rustle of satin and bedding. No d
 </details>
 
 ### 赛博雨夜的摩托追击（三模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-cb7cfa17/preview.jpg" alt="赛博雨夜的摩托追击（三模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ee942476-97f9-47d2-bd34-d295a932a792.mp4) · 语言：zh-CN
 
@@ -2231,6 +2327,8 @@ Quiet bedroom ambience, one small huff, a soft rustle of satin and bedding. No d
 </details>
 
 ### 迈阿密保时捷修车坊邂逅
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b77dd4d3/preview.jpg" alt="迈阿密保时捷修车坊邂逅" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c19a8187-a4ea-4273-8e74-dea9d47ee774.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -2416,6 +2514,8 @@ No subtitles, captions, opening titles or on-screen text overlays.
 </details>
 
 ### 逃离首尔燃烧的摩天楼
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-2cb277a1/preview.jpg" alt="逃离首尔燃烧的摩天楼" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/25e6ed26-d968-48d9-8039-89e9b8ac1ed4.mp4) · 语言：en
 
@@ -2639,6 +2739,8 @@ MOOD: Suspenseful, unsettling, urgent, cinematic and emotionally intense.
 
 ### 银翼飞船俯冲异星机械核心
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-4184a579/preview.jpg" alt="银翼飞船俯冲异星机械核心" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f91248a7-4ab0-4935-8502-209093012a19.mp4) · 语言：en
 
 <details>
@@ -2665,6 +2767,8 @@ Maintain the same spacecraft design throughout. No abstract vehicle morphing, no
 </details>
 
 ### 错过公交后飞去上课
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7c3e1319/preview.jpg" alt="错过公交后飞去上课" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/00057830-c008-48ab-adf2-28cc16d42454.mp4) · 语言：en
 
@@ -2736,6 +2840,8 @@ NEGATIVE: no music, no score, no soundtrack; no cuts, no dissolves, no fades, no
 
 ### 长城工地的四人闲谈（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1b86dfaf/preview.jpg" alt="长城工地的四人闲谈（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/05089a36-def5-4cbe-ac61-9a8e6b0d88b1.mp4) · 语言：en
 
 <details>
@@ -2751,6 +2857,8 @@ An intimate, eye-level handheld camera is positioned closely among the four work
 </details>
 
 ### 闪光灯下的时尚人像特写
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d06324f8/preview.jpg" alt="闪光灯下的时尚人像特写" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d41c36a9-e6a3-4a1c-a065-53803eaec8b9.mp4) · 语言：zh-CN
 
@@ -2826,6 +2934,8 @@ An intimate, eye-level handheld camera is positioned closely among the four work
 
 ### 雨伞与咖啡的无声喜剧
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-e5251a4a/preview.jpg" alt="雨伞与咖啡的无声喜剧" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/a769dfcd-bc5e-4ee1-b5cd-eae7f9a1f0a4.mp4) · 语言：en
 
 <details>
@@ -2864,6 +2974,8 @@ STYLE: stylized 3D anime render, soft toon shading on detailed 3D characters, la
 
 ### 雨夜公路上的失控赛车与定格爆炸
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1da0a3e4/preview.jpg" alt="雨夜公路上的失控赛车与定格爆炸" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/34d2a565-6c98-44ef-a629-5a352397048a.mp4) · 语言：en
 
 <details>
@@ -2887,6 +2999,8 @@ Shot on 35mm anamorphic film, teal-and-orange grade, film grain, lens flares.
 
 ### 雨夜咖啡馆的闪电与叫号屏（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-c93eff88/preview.jpg" alt="雨夜咖啡馆的闪电与叫号屏（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/dac9d972-0ca0-4f83-84a0-333e47727fa0.mp4) · 语言：zh-CN
 
 <details>
@@ -2903,6 +3017,8 @@ Shot on 35mm anamorphic film, teal-and-orange grade, film grain, lens flares.
 </details>
 
 ### 雨夜洗衣店里的两位老友
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d2852ed3/preview.jpg" alt="雨夜洗衣店里的两位老友" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/09871910-1ba0-4041-9bd9-a7f5a6ee7800.mp4) · 语言：en
 
@@ -2945,6 +3061,8 @@ Spoken language: English only.
 
 ### 雨夜错过末班车的两人
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-a638b672/preview.jpg" alt="雨夜错过末班车的两人" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c945894f-ec24-4e47-964c-98b0b3b9296a.mp4) · 语言：en
 
 <details>
@@ -2981,6 +3099,8 @@ POSITIVE LOCKS: same faces, hair and uniforms for both characters in every shot;
 </details>
 
 ### 霓虹赛道上的赛车广告
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-4497bbed/preview.jpg" alt="霓虹赛道上的赛车广告" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/134ed5d9-5dea-49e5-ad49-8f745f94087f.mp4) · 语言：en
 
@@ -3098,6 +3218,8 @@ Subject appearance changes, body deformation, livery color change, wheel changes
 
 ### 露台上的慵懒早晨（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-e48a6816/preview.jpg" alt="露台上的慵懒早晨（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/e1c3bbbf-a5c3-4751-a058-6c9e5781757f.mp4) · 语言：en
 
 <details>
@@ -3116,6 +3238,8 @@ No posing, glamour, cinematic shots, stabilization, modern grading, or music. Na
 </details>
 
 ### 飞驰列车与骑马警长的运镜对照
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d098cf73/preview.jpg" alt="飞驰列车与骑马警长的运镜对照" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/13ce6488-262f-4f2e-9b27-563718651a43.mp4) · 语言：en
 
@@ -3145,6 +3269,8 @@ Do not slow the train down. Do not make the train drift gently. Do not make the 
 
 ### 高尔夫沙坑双球测试（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-6e190503/preview.jpg" alt="高尔夫沙坑双球测试（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c1df60de-ed61-4d34-a603-3d74c59f21f1.mp4) · 语言：en
 
 <details>
@@ -3163,6 +3289,8 @@ Do not slow the train down. Do not make the train drift gently. Do not make the 
 ## multi-shot-storytelling (27)
 
 ### Library Note — Silent High-School Youth Short
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/library-note-youth-short/preview.jpg" alt="Library Note — Silent High-School Youth Short" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/8b4ed9b9-5c66-4c49-b40c-a011d18ab44f.mp4) · 语言：zh-CN
 
@@ -3190,6 +3318,8 @@ Do not slow the train down. Do not make the train drift gently. Do not make the 
 </details>
 
 ### 从实验桌到 Kimi 字标
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-dfdf12b6/preview.jpg" alt="从实验桌到 Kimi 字标" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5c7a841a-3d20-4a45-8c79-8d9174ce27b0.mp4) · 语言：zh-CN
 
@@ -3297,6 +3427,8 @@ Do not slow the train down. Do not make the train drift gently. Do not make the 
 
 ### 健身房核心训练自拍（四模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-65488474/preview.jpg" alt="健身房核心训练自拍（四模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/a0e477a9-b6d9-4c60-bd56-5e86fe3cebef.mp4) · 语言：en
 
 <details>
@@ -3341,6 +3473,8 @@ A gym mat area in the evening — mirror wall nearby, water bottle on the floor,
 
 ### 冰川峡谷中的熔岩碰撞（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-18147d8a/preview.jpg" alt="冰川峡谷中的熔岩碰撞（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cf310057-95dd-4602-b74b-5e09182dc668.mp4) · 语言：en
 
 <details>
@@ -3353,6 +3487,8 @@ A river of molten lava flows through a glacier canyon at night. A wall of ice sl
 </details>
 
 ### 向日葵夜空下放飞星光
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b64b52ae/preview.jpg" alt="向日葵夜空下放飞星光" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/1552b251-36af-4304-99bf-b42f3f6bd094.mp4) · 语言：en
 
@@ -3373,6 +3509,8 @@ Sound: magical chimes, an orchestral swell, wind through the sunflowers.
 </details>
 
 ### 巫女平息风神与雷神之争
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-185bc0b1/preview.jpg" alt="巫女平息风神与雷神之争" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ec88cb5f-9519-4e0b-a505-8cd0c1ac1da6.mp4) · 语言：zh-CN
 
@@ -3490,6 +3628,8 @@ image1 と image2 は同じひとりの主人公。顔は常に image2 の顔の
 </details>
 
 ### 布拉格雨夜的时停对决
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-5150702e/preview.jpg" alt="布拉格雨夜的时停对决" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cd78f657-8bb2-4d23-9147-8db7950ad4c3.mp4) · 语言：zh-CN
 
@@ -3681,6 +3821,8 @@ Shot 1 と同じ位置・同じ構図のとても大きな引き。塔は画面�
 
 ### 无毛猫唱韩语生日歌
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-fb2d24bc/preview.jpg" alt="无毛猫唱韩语生日歌" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/844a4bce-9636-4b82-ae13-9f37ebb137dd.mp4) · 语言：en
 
 <details>
@@ -3713,6 +3855,8 @@ Lyrics, Korean, sung exactly:
 
 ### 暖灯玄关的归家一镜到底
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-54ec0cfe/preview.jpg" alt="暖灯玄关的归家一镜到底" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7403d582-e329-4791-a75f-6d6e9a2fabb8.mp4) · 语言：zh-CN
 
 <details>
@@ -3742,6 +3886,8 @@ Lyrics, Korean, sung exactly:
 </details>
 
 ### 暴雨废城的机甲突袭
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-07c1a9db/preview.jpg" alt="暴雨废城的机甲突袭" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9e9de308-223f-4a3e-94ed-4da2058257e9.mp4) · 语言：zh-CN
 
@@ -3786,6 +3932,8 @@ Lyrics, Korean, sung exactly:
 
 ### 曼哈顿雨夜的外卖骑手（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-216c8c67/preview.jpg" alt="曼哈顿雨夜的外卖骑手（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/036877ad-5c21-42b9-8fb3-971a9d3692a9.mp4) · 语言：en
 
 <details>
@@ -3798,6 +3946,8 @@ Night in Manhattan, heavy rain. A delivery cyclist in a yellow rain jacket speed
 </details>
 
 ### 橙发少女的 360 度角色转台
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-32a67930/preview.jpg" alt="橙发少女的 360 度角色转台" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/88b01be3-cafc-4206-a8bf-2f5875c11ddc.mp4) · 语言：zh-CN
 
@@ -3820,6 +3970,8 @@ Night in Manhattan, heavy rain. A delivery cyclist in a yellow rain jacket speed
 
 ### 水下教堂的发光水母（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b1181354/preview.jpg" alt="水下教堂的发光水母（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2cac580c-7d30-4c54-816b-8f4990a09fa8.mp4) · 语言：en
 
 <details>
@@ -3832,6 +3984,8 @@ Deep ocean abyss, a colossal bioluminescent jellyfish drifts through the ruins o
 </details>
 
 ### 涩谷屋顶的自拍大战
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-62e86d09/preview.jpg" alt="涩谷屋顶的自拍大战" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cd0dd4c6-be67-48c4-89e6-f3e3d0e2cf84.mp4) · 语言：zh-CN
 
@@ -3964,6 +4118,8 @@ Shot 1 と同じ、屋上に並ぶ2人を真正面から見る全身。後ろの
 
 ### 火星餐馆的机器人与奶昔（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-4f52b6d0/preview.jpg" alt="火星餐馆的机器人与奶昔（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/dfe00ff2-3d17-4df8-8f00-8fb2af5133ab.mp4) · 语言：en
 
 <details>
@@ -3976,6 +4132,8 @@ A bustling 1950s retro-futuristic diner on Mars at golden dusk, vibrant pastel c
 </details>
 
 ### 王女夺回王座（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-e90b9fb5/preview.jpg" alt="王女夺回王座（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9834eabb-0ff4-4499-b410-1e9c52ea7677.mp4) · 语言：zh-CN
 
@@ -4188,6 +4346,8 @@ image1 は、この作品の2人を並べたキャラクターシート。王女
 
 ### 玻璃蜂鸟的碎裂与重组
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-c84be2d5/preview.jpg" alt="玻璃蜂鸟的碎裂与重组" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/019bda10-6791-49ad-abab-0eac8efdad54.mp4) · 语言：en
 
 <details>
@@ -4201,6 +4361,8 @@ A glassblower's workshop at night, warm furnace glow. A blob of molten orange gl
 
 ### 粉裙少女伸手遮住镜头
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9359aa62/preview.jpg" alt="粉裙少女伸手遮住镜头" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/a6355f32-c99a-457f-9d46-a1fde9933e25.mp4) · 语言：zh-CN
 
 <details>
@@ -4213,6 +4375,8 @@ A glassblower's workshop at night, warm furnace glow. A blob of molten orange gl
 </details>
 
 ### 红色装甲逃离研究设施（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-390172d2/preview.jpg" alt="红色装甲逃离研究设施（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/fe52f90b-0696-4cad-b8ad-6edc394537d8.mp4) · 语言：zh-CN
 
@@ -4361,6 +4525,8 @@ PHOTOREAL CINEMATIC ESCAPE ACTION。総尺20秒、アスペクト比1:1、15の�
 
 ### 红衣球员的过人与低射（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-e3258047/preview.jpg" alt="红衣球员的过人与低射（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/fe291ac7-f49b-4b8d-a7cc-61888af6f4f3.mp4) · 语言：zh-CN
 
 <details>
@@ -4373,6 +4539,8 @@ PHOTOREAL CINEMATIC ESCAPE ACTION。総尺20秒、アスペクト比1:1、15の�
 </details>
 
 ### 调查船旁跃起的座头鲸（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-bea843e3/preview.jpg" alt="调查船旁跃起的座头鲸（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d4c6f18b-5c65-4d4f-a714-bb26f90b142b.mp4) · 语言：zh-CN
 
@@ -4404,6 +4572,8 @@ PHOTOREAL CINEMATIC ESCAPE ACTION。総尺20秒、アスペクト比1:1、15の�
 
 ### 赛博雨夜的摩托漂移（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7e129483/preview.jpg" alt="赛博雨夜的摩托漂移（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ed1cc3e3-525c-48f3-b20f-72a423089a18.mp4) · 语言：zh-CN
 
 <details>
@@ -4416,6 +4586,8 @@ PHOTOREAL CINEMATIC ESCAPE ACTION。総尺20秒、アスペクト比1:1、15の�
 </details>
 
 ### 逃出巨型文具世界
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-e9a1db00/preview.jpg" alt="逃出巨型文具世界" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/48b4b5d4-ff1a-4f63-953a-bbd4594778b1.mp4) · 语言：zh-CN
 
@@ -4604,6 +4776,8 @@ Shot 2 と同じ書斎。机の正面、胸の高さから。誰もいない椅�
 
 ### 金毛接住飞来的法棍
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-af84d24e/preview.jpg" alt="金毛接住飞来的法棍" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ba07b810-1a07-428e-b0fd-8794de97e1e3.mp4) · 语言：zh-CN
 
 <details>
@@ -4637,6 +4811,8 @@ Shot 2 と同じ書斎。机の正面、胸の高さから。誰もいない椅�
 
 ### 雪径上的红狐
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-db9c1cc4/preview.jpg" alt="雪径上的红狐" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/66d259b3-9792-4588-ae67-f737ee77d139.mp4) · 语言：en
 
 <details>
@@ -4650,6 +4826,8 @@ a red fox on a snowy path.
 
 ### 黑猫耳卡点变装
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-51d06b16/preview.jpg" alt="黑猫耳卡点变装" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cd7e447f-2879-4c36-92a1-51cceccf9e38.mp4) · 语言：zh-CN
 
 <details>
@@ -4662,6 +4840,8 @@ a red fox on a snowy path.
 </details>
 
 ### 黑猫贴纸卡点变装
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-a15c4a6e/preview.jpg" alt="黑猫贴纸卡点变装" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3951ff9a-c1f2-45f2-b625-8b211e7c576d.mp4) · 语言：zh-CN
 
@@ -4677,6 +4857,8 @@ a red fox on a snowy path.
 ## omni-reference (25)
 
 ### Rococo Garden Three-Room One-Take
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/rococo-garden-three-room-oner/preview.jpg" alt="Rococo Garden Three-Room One-Take" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/0b3445d5-9078-4c49-b3e8-b0f6189f23b3.mp4) · 语言：zh-CN
 
@@ -4714,6 +4896,8 @@ a red fox on a snowy path.
 </details>
 
 ### 从晚自习操场跑进草坪婚礼
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-88c20fb3/preview.jpg" alt="从晚自习操场跑进草坪婚礼" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/007d6e5e-219d-469d-997f-87a297a3b5b1.mp4) · 语言：zh-CN
 
@@ -4789,6 +4973,8 @@ a red fox on a snowy path.
 
 ### 八套高定色卡卡点换装
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-83628df6/preview.jpg" alt="八套高定色卡卡点换装" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cb42935f-25cc-4d9d-81b7-574d2e9469c0.mp4) · 语言：zh-CN
 
 <details>
@@ -4845,6 +5031,8 @@ NEGATIVE / 全片负面约束
 
 ### 千金淑猫的三段卡点变装
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-6e779932/preview.jpg" alt="千金淑猫的三段卡点变装" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d4709066-c03f-417f-aeee-5f7d0925f90e.mp4) · 语言：zh-CN · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
 <details>
@@ -4891,6 +5079,8 @@ NEGATIVE / 全片负面约束
 </details>
 
 ### 圣诞老人登上泰坦尼克号的浮门
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-737eb150/preview.jpg" alt="圣诞老人登上泰坦尼克号的浮门" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/114fd201-d38a-4559-915f-8527ffeb3827.mp4) · 语言：en
 
@@ -4968,6 +5158,8 @@ Make it look like a real Hollywood Christmas movie scene.
 
 ### 居家穿搭变装短片
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ebb51a35/preview.jpg" alt="居家穿搭变装短片" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/8ed328da-d4d3-46f4-95c5-f044acf394fd.mp4) · 语言：zh-CN
 
 <details>
@@ -5041,6 +5233,8 @@ NEGATIVE / 全片负面约束：
 
 ### 山间木屋里的火鸡与拥抱
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-eb13952d/preview.jpg" alt="山间木屋里的火鸡与拥抱" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/fd884f18-8876-4b11-8fc5-3f1040007852.mp4) · 语言：en
 
 <details>
@@ -5060,6 +5254,8 @@ Photorealistic real-life vertical 9:16 video. This is a NEW shot with a low came
 </details>
 
 ### 废墟骑士与三头犬
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ac09eb92/preview.jpg" alt="废墟骑士与三头犬" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/338df081-e42e-475a-aed8-a312a5e5efe3.mp4) · 语言：en
 
@@ -5096,6 +5292,8 @@ Keep: the Cerberus is a quadruped in every shot: it always stands, runs and figh
 
 ### 彩绘墙前的户外手势舞
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-eea76dc2/preview.jpg" alt="彩绘墙前的户外手势舞" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/e2f3816f-87e4-4f26-af87-6995bcd1c08a.mp4) · 语言：zh-CN
 
 <details>
@@ -5115,6 +5313,8 @@ Keep: the Cerberus is a quadruped in every shot: it always stands, runs and figh
 </details>
 
 ### 无底洞里走回来的鞋
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-bd4ae1e1/preview.jpg" alt="无底洞里走回来的鞋" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3cb8ab95-e891-4b12-9f62-afb844947ae3.mp4) · 语言：zh-CN
 
@@ -5183,6 +5383,8 @@ Keep: the Cerberus is a quadruped in every shot: it always stands, runs and figh
 
 ### 暮色人群中的拉焦人像
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-cb4e1a23/preview.jpg" alt="暮色人群中的拉焦人像" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/0ea7a407-5642-421d-816f-911fc166d950.mp4) · 语言：zh-CN
 
 <details>
@@ -5201,6 +5403,8 @@ Keep: the Cerberus is a quadruped in every shot: it always stands, runs and figh
 </details>
 
 ### 暴风雪后的雪板追逐
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ea3e77d5/preview.jpg" alt="暴风雪后的雪板追逐" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d2f9eab6-8225-4012-92dd-5086d9596091.mp4) · 语言：en
 
@@ -5549,6 +5753,8 @@ No injuries, no gore, no blast damage, no collisions hurting people; no extra li
 
 ### 水上综艺的螃蟹蹲挑战
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-5cbb8a2b/preview.jpg" alt="水上综艺的螃蟹蹲挑战" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/17e708ae-aaf6-4ee9-bc14-aed4351abc32.mp4) · 语言：zh-CN
 
 <details>
@@ -5777,6 +5983,8 @@ No injuries, no gore, no blast damage, no collisions hurting people; no extra li
 </details>
 
 ### 牛仔布包的工艺广告
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1a25907a/preview.jpg" alt="牛仔布包的工艺广告" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5534815a-f81a-4c41-93d7-9680e93b062e.mp4) · 语言：en
 
@@ -6009,6 +6217,8 @@ Synchronized craft sounds plus the single final reveal impact.
 
 ### 电竞椅上的手机挡脸自拍
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d746e474/preview.jpg" alt="电竞椅上的手机挡脸自拍" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f84b9c70-58a3-4fe1-85db-7bc11e0a15e2.mp4) · 语言：zh-CN
 
 <details>
@@ -6021,6 +6231,8 @@ Synchronized craft sounds plus the single final reveal impact.
 </details>
 
 ### 第一视角穿越废弃城市
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-e432bfdb/preview.jpg" alt="第一视角穿越废弃城市" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/a9be04a7-4e87-40c5-afb8-ad939ccbcb5e.mp4) · 语言：en
 
@@ -6048,6 +6260,8 @@ AUDIO: loud high-pitched drone motor whine rising and falling with the throttle,
 </details>
 
 ### 米兰时装系列发布之夜
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-245a9427/preview.jpg" alt="米兰时装系列发布之夜" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2771abe7-2ab9-4f90-9849-5830bcc6076f.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -6162,6 +6376,8 @@ Authentic, legible signage. No invented text or gibberish. No subtitles, caption
 
 ### 红衣枪客与白衣剑客
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-da31aafa/preview.jpg" alt="红衣枪客与白衣剑客" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/548fbf69-73af-4d79-a875-dc674bc364cc.mp4) · 语言：zh-CN
 
 <details>
@@ -6230,6 +6446,8 @@ Authentic, legible signage. No invented text or gibberish. No subtitles, caption
 
 ### 美式餐馆的时间静止（模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-2de15d3b/preview.jpg" alt="美式餐馆的时间静止（模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c2ca1a23-881b-41e3-9532-ce737bf425af.mp4) · 语言：en
 
 <details>
@@ -6254,6 +6472,8 @@ Photorealistic, ultra-detailed fluid and object physics, perfect volume and surf
 </details>
 
 ### 蚊子视角的潜行游戏（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1b4a5c7d/preview.jpg" alt="蚊子视角的潜行游戏（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/47f6a219-dcc2-45e5-b1f5-00033bbc623f.mp4) · 语言：en
 
@@ -6484,6 +6704,8 @@ No exaggerated electronic gaming sound effects.
 
 ### 雨天公交站的七套换装
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-c69347ab/preview.jpg" alt="雨天公交站的七套换装" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/aa489226-dd12-4b00-8870-bf11db7f620b.mp4) · 语言：zh-CN
 
 <details>
@@ -6519,6 +6741,8 @@ No exaggerated electronic gaming sound effects.
 </details>
 
 ### 雪夜冰面上的圣诞钱包（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d087ad25/preview.jpg" alt="雪夜冰面上的圣诞钱包（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3c394cef-f67c-44c1-a2e5-0f33e3ae451a.mp4) · 语言：en
 
@@ -6584,6 +6808,8 @@ No cuts, jump cuts, fades, dissolves, flash transitions, camera stopping and res
 
 ### 饭桌前的手机实拍感
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-970da26f/preview.jpg" alt="饭桌前的手机实拍感" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3372c1b5-62b1-47e1-9bea-6630f19909b0.mp4) · 语言：zh-CN
 
 <details>
@@ -6616,6 +6842,8 @@ Shot 11：硬切后右下前景已空，黑碗已经在她左手里：她从碗�
 
 ### 首尔霓虹街头的双人舞
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-8fa7e61c/preview.jpg" alt="首尔霓虹街头的双人舞" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/fa0df29f-cb04-4a9a-9177-98bcc7175127.mp4) · 语言：en
 
 <details>
@@ -6636,6 +6864,8 @@ Shot 11：硬切后右下前景已空，黑碗已经在她左手里：她从碗�
 </details>
 
 ### 麻省理工校园的一天
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b01d7382/preview.jpg" alt="麻省理工校园的一天" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7a0df788-ee12-4f0c-a6cd-eba42ba1d076.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -6724,6 +6954,8 @@ Accurate MIT signage. No gibberish text, visual morphing or artificial transitio
 ## anime-animation (17)
 
 ### A 30-second pop-art paper collage in motion
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/pop-art-paper-collage.webp" alt="A 30-second pop-art paper collage in motion" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128419327905046819) · 作者：@su_nagomi · 语言：ja
 
@@ -6905,6 +7137,8 @@ CUTごとにカメラの移動方向と速度に変化があること。
 
 ### A blind swordsman in a dark folktale
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/blind-swordsman-folktale.webp" alt="A blind swordsman in a dark folktale" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125791629982437711) · 作者：@oggii_0 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -6917,6 +7151,8 @@ Create a 15-second cinematic 2D animated dark-folklore sequence featuring a blin
 </details>
 
 ### A hand-drawn miniature adventurer
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/hand-drawn-miniature-adventurer.webp" alt="A hand-drawn miniature adventurer" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125940546598293935) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -6975,6 +7211,8 @@ No 3D rendering, photorealism, live-action, CGI, anime styling, character duplic
 
 ### A late-1980s OVA sci-fi fight in 20 shots
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/ova-sci-fi-fight.webp" alt="A late-1980s OVA sci-fi fight in 20 shots" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127611809943450073) · 作者：@Iancu_ai · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -7026,6 +7264,8 @@ SOUND: wind, the rising buzz of the drone swarm, sharp retro laser shots, small 
 
 ### A miniature athlete in a giant sports shop
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/miniature-athlete-sports-shop.webp" alt="A miniature athlete in a giant sports shop" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125869765927596471) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -7060,6 +7300,8 @@ NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated characte
 </details>
 
 ### A miniature explorer in a live-action city
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/miniature-explorer-live-city.webp" alt="A miniature explorer in a live-action city" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125654313825628182) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -7097,6 +7339,8 @@ AUDIO: No dialogue and no narration. Use immersive New York street ambience, dis
 </details>
 
 ### A needle-felt caravan across 11 Silk Road cities
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/needle-felt-silk-road-caravan.webp" alt="A needle-felt caravan across 11 Silk Road cities" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129471769249743234) · 作者：@doctorwasif · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -7137,6 +7381,8 @@ WORKFLOW: Generate a close-up caravan preview still FIRST. Wait for my approval 
 
 ### A rainy night at a countryside train station
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/rainy-countryside-train-station.webp" alt="A rainy night at a countryside train station" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128927343750025564) · 作者：@LudovicCreator · 语言：en
 
 <details>
@@ -7176,6 +7422,8 @@ POSITIVE LOCKS: same faces, hair and uniforms for both characters in every shot;
 </details>
 
 ### A steampunk anime promo with narration
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/steampunk-anime-promo.webp" alt="A steampunk anime promo with narration" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128668385755992400) · 作者：@maell55 · 语言：en
 
@@ -7275,6 +7523,8 @@ The atmosphere blends technological wonder with approaching danger, suggesting a
 
 ### A tiny delivery cyclist in a giant city
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/tiny-delivery-cyclist.webp" alt="A tiny delivery cyclist in a giant city" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125574502285529485) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -7288,6 +7538,8 @@ Combine expressive hand-drawn 2D animation with photorealistic urban environment
 </details>
 
 ### A tiny kitchen crew cooks a giant breakfast
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/tiny-kitchen-crew-breakfast.webp" alt="A tiny kitchen crew cooks a giant breakfast" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125832298574590127) · 作者：@RuzainaMeer · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -7317,6 +7569,8 @@ IMPORTANT: Every scene must connect naturally to the next. Avoid sudden cuts, in
 </details>
 
 ### Animated romantic ocean adventure comparison
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/romantic-ocean-adventure-2d.webp" alt="Animated romantic ocean adventure comparison" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126543884130148365) · 作者：@saniaspeaks_ · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -7360,6 +7614,8 @@ The final result should look like a beautiful, professionally hand-painted 2D an
 </details>
 
 ### Cinematic action in a dim corridor
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/dim-corridor-anime-action.webp" alt="Cinematic action in a dim corridor" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125812181040242977) · 作者：@studio_oneroom · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -7507,6 +7763,8 @@ cut14:
 
 ### Dad's little sous-chef
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/dads-little-sous-chef.webp" alt="Dad's little sous-chef" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125522773258952776) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -7558,6 +7816,8 @@ Negative: No distorted faces, extra fingers, flickering, scene jumps, subtitles,
 </details>
 
 ### Night stalls in Bangkok
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/bangkok-night-stalls.webp" alt="Night stalls in Bangkok" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125779677528863023) · 作者：@studio_oneroom · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -7661,6 +7921,8 @@ cut13:
 
 ### A Character Speaks a Line in a Real Location
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/character-speaks-real-location.webp" alt="A Character Speaks a Line in a Real Location" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/higgsfield-guide-01) · 作者：Higgsfield (blog) · 语言：en
 
 <details>
@@ -7719,6 +7981,8 @@ POSITIVE LOCKS: the fire always stays in the right foreground and the man always
 
 ### A shop owner speaking to camera
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/shop-owner-to-camera.webp" alt="A shop owner speaking to camera" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-dialogue-00) · 作者：Runware (docs) · 语言：en
 
 <details>
@@ -7731,6 +7995,8 @@ A vertical testimonial clip for a small business. The owner of a neighborhood bi
 </details>
 
 ### Actor monologue comparison in a therapist office
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/therapist-office-monologue.webp" alt="Actor monologue comparison in a therapist office" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126620061158834414) · 作者：@gillesguerraz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -7776,6 +8042,8 @@ POSITIVE LOCKS: no people; no text or letters anywhere; the pool stays turquoise
 </details>
 
 ### An autumn confession in a Korean romance
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/korean-romance-autumn-confession.webp" alt="An autumn confession in a Korean romance" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125578530272821680) · 作者：@johnAGI168 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
 
@@ -7871,6 +8139,8 @@ Locked medium close-up of a friendly tech founder seated in a dark acoustically 
 
 ### Effects only, synced to the zipper and her steps
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/zipper-sync-effects-only.webp" alt="Effects only, synced to the zipper and her steps" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-dialogue-02) · 作者：Runware (docs) · 语言：en
 
 <details>
@@ -7962,6 +8232,8 @@ Medium close-up of a tired detective sitting inside a parked sedan at night, war
 
 ### Spanish
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/spanish-dialogue.webp" alt="Spanish" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-dialogue-04) · 作者：Runware (docs) · 语言：en
 
 <details>
@@ -7975,6 +8247,8 @@ A vertical travel clip. A tour guide in her late twenties with a straw sun hat a
 
 ### Three lines from two speakers, each in its own time slot
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/two-speakers-three-lines.webp" alt="Three lines from two speakers, each in its own time slot" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-dialogue-01) · 作者：Runware (docs) · 语言：en
 
 <details>
@@ -7987,6 +8261,8 @@ A short scene for an eyewear store's social ad. 0–4 s: medium shot of a woman 
 </details>
 
 ### Timed Scene With Three Shots
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/timed-scene-three-shots.webp" alt="Timed Scene With Three Shots" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/higgsfield-guide-09) · 作者：Higgsfield (blog) · 语言：en
 
@@ -8021,6 +8297,8 @@ POSITIVE LOCKS: the clerk is always on the left behind the counter and the custo
 
 ### Two chess players and a familiar trap
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/chess-players-familiar-trap.webp" alt="Two chess players and a familiar trap" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125722448368951719) · 作者：@HelmyPad · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -8035,6 +8313,8 @@ Two elderly friends play chess on a stone table in a sunny park. One moves a kni
 ## dialogue-lip-sync (15)
 
 ### Rainy Night Cafe Boarding Pass
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/rainy-cafe-boarding-pass/preview.jpg" alt="Rainy Night Cafe Boarding Pass" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/74ab8314-1821-4d7e-bd69-c39b4e840ba8.mp4) · 语言：zh-CN
 
@@ -8105,6 +8385,8 @@ Negative:
 
 ### 出差归来时的门口迎接
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-db19eea5/preview.jpg" alt="出差归来时的门口迎接" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/28ed7ed5-58ba-41f7-8187-645a9feb7430.mp4) · 语言：zh-CN
 
 <details>
@@ -8131,6 +8413,8 @@ Negative:
 </details>
 
 ### 咖啡馆里的韩语直球告白
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-096b8095/preview.jpg" alt="咖啡馆里的韩语直球告白" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4df4f13e-5c25-44ea-a5fd-02abb32c09c1.mp4) · 语言：zh-CN
 
@@ -8245,6 +8529,8 @@ NEGATIVE / 全片负面约束：
 
 ### 女武士对战八岐大蛇
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-5988619f/preview.jpg" alt="女武士对战八岐大蛇" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f669a3c7-265a-4088-8d15-e93306252ab9.mp4) · 语言：zh-CN
 
 <details>
@@ -8289,6 +8575,8 @@ NEGATIVE / 全片负面约束：
 </details>
 
 ### 小狗第一次见到雪
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-cf85eeb8/preview.jpg" alt="小狗第一次见到雪" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/90f86e27-9a1a-4e05-af57-8e06ab1c7d93.mp4) · 语言：zh-CN
 
@@ -8447,6 +8735,8 @@ generation_requirements:纯文本生成，无输入图像 | 剪切：四次，�
 
 ### 日式小巷的时间暂停闹剧
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-297c16a6/preview.jpg" alt="日式小巷的时间暂停闹剧" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/25dae917-43ad-4649-94e2-0a7a3f5b8048.mp4) · 语言：zh-CN
 
 <details>
@@ -8523,6 +8813,8 @@ NEGATIVE / 全片负面约束：
 </details>
 
 ### 日式小巷里消失的矿泉水瓶
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-fcb5a891/preview.jpg" alt="日式小巷里消失的矿泉水瓶" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/b9c80642-cc34-49b2-9810-5161565cd005.mp4) · 语言：zh-CN
 
@@ -8606,6 +8898,8 @@ That woman clothes change colour
 
 ### 暖阳下的韩剧式告白
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-43073406/preview.jpg" alt="暖阳下的韩剧式告白" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/fcf92f10-3380-40ee-9315-a619526394f5.mp4) · 语言：zh-CN
 
 <details>
@@ -8687,6 +8981,8 @@ NEGATIVE / 全片负面约束：
 </details>
 
 ### 桌面女孩把光标扔进回收站
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-fb91acf1/preview.jpg" alt="桌面女孩把光标扔进回收站" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/75124f2b-5684-4af1-b4ec-279943049ceb.mp4) · 语言：zh-CN
 
@@ -8829,6 +9125,8 @@ NEGATIVE / 全片负面约束：
 
 ### 老灯塔看守人的四镜头角色设定片
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-95624f4c/preview.jpg" alt="老灯塔看守人的四镜头角色设定片" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/1363e548-fd70-4803-8115-658699799164.mp4) · 语言：zh-CN
 
 <details>
@@ -8937,6 +9235,8 @@ generation_requirements:参考锁定：ref_keeper的胡须、帽子、外套和�
 
 ### 耗时七十年的圣诞魔术
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-0120c340/preview.jpg" alt="耗时七十年的圣诞魔术" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f4063e4e-2839-4ead-bacc-9f2e883cc942.mp4) · 语言：en
 
 <details>
@@ -8976,6 +9276,8 @@ NEGATIVE — no text, no subtitles, no logos, no watermark, no changing faces or
 
 ### 酒店窗边的失眠夜话
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-2ba7435a/preview.jpg" alt="酒店窗边的失眠夜话" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/25c120a4-a8b6-4a78-aa79-5e52ed315e1e.mp4) · 语言：zh-CN
 
 <details>
@@ -9006,6 +9308,8 @@ Clip 2 场2 总时长 30s
 </details>
 
 ### 雨夜加油站的骑手对峙（模型对照）
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-5202eaac/preview.jpg" alt="雨夜加油站的骑手对峙（模型对照）" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/382000a3-ce38-46e4-a616-f35f845ac22b.mp4) · 语言：en
 
@@ -9047,6 +9351,8 @@ Spoken language: English only.
 
 ### 雨夜走廊里的沉默问答
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-65f4e52b/preview.jpg" alt="雨夜走廊里的沉默问答" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/64cd3363-8dfc-4a71-bef7-034b4f48dd89.mp4) · 语言：zh-CN
 
 <details>
@@ -9077,6 +9383,8 @@ Clip 1 场1 总时长 30s
 </details>
 
 ### 黑板前的排列组合练习
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-33ecff70/preview.jpg" alt="黑板前的排列组合练习" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/e9f1b1e9-4358-40d0-a0ba-d2ce7c4abeb4.mp4) · 语言：zh-CN
 
@@ -9123,6 +9431,8 @@ Clip 1 场1 总时长 30s
 
 ### A 30-second, five-shot ad from one request
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/five-shot-ad-one-request.webp" alt="A 30-second, five-shot ad from one request" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-long-14) · 作者：Runware (docs) · 语言：en
 
 <details>
@@ -9135,6 +9445,8 @@ A 30-second commercial for a folding electric scooter, five shots joined by hard
 </details>
 
 ### A busy morning in twelve home-video shots
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/twelve-home-video-shots.webp" alt="A busy morning in twelve home-video shots" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125869111775461507) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -9182,6 +9494,8 @@ Consistency and quality: Preserve the woman's identity, clothing, dog appearance
 </details>
 
 ### A Creative Life in Fukuoka Studio
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/fukuoka-studio-creative-life.webp" alt="A Creative Life in Fukuoka Studio" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127493958016090272) · 作者：@PrometheanAIX · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -9269,6 +9583,8 @@ No subtitles or on-screen text.
 
 ### A Jeju summer on a family camcorder
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/jeju-summer-camcorder.webp" alt="A Jeju summer on a family camcorder" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125803088523231600) · 作者：@SimplyAnnisa · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -9317,6 +9633,8 @@ Overall feeling: A beautiful forgotten summer memory captured on an old family c
 
 ### A live-action car commercial in the desert
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/desert-car-commercial.webp" alt="A live-action car commercial in the desert" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126727124916584781) · 作者：@shikoba_86 · 语言：en
 
 <details>
@@ -9331,6 +9649,8 @@ tested on @YouArtStudio
 </details>
 
 ### A master chef's food commercial
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/master-chef-food-commercial.webp" alt="A master chef's food commercial" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125853960187888050) · 作者：@ChillaiKalan__ · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -9350,6 +9670,8 @@ BGM: Sophisticated jazz mixed with rhythmic kitchen sounds, knife impacts, sizzl
 </details>
 
 ### A twelve-shot retro fashion campaign with five models
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/retro-fashion-twelve-shots.webp" alt="A twelve-shot retro fashion campaign with five models" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128933879998451879) · 作者：@minuitIA · 语言：en
 
@@ -9404,6 +9726,8 @@ no music, no subtitle
 
 ### A winter day from a camera roll
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/winter-day-camera-roll.webp" alt="A winter day from a camera roll" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125844812167569730) · 作者：@Ciri_ai · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -9432,6 +9756,8 @@ Maintain identical facial features, clothing, hairstyle, and body proportions th
 </details>
 
 ### An independent musician working in a recording studio
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/seoul-musician-recording-studio.webp" alt="An independent musician working in a recording studio" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128080448504865092) · 作者：@PrometheanAIX · 语言：en
 
@@ -9571,6 +9897,8 @@ No subtitles, captions or on-screen titles.
 
 ### Motorcycle journey through the Himalayan mountains
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/himalayan-motorcycle-journey.webp" alt="Motorcycle journey through the Himalayan mountains" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127994234057765198) · 作者：@saniaspeaks_ · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
 <details>
@@ -9676,6 +10004,8 @@ She looks toward the valley and takes a deep breath.
 
 ### One Hit fashion lookbook
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/one-hit-fashion-lookbook.webp" alt="One Hit fashion lookbook" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125557298135245012) · 作者：@joshesye · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -9763,6 +10093,8 @@ Final result should feel like a high-end Korean fashion campaign mixed with a Y2
 
 ### Purpose, camera, action, subject, light and audio, a clause each
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/six-clause-prompt-structure.webp" alt="Purpose, camera, action, subject, light and audio, a clause each" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-prompting-18) · 作者：Runware (docs) · 语言：en
 
 <details>
@@ -9776,6 +10108,8 @@ A product demo for a robot vacuum. A low tracking shot follows the robot at floo
 
 ### The city bows down for a Parisian coffee
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/parisian-coffee-city-bows.webp" alt="The city bows down for a Parisian coffee" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795679201304780) · 作者：@Ciri_ai · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -9788,6 +10122,8 @@ THE GENTLEWOMAN 02 — THE ART OF NOT CARING. CLIP 2: THE CITY BOWS DOWN. Create
 </details>
 
 ### UGC ad of a man unboxing multivitamins
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/multivitamin-unboxing-ugc-ad.webp" alt="UGC ad of a man unboxing multivitamins" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128372104793919518) · 作者：@abs_crea8or · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -9881,6 +10217,8 @@ The final result should look like a genuine viral product-review video filmed by
 
 ### A cheetah chase across the savannah
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/cheetah-savannah-chase.webp" alt="A cheetah chase across the savannah" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125537498659225849) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -9901,6 +10239,8 @@ Global style lock: photoreal cinematic FPV; the camera stays low, the animals st
 </details>
 
 ### A desert action sequence in widescreen
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/desert-action-widescreen.webp" alt="A desert action sequence in widescreen" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125654127535665301) · 作者：@aanggaamc · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -10306,6 +10646,8 @@ Premium grounded live-action cinematic photorealism, authentic Japanese supernat
 
 ### A mountain chase down a scree chute
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/mountain-scree-chase.webp" alt="A mountain chase down a scree chute" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125719013473014266) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -10328,6 +10670,8 @@ Global style lock: photoreal cinematic FPV; the chase only goes DOWN, nothing ri
 </details>
 
 ### A night motorcycle chase in one unbroken take
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/night-motorcycle-chase-one-take.webp" alt="A night motorcycle chase in one unbroken take" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128074198404997574) · 作者：@anditiarizki · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -10438,6 +10782,8 @@ NEGATIVE: no cuts, no dissolves, no fades, no second angle; no zoom, no smooth c
 
 ### A racing final decided in milliseconds
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/racing-final-milliseconds.webp" alt="A racing final decided in milliseconds" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126045556946731324) · 作者：@Hope_Ai01 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -10474,6 +10820,8 @@ AVOID: Slow motion, crashes, fire, blood, real car brand logos, cartoon look, sl
 </details>
 
 ### A stone beast rampages through a downtown intersection
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/stone-beast-downtown-rampage.webp" alt="A stone beast rampages through a downtown intersection" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127750955588571286) · 作者：@0kncn · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -10566,6 +10914,8 @@ No subtitles, no on-screen text, no watermarks.
 
 ### A superheroine against a giant creature in 24 shots
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/superheroine-vs-giant-creature.webp" alt="A superheroine against a giant creature in 24 shots" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127711810220601643) · 作者：@anditiarizki · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -10643,6 +10993,8 @@ AVOID: a window frame, glass or wall in front of the lens; a visible sun disc, a
 
 ### An FPV flight through the age of dinosaurs
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/fpv-dinosaur-flight.webp" alt="An FPV flight through the age of dinosaurs" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125373412910747712) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
 <details>
@@ -10663,6 +11015,8 @@ Global style lock: cinematic photoreal FPV documentary footage, consistent creat
 </details>
 
 ### An old-school Hong Kong kung fu sequence
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/hong-kong-kung-fu-sequence.webp" alt="An old-school Hong Kong kung fu sequence" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125950604694667400) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -10899,6 +11253,8 @@ masterpiece, highest quality，1970 年代香港武侠片质感。
 
 ### Bus rescue on a collapsing bridge
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/bus-rescue-bridge-collapse.webp" alt="Bus rescue on a collapsing bridge" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127865733858394435) · 作者：@Hope_Ai01 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
 <details>
@@ -10920,6 +11276,8 @@ Medium shot in pouring rain at night as the female uniform officer steps out of 
 </details>
 
 ### Open world gaming livestream using MAGI-2 on AZ8
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/open-world-game-livestream.webp" alt="Open world gaming livestream using MAGI-2 on AZ8" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126644451611123786) · 作者：@abs_crea8or · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -10948,6 +11306,8 @@ The final result must look like an authentic PC gaming livestream recording, not
 
 ### Robot boxing in an industrial arena
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/robot-boxing-arena.webp" alt="Robot boxing in an industrial arena" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125775625797632020) · 作者：@VirgowatiShema · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -10960,6 +11320,8 @@ A premium futuristic robot boxing match inside a huge industrial arena. Two athl
 </details>
 
 ### Two machines face off in neon rain
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/machines-face-off-neon-rain.webp" alt="Two machines face off in neon rain" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125794173051953252) · 作者：@VirgowatiShema · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -10975,6 +11337,8 @@ A cinematic ultra-realistic battle in a rain-soaked futuristic city at night. A 
 ## comedy-skits (13)
 
 ### A bedroom scare with a funny ending
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/bedroom-scare-funny-ending.webp" alt="A bedroom scare with a funny ending" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129523749208621212) · 作者：@anditiarizki · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -11021,6 +11385,8 @@ Avoid: a dark room, army green walls, rushed movement, fast motion, skipped reac
 
 ### A cat on a vintage Lisbon tram
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/cat-on-lisbon-tram.webp" alt="A cat on a vintage Lisbon tram" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126304231179309362) · 作者：@doctorwasif · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
 <details>
@@ -11044,6 +11410,8 @@ Diegetic sound only and absolutely no background music, not even at the end: tra
 
 ### A day in London
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/day-in-london.webp" alt="A day in London" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125945816229859418) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -11060,6 +11428,8 @@ Make this short, cinematic and entertaining, with seven fast-paced London sequen
 </details>
 
 ### A laundromat mix-up turns into a dinner date
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/laundromat-dinner-date.webp" alt="A laundromat mix-up turns into a dinner date" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127559539738415615) · 作者：@Kiber_Alla · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -11294,6 +11664,8 @@ generation_requirements:纯文本生成，无输入图像 | 剪切：五次，�
 
 ### A marriage proposal at the market
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/market-marriage-proposal.webp" alt="A marriage proposal at the market" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125929153639936164) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -11507,6 +11879,8 @@ masterpiece, highest quality，1970 年代香港武侠片生活段落质感。
 
 ### A routine stop through a body camera
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/body-camera-routine-stop.webp" alt="A routine stop through a body camera" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125873134322733507) · 作者：@weiinberg · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -11582,6 +11956,8 @@ with the action. No background music, dialogue, or subtitles.
 </details>
 
 ### Dart and arrow trend at a wedding banquet
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/wedding-banquet-dart-chase.webp" alt="Dart and arrow trend at a wedding banquet" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126127498358649073) · 作者：@VeraVCreates · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -11676,6 +12052,8 @@ The dart flies one dead-straight line along the aisle's center axis at a constan
 
 ### Deadpan comedy in a busy London market
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/deadpan-london-market.webp" alt="Deadpan comedy in a busy London market" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126931669081112858) · 作者：@meng_dagg695 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
 <details>
@@ -11718,6 +12096,8 @@ LOCKS: Exactly one featured person, HERO. Walks RIGHT to LEFT along kerb; umbrel
 </details>
 
 ### In a hurry from bedroom to taxi
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/bedroom-to-taxi-rush.webp" alt="In a hurry from bedroom to taxi" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125863211102802157) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -11770,6 +12150,8 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 ### Third-person open-world crime game comedy short
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/open-world-crime-game-comedy.webp" alt="Third-person open-world crime game comedy short" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128088641042043112) · 作者：@auqibhabib · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
 <details>
@@ -11782,6 +12164,8 @@ Photorealistic comedy short, 16:9. The full frame shows third-person open-world 
 </details>
 
 ### Three brothers meet a drunken master
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/three-brothers-drunken-master.webp" alt="Three brothers meet a drunken master" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125909905882415605) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -12040,6 +12424,8 @@ POSITIVE LOCKS: the same woman, hair, coat, scarf, cup and seat for the whole ta
 
 ### A giant black bird on the observation deck
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/giant-black-bird-deck.webp" alt="A giant black bird on the observation deck" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125963692999328074) · 作者：@MinaminAiXX · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -12065,6 +12451,8 @@ POSITIVE LOCKS: the same woman, hair, coat, scarf, cup and seat for the whole ta
 </details>
 
 ### A knight faces Cerberus on the stone steps
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/knight-faces-cerberus.webp" alt="A knight faces Cerberus on the stone steps" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795267643589086) · 作者：@AwajiAqua · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
 
@@ -12099,6 +12487,8 @@ Keep: the Cerberus is a quadruped in every shot: it always stands, runs and figh
 </details>
 
 ### A shrine-festival swordswoman against a masked dancer in 25 cuts
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/shrine-festival-swordswoman.webp" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129055603310125203) · 作者：@ai_lifehack55 · 语言：ja · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -12327,6 +12717,8 @@ BGM や音楽、祭り囃子、楽器の音、歌を足さない。文字なし�
 
 ### A silver spacecraft dives into an awakening alien machine
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/spacecraft-dives-alien-machine.webp" alt="A silver spacecraft dives into an awakening alien machine" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128634073547473099) · 作者：@AllaAisling · 语言：en
 
 <details>
@@ -12356,6 +12748,8 @@ Made with MAGI-2 in @openart_ai
 
 ### A wizard against a red wraith in a twilight meadow
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/wizard-vs-red-wraith.webp" alt="A wizard against a red wraith in a twilight meadow" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127854969743352141) · 作者：@0xKiriKev · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -12376,6 +12770,8 @@ SOUND (premium, loud, crisp, full-range, never muffled): high-tempo epic orchest
 </details>
 
 ### Eyewitness phone footage of a giant ship over New York
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/eyewitness-giant-ship-nyc.webp" alt="Eyewitness phone footage of a giant ship over New York" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127860449534202061) · 作者：@Nick_mmmAI · 语言：en
 
@@ -12403,6 +12799,8 @@ Sound: wind on the mic, a deep growing hum, the roar of the swarm.
 </details>
 
 ### Five art styles in one continuous take
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/five-art-styles-one-take.webp" alt="Five art styles in one continuous take" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125658296052813844) · 作者：@Dheepanratnam · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -12461,6 +12859,8 @@ Audio: steady soft wind throughout and a single gentle solo piano melody that sl
 </details>
 
 ### Skyfall Protocol in ten timed shots
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/skyfall-protocol-ten-shots.webp" alt="Skyfall Protocol in ten timed shots" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125765023653843175) · 作者：@MaAyyoub · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -12717,6 +13117,8 @@ generation_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面
 
 ### Sunken Stone Town
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/sunken-stone-town.webp" alt="Sunken Stone Town" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125953898360029477) · 作者：@akakuma0219 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -12784,6 +13186,8 @@ generation_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面
 
 ### The door in the sky
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/door-in-the-sky.webp" alt="The door in the sky" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125650981350428965) · 作者：@Naiknelofar788 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -12801,6 +13205,8 @@ Create a breathtaking 15-second cinematic fantasy short film titled “THE DOOR 
 </details>
 
 ### The wooden faerie queen at dawn
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/wooden-faerie-queen-dawn.webp" alt="The wooden faerie queen at dawn" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125709346759929957) · 作者：@maxescu · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -12873,6 +13279,8 @@ Queen Ashwen keeps exactly the design of the supplied sheet in every shot: the h
 
 ### A city escape and a superhero reveal
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/poster-53cbde8cbffb8071.jpg" alt="A city escape and a superhero reveal" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -12909,6 +13317,8 @@ No identity change, no face distortion, no extra protagonists, no duplicate char
 
 ### A galaxy in the cranberry sauce
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-galaxy-in-the-cranberry-sauce/poster-4969ee4a92936b74.jpg" alt="A galaxy in the cranberry sauce" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -12932,6 +13342,8 @@ Photorealistic fruit texture, believable liquid viscosity, sophisticated studio 
 
 ### A schoolgirl's telekinetic outburst
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/poster-6e12cf0ac4fef097.jpg" alt="A schoolgirl's telekinetic outburst" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -12944,6 +13356,8 @@ In a telekinetic action scene, a South Korean high school girl in a white short-
 </details>
 
 ### A transformation at the cliff edge
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-transformation-at-the-cliff-edge/poster-35c37a224bb23711.jpg" alt="A transformation at the cliff edge" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Refiner_Studio · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -13008,6 +13422,8 @@ Throughout: smooth, steady camera motion; stable anatomy, face and hands; exactl
 
 ### An encounter at the Colosseum
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/poster-9b9364a10fb4953f.jpg" alt="An encounter at the Colosseum" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@MinaminAiXX · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -13034,6 +13450,8 @@ Throughout: smooth, steady camera motion; stable anatomy, face and hands; exactl
 
 ### Christmas beneath the ocean
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/poster-e94acce6fb8c4304.jpg" alt="Christmas beneath the ocean" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -13056,6 +13474,8 @@ Maintain the octopus's eight tentacles and consistent anatomy. Convincing underw
 </details>
 
 ### One dinner table in eight settings
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/poster-9f7a69e2726a7fcd.jpg" alt="One dinner table in eight settings" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -13080,6 +13500,8 @@ Preserve exact character identity, table dimensions, tableware placement and uni
 </details>
 
 ### Purple thunder on the battlefield
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/purple-thunder-on-the-battlefield/poster-ce54959ef6102ceb.jpg" alt="Purple thunder on the battlefield" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -13203,6 +13625,8 @@ END EXACTLY AT 15 SECONDS, 16:9.
 
 ### The dream after Thanksgiving dinner
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/poster-43b1c8e533fe935a.jpg" alt="The dream after Thanksgiving dinner" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -13225,6 +13649,8 @@ Maintain the protagonist's facial identity and clothing across the realistic and
 </details>
 
 ### The gears inside a countryside castle
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/poster-10431d91c77cec48.jpg" alt="The gears inside a countryside castle" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@deebeeeff · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -13255,6 +13681,8 @@ Use natural sound throughout. No dialogue or on-screen text.
 </details>
 
 ### The woodcutter and the breathing hillside
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/poster-53f8013b7e0b4245.jpg" alt="The woodcutter and the breathing hillside" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -13305,6 +13733,8 @@ LOCKS: chop, the hill shudders, ground splits, the giant rises, the eye opens, t
 
 ### Two streaks of light in a bamboo forest
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/poster-fe72ce2159a2dc9c.jpg" alt="Two streaks of light in a bamboo forest" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en
 
 <details>
@@ -13353,6 +13783,8 @@ POSITIVE LOCKS: same faces, costumes and weapons throughout; real operator weigh
 
 ### A 30-second seamless loop that opens on a Midjourney frame
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/midjourney-frame-seamless-loop.webp" alt="A 30-second seamless loop that opens on a Midjourney frame" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126392321587720222) · 作者：@minuitIA · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -13377,6 +13809,8 @@ No photorealism, no 3D rendering, no CGI look, no plastic textures, no static ho
 </details>
 
 ### A beast-girl animated from a Niji still
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/beast-girl-niji-still.webp" alt="A beast-girl animated from a Niji still" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128631574497476751) · 作者：@su_nagomi · 语言：ja
 
@@ -13466,6 +13900,8 @@ SE：
 </details>
 
 ### A silver-haired runner in hand-drawn animation
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/silver-haired-runner.webp" alt="A silver-haired runner in hand-drawn animation" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126084218660827582) · 作者：@yachimat_manga · 语言：en+zh (mixed) · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
 
@@ -13571,6 +14007,8 @@ Using the provided character, jacket, and rainy alleyway reference images: mediu
 
 ### Runware first-and-last-frame hero example
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/first-last-frame-hero.webp" alt="Runware first-and-last-frame hero example" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-first-06) · 作者：Runware (docs) · 语言：en
 
 <details>
@@ -13583,6 +14021,8 @@ Open on the first frame and end exactly on the last frame. Two hands, the only h
 </details>
 
 ### Silent Transition Between Two Frames
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/silent-two-frame-transition.webp" alt="Silent Transition Between Two Frames" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/higgsfield-guide-07) · 作者：Higgsfield (blog) · 语言：en
 
@@ -13660,6 +14100,8 @@ Keep the product silhouette, proportions, and centered placement locked to the r
 
 ### A breakfast table becomes a skatepark
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/poster-3415203805f4fc45.jpg" alt="A breakfast table becomes a skatepark" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -13703,6 +14145,8 @@ Tiny skateboard wheel rolling, wooden tabletop rattles, blueberry impact, sharp 
 
 ### A cartoon frog's chain reaction
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/poster-6eaee9023eba6730.jpg" alt="A cartoon frog's chain reaction" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AskChief_Leo · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -13717,6 +14161,8 @@ High on a mossy cliff edge above a wide wetland valley, a twig nest with big spe
 </details>
 
 ### A chameleon chase at the floating market
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/poster-e428f1f2549faf5d.jpg" alt="A chameleon chase at the floating market" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@sebatheepan · 语言：en
 
@@ -13916,6 +14362,8 @@ generation_requirements:Image 1锁定ref_chameleon，Image 2锁定ref_hedgehog�
 
 ### A day in the life of two cartoon pets
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-the-life-of-two-cartoon-pets/poster-72c808a240d8fc8f.jpg" alt="A day in the life of two cartoon pets" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Dheepanratnam · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -13959,6 +14407,8 @@ NEGATIVE: no text or subtitles, no extra people or animals, no human speech from
 
 ### A miniature Thanksgiving pie factory
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/poster-1a7106db9f02197c.jpg" alt="A miniature Thanksgiving pie factory" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -13983,6 +14433,8 @@ Maintain logical assembly-line progression, consistent mechanical construction, 
 </details>
 
 ### A pink basketball rolls through Hong Kong
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/poster-bad06fb1fb0cc14b.jpg" alt="A pink basketball rolls through Hong Kong" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@samiphere · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14032,6 +14484,8 @@ No music, spoken dialogue, narration, subtitles, text overlays, logos or waterma
 </details>
 
 ### A yak becomes a clock hand
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/poster-544038005a43ba22.jpg" alt="A yak becomes a clock hand" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@sebatheepan · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14231,6 +14685,8 @@ generation_requirements:Image 1锁定ref_chameleon，Image 2锁定ref_hedgehog�
 
 ### Almost missing the flight
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/poster-2a3a59fa95645f74.jpg" alt="Almost missing the flight" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@mehvishs25 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -14258,6 +14714,8 @@ NEGATIVE: No subtitles, text overlays, logos, watermarks, duplicate characters, 
 
 ### Christmas Eve at the robot factory
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/poster-12768b1e8b468b3d.jpg" alt="Christmas Eve at the robot factory" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en
 
 <details>
@@ -14281,6 +14739,8 @@ Consistent mechanical construction, believable moving components, warm festive f
 </details>
 
 ### The miniature lighthouse keeper
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/poster-e8c57f4ddd898a68.jpg" alt="The miniature lighthouse keeper" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14316,6 +14776,8 @@ Cartoon, anime, illustration, obvious CGI, plastic toy appearance, unrealistic m
 </details>
 
 ### The unlikely hero of a seaside city
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/poster-8b4ec5eb8799ce45.jpg" alt="The unlikely hero of a seaside city" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithkhan · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14353,6 +14815,8 @@ Visual style: High-end Pixar-inspired 3D animation, expressive facial expression
 ## reference-driven (11)
 
 ### A confident room walk with a locked reference outfit
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/room-walk-locked-outfit.webp" alt="A confident room walk with a locked reference outfit" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127737483223826496) · 作者：@johnAGI168 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14425,6 +14889,8 @@ Negative:
 
 ### A doll-to-human transformation with a locked red-haired character
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/doll-to-human-red-hair.webp" alt="A doll-to-human transformation with a locked red-haired character" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128129144789594215) · 作者：@johnAGI168 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -14488,6 +14954,8 @@ Negative:
 
 ### A selfie shoot at 40,000 feet
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/selfie-shoot-forty-thousand-feet.webp" alt="A selfie shoot at 40,000 feet" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127813168533762239) · 作者：@hubert_adjetey · 语言：en
 
 <details>
@@ -14526,6 +14994,8 @@ Strict consistency rules: Never mix the identities of the woman and the man. Ima
 </details>
 
 ### A travel vlog assembled from three references
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/travel-vlog-three-references.webp" alt="A travel vlog assembled from three references" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-reference-24) · 作者：Runware (docs) · 语言：en
 
@@ -14591,6 +15061,8 @@ POSITIVE LOCKS: the same face, hair, makeup and outfit as in the references for 
 
 ### Copied Camera Move With Uploaded Music
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/copied-camera-move-music.webp" alt="Copied Camera Move With Uploaded Music" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/higgsfield-guide-06) · 作者：Higgsfield (blog) · 语言：en
 
 <details>
@@ -14613,6 +15085,8 @@ POSITIVE LOCKS: one continuous take; the path goes straight ahead without turnin
 </details>
 
 ### Feet on the Ground
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/feet-on-the-ground.webp" alt="Feet on the Ground" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125811634476306885) · 作者：@magiai_hq · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14690,6 +15164,8 @@ Forests, live-action photographic style, floating people, airborne feet, lost co
 </details>
 
 ### Matching a race car and driver across shots
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/race-car-and-driver-match.webp" alt="Matching a race car and driver across shots" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125811630210777235) · 作者：@magiai_hq · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
 
@@ -14791,6 +15267,8 @@ Subject appearance changes, body deformation, livery color change, wheel changes
 
 ### Product With Image References
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/product-image-references.webp" alt="Product With Image References" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/higgsfield-guide-04) · 作者：Higgsfield (blog) · 语言：en
 
 <details>
@@ -14816,6 +15294,8 @@ POSITIVE LOCKS: the same SOLARIO bottle, glass, liquid level, cap and label in e
 
 ### The routine from the video, a new person, a new place
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/routine-video-new-person.webp" alt="The routine from the video, a new person, a new place" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/runware-video-36) · 作者：Runware (docs) · 语言：en
 
 <details>
@@ -14830,6 +15310,8 @@ Take the routine, its timing and the full-body framing from Video 1. The person 
 ## comedy (9)
 
 ### A disaster movie on a dinner plate
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-disaster-movie-on-a-dinner-plate/poster-6cf7077bf13f1fde.jpg" alt="A disaster movie on a dinner plate" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14853,6 +15335,8 @@ Maintain consistent miniature scale, believable gravy viscosity, detailed food t
 </details>
 
 ### A French chef in a cramped kitchen
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-french-chef-in-a-cramped-kitchen/poster-fe6093a7e64a174a.jpg" alt="A French chef in a cramped kitchen" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@maxescu · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14930,6 +15414,8 @@ Do not introduce lettering, logos, subtitles or captions, or shouting from Horte
 
 ### A Thanksgiving host races between rooms
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/poster-9bca2a3eda120529.jpg" alt="A Thanksgiving host races between rooms" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -14953,6 +15439,8 @@ Maintain consistent facial identity, costume, plate contents and connected kitch
 
 ### A waiter serves dinner in zero gravity
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/poster-473b2556eec80e3f.jpg" alt="A waiter serves dinner in zero gravity" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -14972,6 +15460,8 @@ Maintain consistent characters, restaurant layout, costumes and object identitie
 </details>
 
 ### Grandma guards her secret recipe
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/grandma-guards-her-secret-recipe/poster-4f5be63119d78e99.jpg" alt="Grandma guards her secret recipe" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -14995,6 +15485,8 @@ Maintain consistent characters, recipe-card appearance and kitchen layout. Drama
 </details>
 
 ### Thanksgiving cleanup runs backwards
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/poster-631f9b28c7b2f5c9.jpg" alt="Thanksgiving cleanup runs backwards" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -15020,6 +15512,8 @@ Maintain exact table geometry, consistent serving dishes and visually coherent o
 
 ### Thanksgiving dinner with sports commentary
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/poster-58f8b5aaa942010d.jpg" alt="Thanksgiving dinner with sports commentary" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -15042,6 +15536,8 @@ Maintain consistent family members, table geography, dish trajectories and natur
 </details>
 
 ### The Thanksgiving interrogation
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-thanksgiving-interrogation/poster-8494bc0cd70950ed.jpg" alt="The Thanksgiving interrogation" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -15067,6 +15563,8 @@ Maintain distinct caricature faces, clothing, seating arrangements and organic s
 
 ### The turkey negotiates at Thanksgiving
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/poster-74b8420f99c7df0f.jpg" alt="The turkey negotiates at Thanksgiving" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -15091,6 +15589,8 @@ Maintain realistic turkey anatomy, consistent human identity, coherent kitchen g
 ## short-film (9)
 
 ### A daughter's last goodbye
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/daughters-last-goodbye.webp" alt="A daughter's last goodbye" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126002009656766654) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -15219,6 +15719,8 @@ No unnatural animation.
 
 ### A missing shoe at the bottom of the well
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/missing-shoe-in-well.webp" alt="A missing shoe at the bottom of the well" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125760471340839051) · 作者：@john87445528 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
 
 <details>
@@ -15288,6 +15790,8 @@ No unnatural animation.
 
 ### A reunion in the mansion hall
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/mansion-hall-reunion.webp" alt="A reunion in the mansion hall" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125640284830835088) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -15356,6 +15860,8 @@ ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and s
 </details>
 
 ### A vintage Hong Kong wuxia scene
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/vintage-hong-kong-wuxia.webp" alt="A vintage Hong Kong wuxia scene" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125761364677529817) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -15546,6 +16052,8 @@ masterpiece, highest quality，1970 年代香港武侠片质感。
 
 ### After dark at an American railway station
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/american-railway-station-night.webp" alt="After dark at an American railway station" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795305920880995) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -15564,6 +16072,8 @@ NEGATIVE: Cartoon, anime, obvious CGI, excessive gore, unrealistic movements, in
 </details>
 
 ### From a night schoolyard to a sunset wedding
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/schoolyard-to-sunset-wedding.webp" alt="From a night schoolyard to a sunset wedding" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125431625991524398) · 作者：@TanLuAI · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -15642,6 +16152,8 @@ NEGATIVE: Cartoon, anime, obvious CGI, excessive gore, unrealistic movements, in
 
 ### The last train home
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/last-train-home.webp" alt="The last train home" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125849409078645150) · 作者：@oggii_0 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -15654,6 +16166,8 @@ TITLE: THE LAST TRAIN HOME. Create a 30-second ultra-realistic live-action Korea
 </details>
 
 ### The thirteenth floor chooses you
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/thirteenth-floor-chooses-you.webp" alt="The thirteenth floor chooses you" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125920173903184107) · 作者：@Hope_Ai01 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -15689,6 +16203,8 @@ AVOID: Slow motion, horror, ghosts, monsters, blood, cartoon look, slideshow eff
 </details>
 
 ### Three dates by candlelight
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/three-dates-candlelight.webp" alt="Three dates by candlelight" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125805598239269190) · 作者：@ivanka_humeniuk · 语言：en
 
@@ -15749,6 +16265,8 @@ Restrictions:
 ## cinematic-animation (8)
 
 ### 便利店劫案里的意外告白
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-36445fb6/preview.jpg" alt="便利店劫案里的意外告白" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4fc2cea2-2b0e-4bfc-a986-cc417f0bf498.mp4) · 语言：en
 
@@ -15840,6 +16358,8 @@ FINAL SHOT: Extreme close-up of their faces, romantic eye contact, cinematic lig
 </details>
 
 ### 冰原上的八人队伍一镜登场
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7a8d2fa2/preview.jpg" alt="冰原上的八人队伍一镜登场" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/65558a59-3251-47ca-8679-5cd08d20882a.mp4) · 语言：zh-CN
 
@@ -16039,6 +16559,8 @@ CG感、游戏画面、三维渲染感、动漫、插画、塑料皮肤、美颜
 
 ### 化身有机怪物的机甲动画
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1e64126b/preview.jpg" alt="化身有机怪物的机甲动画" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/06ce6b73-889e-4f07-b738-4ca4d6679483.mp4) · 语言：en
 
 <details>
@@ -16051,6 +16573,8 @@ Anime in the style of Hideaki Anno’s *Neon Genesis Evangelion*—action, drama
 </details>
 
 ### 新东京高架上的摩托追逐
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-71c121de/preview.jpg" alt="新东京高架上的摩托追逐" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/deef9581-1583-452f-b7cb-8a78085e6372.mp4) · 语言：zh-CN
 
@@ -16093,6 +16617,8 @@ Keep the exact art style, line art, colours, muted sepia-and-lavender palette an
 
 ### 校园树下的假装偶遇
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-02b4e2ec/preview.jpg" alt="校园树下的假装偶遇" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2552600d-7678-496c-9a96-3a8e2fd8b574.mp4) · 语言：zh-CN
 
 <details>
@@ -16105,6 +16631,8 @@ Keep the exact art style, line art, colours, muted sepia-and-lavender palette an
 </details>
 
 ### 蓝调时刻的城市追逐
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-6ca34618/preview.jpg" alt="蓝调时刻的城市追逐" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/0e541a92-2a50-4c56-aa13-cf1034f1c94d.mp4) · 语言：zh-CN
 
@@ -16247,6 +16775,8 @@ Keep the exact art style, line art, colours, muted sepia-and-lavender palette an
 </details>
 
 ### 街舞青年与影子的斗舞
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b2e795af/preview.jpg" alt="街舞青年与影子的斗舞" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4d0e4cf4-b181-4b5d-9ddb-7e61124a0857.mp4) · 语言：zh-CN
 
@@ -16544,6 +17074,8 @@ Keep the exact art style, line art, colours, muted sepia-and-lavender palette an
 
 ### 雪山村的列车大冒险
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-93c5b8fa/preview.jpg" alt="雪山村的列车大冒险" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c40d19b0-6f77-49fd-9014-2428cf755485.mp4) · 语言：en
 
 <details>
@@ -16589,6 +17121,8 @@ No dialogue, no text, no subtitles, no logos, no references to existing films or
 ## short-films (8)
 
 ### A blacksmith hears the patrol outside
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/poster-cc0ffc53904c96a9.jpg" alt="A blacksmith hears the patrol outside" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en
 
@@ -16638,6 +17172,8 @@ LOCKS: strike, listen, patrol passes, quench, hide the blade, the knock. Same fa
 </details>
 
 ### A canyon romance on 35mm film
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/poster-9059aebcbff83417.jpg" alt="A canyon romance on 35mm film" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -16762,6 +17298,8 @@ NEGATIVE / 全片负面约束：
 
 ### A Christmas greeting on a skyscraper
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/poster-961269a3f087c1a8.jpg" alt="A Christmas greeting on a skyscraper" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -16784,6 +17322,8 @@ Maintain consistent skyscraper geometry, platform construction, safety equipment
 </details>
 
 ### A swordswoman pours wine in disguise
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/poster-690d7ae7b588cfd1.jpg" alt="A swordswoman pours wine in disguise" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en
 
@@ -16835,6 +17375,8 @@ LOCKS: same faces, wardrobe, ring and sword across all cuts; candle light direct
 
 ### A weary knight falls from his horse
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-weary-knight-falls-from-his-horse/poster-651fa124c68ddecf.jpg" alt="A weary knight falls from his horse" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -16869,6 +17411,8 @@ FORMAT: 16:9 horizontal landscape, 15 seconds, premium photorealistic live-actio
 
 ### An afternoon at a Japanese school baseball field
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/poster-d920a3ed78f1cdd1.jpg" alt="An afternoon at a Japanese school baseball field" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@TanLuAI · 语言：en
 
 <details>
@@ -16894,6 +17438,8 @@ FORMAT: 16:9 horizontal landscape, 15 seconds, premium photorealistic live-actio
 
 ### Christmas cooking cut like an action film
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/poster-87d1cb0784db4406.jpg" alt="Christmas cooking cut like an action film" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en
 
 <details>
@@ -16917,6 +17463,8 @@ Photorealistic culinary textures, accurate hand-object interactions, dramatic ma
 </details>
 
 ### Keeping the lighthouse running in a storm
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/poster-b63e0c9cdbdd281a.jpg" alt="Keeping the lighthouse running in a storm" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -17167,6 +17715,8 @@ Shot 1: wide exterior shot of a narrow cobblestone street in heavy rain, warm go
 
 ### A cel-animated dance at 120 BPM
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/cel-animated-dance-120-bpm.webp" alt="A cel-animated dance at 120 BPM" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125504100670530040) · 作者：@criscxuan · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -17224,6 +17774,8 @@ Shot 1: wide exterior shot of a narrow cobblestone street in heavy rain, warm go
 </details>
 
 ### A masked king on a velvet throne in a room of falling cash
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/masked-king-velvet-throne.webp" alt="A masked king on a velvet throne in a room of falling cash" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127593235941851405) · 作者：@MaAyyoub · 语言：zh
 
@@ -17432,6 +17984,8 @@ generation_requirements:Cuts: seven，分别在4.0秒、7.0秒、10.5秒、13.5�
 
 ### Along the Bian
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/along-the-bian.webp" alt="Along the Bian" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125940739293216834) · 作者：@PixelAigc · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -17491,6 +18045,8 @@ A：我们去桥上看看。
 
 ### Cinematic Christmas music video after a party
 
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/christmas-after-party-mv.webp" alt="Cinematic Christmas music video after a party" width="360" />
+
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125802832838512782) · 作者：@harboriis · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -17534,6 +18090,8 @@ Digital hyper-sharpness, HDR, plastic skin, heavy fog filters, fake distressed b
 </details>
 
 ### Three-Member Rap
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/three-member-rap-mv.webp" alt="Three-Member Rap" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125942688122028532) · 作者：@poruru_ai · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -17615,6 +18173,8 @@ Stylish kinetic moving underground fashion magazine spread.
 </details>
 
 ### Transferring a duet to two new characters
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/duet-transfer-new-characters.webp" alt="Transferring a duet to two new characters" width="360" />
 
 来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125918434093310320) · 作者：@johnAGI168 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
 
@@ -17773,6 +18333,8 @@ Slow crane-up wide shot revealing a colossal wet concrete brutalist observatory 
 
 ### A quiet cup of noodles in anime
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/poster-371fe005b2b15db1.jpg" alt="A quiet cup of noodles in anime" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@studio_oneroom · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -17830,6 +18392,8 @@ cut17: バストショット、斜め横から。 ふうっと息を吐いて遠
 
 ### An anime showdown over the last dinner roll
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/poster-d5820091a78de43e.jpg" alt="An anime showdown over the last dinner roll" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -17853,6 +18417,8 @@ Maintain identical anime character designs, coherent hand positions, table geogr
 </details>
 
 ### Skateboarding through New York with a cat
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/poster-77163f1dbe5bac6b.jpg" alt="Skateboarding through New York with a cat" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithSynthia · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -17899,6 +18465,8 @@ Audio: Natural New York street ambience, skateboard wheels rolling, trucks grind
 
 ### Wind and sunlight in hand-drawn animation
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/poster-75f3c316f638ddc6.jpg" alt="Wind and sunlight in hand-drawn animation" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -17921,6 +18489,8 @@ Rich layered backgrounds, natural parallax, consistent character design, convinc
 
 ### Neon Night Run Music Video (128 BPM EDM)
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/neon-night-run-edm/preview.jpg" alt="Neon Night Run Music Video (128 BPM EDM)" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/53df4174-2cc7-4d5f-9862-5dfce6bacb32.mp4) · 语言：en
 
 <details>
@@ -17933,6 +18503,8 @@ Generate with full audio: a loud continuous EDM music soundtrack must play from 
 </details>
 
 ### 闭上眼，听这只瓶子
+
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-df19b89f/preview.jpg" alt="闭上眼，听这只瓶子" width="360" />
 
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/b81c077c-7af3-4b2a-8ea4-0c87520e847d.mp4) · 语言：zh-CN · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
 
@@ -17951,6 +18523,8 @@ Generate with full audio: a loud continuous EDM music soundtrack must play from 
 
 ### 隔离区巨兽失控（三模型对照）
 
+<img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1e3de6a6/preview.jpg" alt="隔离区巨兽失控（三模型对照）" width="360" />
+
 来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/22015349-a265-49aa-b4aa-42e7ee61533a.mp4) · 语言：zh-CN
 
 <details>
@@ -17965,6 +18539,8 @@ Generate with full audio: a loud continuous EDM music soundtrack must play from 
 ## advertising (2)
 
 ### An ASICS running shoe in a creator's hands
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/poster-2578547704f3fec2.jpg" alt="An ASICS running shoe in a creator's hands" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Sheldon056 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -18032,6 +18608,8 @@ Finished ad direction: A genuine creator-style product recommendation with a str
 
 ### Inside a chibi Coca-Cola factory
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/inside-a-chibi-coca-cola-factory/poster-dff28037703b26df.jpg" alt="Inside a chibi Coca-Cola factory" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithSynthia · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -18072,6 +18650,8 @@ The camera slowly pulls backward and rises above the factory floor, revealing th
 ## dialogue (2)
 
 ### A late-night conversation at home
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/poster-d3b735d4a0fdc8ef.jpg" alt="A late-night conversation at home" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@prjcthrzn_ · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -18123,6 +18703,8 @@ Cinematic, grounded, intimate drama. Ultra-sharp detail, natural realistic skin 
 </details>
 
 ### Two coffees and a folded boarding pass
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/poster-7d0f0c3f1122cb76.jpg" alt="Two coffees and a folded boarding pass" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en
 
@@ -18229,6 +18811,8 @@ SOUND: Keep hallway tone across the cut. End dialogue by 00:10; hold room tone t
 
 ### Storm of the Black Tide
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/poster-39e124670f13f0df.jpg" alt="Storm of the Black Tide" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Hope_Ai01 · 语言：en
 
 <details>
@@ -18314,6 +18898,8 @@ Counts, repetitions, cuts, identity and state locks, and necessary exclusions.
 
 ### Thanksgiving dinner on the runway
 
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/poster-5e72e4df4d539c4a.jpg" alt="Thanksgiving dinner on the runway" width="360" />
+
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
 <details>
@@ -18338,6 +18924,8 @@ Maintain exact garment construction and consistent character identities. Realist
 ## gameplay (1)
 
 ### A thirty-second open-world gameplay reel
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/poster-1bef96a736434c9d.jpg" alt="A thirty-second open-world gameplay reel" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@mehvishs25 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
@@ -18381,6 +18969,8 @@ Make it feel like actual uninterrupted gameplay footage, not a slideshow or coll
 ## vlog (1)
 
 ### A winter evening in a pink-and-white pajama set
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set/poster-93a50deb896224f0.jpg" alt="A winter evening in a pink-and-white pajama set" width="360" />
 
 来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@ai_japan_muse · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
 
