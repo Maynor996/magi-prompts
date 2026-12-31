@@ -161,6 +161,76 @@
       "label": "MAGI-2.5 Prompt Playbook",
       "license": "详见源仓库 LICENSE",
       "priority": 10
+    },
+    {
+      "id": "freebeatfit-2",
+      "owner": "freebeatfit",
+      "repo": "awesome-magi-2-prompts",
+      "branch": "main",
+      "model": "MAGI-2",
+      "format": "freebeatfit_prompts",
+      "path": "data/prompts.json",
+      "kind": "case",
+      "label": "Awesome MAGI-2 Prompts (191 with previews)",
+      "license": "MIT; 提示词归原作者",
+      "priority": 11
+    },
+    {
+      "id": "sandbase-magi2",
+      "owner": "sandbase-lab",
+      "repo": "awesome-magi-2",
+      "branch": "main",
+      "model": "MAGI-2",
+      "format": "sandbase_videos",
+      "path": "data/videos.json",
+      "kind": "case",
+      "label": "Awesome MAGI-2 (curated videos & shared prompts)",
+      "license": "详见源仓库 LICENSE; 提示词归原作者",
+      "priority": 12
+    },
+    {
+      "id": "zty5678-magi2",
+      "owner": "zty5678",
+      "repo": "awesome-magi-2-prompts",
+      "branch": "main",
+      "model": "MAGI-2",
+      "format": "zty5678_prompt_txt",
+      "path": "prompts",
+      "recursive": true,
+      "suffix": ".txt",
+      "max_files": 120,
+      "extra_files": ["data/prompts.json"],
+      "layout_json": "data/prompts.json",
+      "kind": "case",
+      "label": "Curated MAGI-2 video prompts with real examples",
+      "license": "详见源仓库; 提示词归原作者",
+      "priority": 13
+    },
+    {
+      "id": "jialedeng-magi2",
+      "owner": "JialeDeng",
+      "repo": "awesome-magi-2",
+      "branch": "main",
+      "model": "MAGI-2",
+      "format": "generic_json_prompts",
+      "path": "examples/samples.json",
+      "kind": "example",
+      "label": "Awesome MAGI-2 (sample prompts)",
+      "license": "详见源仓库; 提示词归原作者",
+      "priority": 14
+    },
+    {
+      "id": "ax3726-magi2",
+      "owner": "ax3726",
+      "repo": "magi2-ai-video-prompts",
+      "branch": "main",
+      "model": "MAGI-2",
+      "format": "csv_templates",
+      "path": "magi2_prompt_templates.csv",
+      "kind": "template",
+      "label": "MAGI-2 structured prompt templates (CSV)",
+      "license": "MIT; 模板归原作者",
+      "priority": 15
     }
   ]
 }

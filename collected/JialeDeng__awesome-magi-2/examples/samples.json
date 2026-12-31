@@ -1,0 +1,41 @@
+[
+  {
+    "name": "last_train_t2v",
+    "prompt": "A single locked medium shot at a small railway ticket window at dusk. Warm light pools on a brass tray. A clerk in a green cardigan slides one blue ticket under the glass. The ticket clicks against the rim. She looks up and says in Mandarin, “还赶得上。” A distant station bell answers as she withdraws her hand.",
+    "seconds": 8,
+    "seed": 42,
+    "resolution": "720p",
+    "fps": 25,
+    "aspect_ratio": "16:9"
+  },
+  {
+    "name": "last_train_i2v",
+    "image": "assets/clerk_window.png",
+    "prompt": "Begin on the supplied frame. The clerk looks down and slides the blue ticket toward the camera. Keep the window frame and tray fixed as her wrist turns. A soft scrape ends in a click when the ticket reaches the tray rim. She lifts her gaze and says quietly in Mandarin, “还赶得上。” Hold on her expression as a distant bell rings.",
+    "seconds": 8,
+    "seed": 42,
+    "resolution": "720p",
+    "fps": 25,
+    "aspect_ratio": "16:9"
+  },
+  {
+    "name": "last_train_r2v",
+    "reference_groups": [
+      {
+        "image_path": "assets/clerk.png"
+      },
+      {
+        "video_path": "assets/window_move.mp4"
+      },
+      {
+        "audio_path": "assets/clerk_voice.wav"
+      }
+    ],
+    "prompt": "The clerk from ref_1 wears the same green cardigan throughout. Follow the slow camera push toward the window in ref_2. At dusk she slides a blue ticket through the opening onto a brass tray. A small metallic click punctuates the movement. She looks toward the passenger, then says in Mandarin, “还赶得上。” Use ref_3 for her speaking voice. Let a distant bell ring after the line.",
+    "seconds": 8,
+    "seed": 42,
+    "resolution": "720p",
+    "fps": 25,
+    "aspect_ratio": "16:9"
+  }
+]

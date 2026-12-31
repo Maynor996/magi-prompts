@@ -1,6 +1,6 @@
 # MAGI-2 提示词目录
 
-> 共 **337** 条（去重后，其中 **295** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
+> 共 **442** 条（去重后，其中 **391** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
 
 ## product-commercials (63)
 
@@ -58,7 +58,7 @@ Sound: quiet room tone, mechanical keyboard clacks and rapid mouse clicks, the t
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9a2404c5/preview.jpg" alt="两名小巫师的魔法失误" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/527d8856-1676-4f69-a816-94efaf5d6e0e.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/527d8856-1676-4f69-a816-94efaf5d6e0e.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -91,7 +91,7 @@ Sound: quiet room tone, mechanical keyboard clacks and rapid mouse clicks, the t
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-4dd7c3fb/preview.jpg" alt="五组时装姿势与光影残像（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/975ec72c-d972-4310-89cf-a5ae9ad23bf2.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/975ec72c-d972-4310-89cf-a5ae9ad23bf2.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -168,7 +168,7 @@ image1 は主人公。顔、髪型、体型、衣装、靴は、この画像に�
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-aa4fdb64/preview.jpg" alt="从海滩到烟火的三段流行音乐短片" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4c18487f-1be1-4ff6-b4de-816645acfcd0.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4c18487f-1be1-4ff6-b4de-816645acfcd0.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -261,7 +261,7 @@ The pencil sketch on the desk comes alive. The pencil lines start to move, ink f
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d4b8e74f/preview.jpg" alt="六人排练室的四段硬切" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2217cf43-f9a0-4f10-b9f7-f8eea88d4531.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2217cf43-f9a0-4f10-b9f7-f8eea88d4531.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -506,7 +506,7 @@ The finished result must feel like a professionally directed live-action relatio
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9d8de37d/preview.jpg" alt="反派与英雄的圣诞礼物" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7f123fab-f305-4b97-b720-e1ee28ba5774.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7f123fab-f305-4b97-b720-e1ee28ba5774.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -529,7 +529,7 @@ Candid, cinematic 27-second holiday comedy compilation in warm, cozy living room
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-41ed6225/preview.jpg" alt="和纸拼贴里的日本之旅" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f84d8c2c-82a1-4dbf-85a7-efdc4ea841e5.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f84d8c2c-82a1-4dbf-85a7-efdc4ea841e5.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -667,7 +667,7 @@ Restrictions:
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-bc19da9a/preview.jpg" alt="地下拳馆的环绕长镜头" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3cdcc82f-aa5c-4566-95d3-af69c3bb920b.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3cdcc82f-aa5c-4566-95d3-af69c3bb920b.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -728,7 +728,7 @@ Important constraints:
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d8c59aa2/preview.jpg" alt="尼日利亚中学的毕业回忆" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/faaf26b5-1dc3-4833-9868-779762ac6180.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/faaf26b5-1dc3-4833-9868-779762ac6180.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -759,7 +759,7 @@ At the end of the day, golden sunset light fills the empty classroom. The boy pa
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9a53c0b5/preview.jpg" alt="山寺道场的空手道转身（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ac834c43-d78a-45e5-bd43-e523cf513a56.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ac834c43-d78a-45e5-bd43-e523cf513a56.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -774,7 +774,7 @@ One uninterrupted ten-second live-action shot of a solo kata-inspired karate per
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ba87dde1/preview.jpg" alt="巨齿鲨从深海掠过潜水员" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f202d3ca-73f9-4176-ac6f-03a0c61b035b.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f202d3ca-73f9-4176-ac6f-03a0c61b035b.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -801,7 +801,7 @@ No text. No subtitles. Photorealistic cinematic deep-sea horror footage, dark an
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-62c092a4/preview.jpg" alt="废车场里的拾荒女孩与机器巨人" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2bc6364b-f37e-49a3-92d4-f06838e3b45c.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2bc6364b-f37e-49a3-92d4-f06838e3b45c.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -889,7 +889,7 @@ LOCKS: the action runs in order — tube pull, waking, hand landing, arm run, cl
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ef2b5739/preview.jpg" alt="彩绘玻璃蜂鸟复活（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/39fd876c-de76-428a-916b-f6abcc45d87e.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/39fd876c-de76-428a-916b-f6abcc45d87e.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -904,7 +904,7 @@ A stained-glass hummingbird in a gothic cathedral window comes to life: the colo
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-12725593/preview.jpg" alt="日本夏祭的山顶烟花" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7d88517a-936b-43be-83bf-88a25bd0a402.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7d88517a-936b-43be-83bf-88a25bd0a402.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -937,7 +937,7 @@ Main character (keep identical in every shot): a teenage anime girl with shoulde
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-c1a0d46b/preview.jpg" alt="日落沙丘上的皮卡广告" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/df1d048b-03a7-49c5-923a-8da3435cd6be.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/df1d048b-03a7-49c5-923a-8da3435cd6be.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -952,7 +952,7 @@ Main character (keep identical in every shot): a teenage anime girl with shoulde
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-eaf9e80b/preview.jpg" alt="曼哈顿天际线的黄金时刻（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/18aafc90-f042-4a20-a773-9a70438a8426.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/18aafc90-f042-4a20-a773-9a70438a8426.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1054,7 +1054,7 @@ Sound: Follow the punchy 808 sub-bass, crisp snare snaps, and rolling hi-hat gro
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-a5b7ce03/preview.jpg" alt="橙味芬达的幸运一刻" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c437bb4a-f97c-4c5d-bfc3-bc4e047a26e8.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c437bb4a-f97c-4c5d-bfc3-bc4e047a26e8.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1243,7 +1243,7 @@ NEGATIVE: no music, no score, no comedic sting, no sound cue; no extra or change
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-af1ab639/preview.jpg" alt="气态巨行星云层中的隐秘舰队" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9d02dcac-ce0e-466c-87cb-bd8a39c1171c.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9d02dcac-ce0e-466c-87cb-bd8a39c1171c.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1276,7 +1276,7 @@ Maintain consistent spacecraft geometry and recognizable ship silhouettes. The b
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-590dccc5/preview.jpg" alt="沙发上的误会" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/12372916-cf61-47b3-a1d0-71d47648f9fb.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/12372916-cf61-47b3-a1d0-71d47648f9fb.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1330,7 +1330,7 @@ Quiet room tone, a cushion creak, lace sliding against upholstery, the suitcase 
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1fbc3d99/preview.jpg" alt="沙暴化作金色鸟群" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/29b42e45-ee36-4e5e-b790-622f7ae860a8.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/29b42e45-ee36-4e5e-b790-622f7ae860a8.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1345,7 +1345,7 @@ A vast desert at golden hour. A colossal tornado of sand rises from the dunes. A
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-07ad6cc7/preview.jpg" alt="洛克菲勒中心的圣诞滑冰（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c805895a-61f3-49c5-adf1-f641344a9b16.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c805895a-61f3-49c5-adf1-f641344a9b16.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1360,7 +1360,7 @@ Christmas evening, 2006, Rockefeller Center, New York City, the sky a deep bruis
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-16b7f575/preview.jpg" alt="津巴布韦创作者的复合维生素开箱" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d54e7fe8-06ab-4035-b203-3215d31a48ff.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d54e7fe8-06ab-4035-b203-3215d31a48ff.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1450,7 +1450,7 @@ The final result should look like a genuine viral product-review video filmed by
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-68f92871/preview.jpg" alt="浮空石桥上的双翼追逐" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/e0f3cf9e-dcd2-4c77-a745-1b3e10b8868e.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/e0f3cf9e-dcd2-4c77-a745-1b3e10b8868e.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1502,7 +1502,7 @@ FORMAT: 16:9, 30s, dynamic motion, sharp focus, edge-to-edge frame. The action k
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-9c63a79d/preview.jpg" alt="海滨山城的 BMX 下坡动画" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/bd11a01b-31fc-47a8-b792-5143e1f12622.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/bd11a01b-31fc-47a8-b792-5143e1f12622.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1541,7 +1541,7 @@ Sound: one coherent fast playful breakbeat with syncopated percussion, sustained
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-70d216ef/preview.jpg" alt="火元素与巨浪冲浪广告" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9411a8b4-4446-4a41-a725-6131786cd3a2.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9411a8b4-4446-4a41-a725-6131786cd3a2.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1603,7 +1603,7 @@ Premium cinematic advertising, ARRI Alexa 35 look, vibrant summer colors, realis
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7ef72a9a/preview.jpg" alt="灰烬中变形的魔神" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9f435cc4-6d40-44c1-8a18-0d19e71ecdf3.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9f435cc4-6d40-44c1-8a18-0d19e71ecdf3.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1656,7 +1656,7 @@ Audio: roaring fire, sharp snaps and air whips on each jerk, ember crackle on ea
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-a1baa303/preview.jpg" alt="烛光餐厅的三场约会" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/db161e86-3512-492a-a5d9-e53e49e012dc.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/db161e86-3512-492a-a5d9-e53e49e012dc.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1808,7 +1808,7 @@ Restrictions:
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-187e1fe1/preview.jpg" alt="热带湿地的瀑布闹剧" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/215333d1-7a85-48a4-81a4-f85e59e2571d.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/215333d1-7a85-48a4-81a4-f85e59e2571d.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1932,7 +1932,7 @@ Sound design: DIEGETIC ONLY: <uneven boots on wet steel>, <clothing movement>, <
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-01ab7bf0/preview.jpg" alt="石厅红毯与花瓣一镜到底（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7bb489b2-6db4-462f-9105-275cf0d106d5.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7bb489b2-6db4-462f-9105-275cf0d106d5.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2160,7 +2160,7 @@ Exactly nine clearly separated panels. Perfect 3×3 grid, consistent protagonist
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-779455dd/preview.jpg" alt="蓝调时刻的末班电车" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/29ece39e-3cb3-4b4c-9d10-9c8464d244e5.mp4) · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/29ece39e-3cb3-4b4c-9d10-9c8464d244e5.mp4) · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2180,7 +2180,7 @@ Sound starts close with wheel hum and a soft rail-joint clack, then fades with d
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ef40ee28/preview.jpg" alt="赌气时的拥抱（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5bafd362-35dd-475b-9eaa-e49a42941d8b.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5bafd362-35dd-475b-9eaa-e49a42941d8b.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2220,7 +2220,7 @@ Quiet bedroom ambience, one small huff, a soft rustle of satin and bedding. No d
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-cb7cfa17/preview.jpg" alt="赛博雨夜的摩托追击（三模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ee942476-97f9-47d2-bd34-d295a932a792.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ee942476-97f9-47d2-bd34-d295a932a792.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2330,7 +2330,7 @@ Quiet bedroom ambience, one small huff, a soft rustle of satin and bedding. No d
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b77dd4d3/preview.jpg" alt="迈阿密保时捷修车坊邂逅" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c19a8187-a4ea-4273-8e74-dea9d47ee774.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c19a8187-a4ea-4273-8e74-dea9d47ee774.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2517,7 +2517,7 @@ No subtitles, captions, opening titles or on-screen text overlays.
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-2cb277a1/preview.jpg" alt="逃离首尔燃烧的摩天楼" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/25e6ed26-d968-48d9-8039-89e9b8ac1ed4.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/25e6ed26-d968-48d9-8039-89e9b8ac1ed4.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2741,7 +2741,7 @@ MOOD: Suspenseful, unsettling, urgent, cinematic and emotionally intense.
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-4184a579/preview.jpg" alt="银翼飞船俯冲异星机械核心" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f91248a7-4ab0-4935-8502-209093012a19.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f91248a7-4ab0-4935-8502-209093012a19.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2770,7 +2770,7 @@ Maintain the same spacecraft design throughout. No abstract vehicle morphing, no
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7c3e1319/preview.jpg" alt="错过公交后飞去上课" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/00057830-c008-48ab-adf2-28cc16d42454.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/00057830-c008-48ab-adf2-28cc16d42454.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2936,7 +2936,7 @@ An intimate, eye-level handheld camera is positioned closely among the four work
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-e5251a4a/preview.jpg" alt="雨伞与咖啡的无声喜剧" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/a769dfcd-bc5e-4ee1-b5cd-eae7f9a1f0a4.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/a769dfcd-bc5e-4ee1-b5cd-eae7f9a1f0a4.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -2976,7 +2976,7 @@ STYLE: stylized 3D anime render, soft toon shading on detailed 3D characters, la
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1da0a3e4/preview.jpg" alt="雨夜公路上的失控赛车与定格爆炸" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/34d2a565-6c98-44ef-a629-5a352397048a.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/34d2a565-6c98-44ef-a629-5a352397048a.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3020,7 +3020,7 @@ Shot on 35mm anamorphic film, teal-and-orange grade, film grain, lens flares.
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d2852ed3/preview.jpg" alt="雨夜洗衣店里的两位老友" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/09871910-1ba0-4041-9bd9-a7f5a6ee7800.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/09871910-1ba0-4041-9bd9-a7f5a6ee7800.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3063,7 +3063,7 @@ Spoken language: English only.
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-a638b672/preview.jpg" alt="雨夜错过末班车的两人" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c945894f-ec24-4e47-964c-98b0b3b9296a.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c945894f-ec24-4e47-964c-98b0b3b9296a.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3102,7 +3102,7 @@ POSITIVE LOCKS: same faces, hair and uniforms for both characters in every shot;
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-4497bbed/preview.jpg" alt="霓虹赛道上的赛车广告" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/134ed5d9-5dea-49e5-ad49-8f745f94087f.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/134ed5d9-5dea-49e5-ad49-8f745f94087f.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3241,7 +3241,7 @@ No posing, glamour, cinematic shots, stabilization, modern grading, or music. Na
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-d098cf73/preview.jpg" alt="飞驰列车与骑马警长的运镜对照" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/13ce6488-262f-4f2e-9b27-563718651a43.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/13ce6488-262f-4f2e-9b27-563718651a43.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3271,7 +3271,7 @@ Do not slow the train down. Do not make the train drift gently. Do not make the 
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-6e190503/preview.jpg" alt="高尔夫沙坑双球测试（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c1df60de-ed61-4d34-a603-3d74c59f21f1.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c1df60de-ed61-4d34-a603-3d74c59f21f1.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3292,7 +3292,7 @@ Do not slow the train down. Do not make the train drift gently. Do not make the 
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/library-note-youth-short/preview.jpg" alt="Library Note — Silent High-School Youth Short" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/8b4ed9b9-5c66-4c49-b40c-a011d18ab44f.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/8b4ed9b9-5c66-4c49-b40c-a011d18ab44f.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3321,7 +3321,7 @@ Do not slow the train down. Do not make the train drift gently. Do not make the 
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-dfdf12b6/preview.jpg" alt="从实验桌到 Kimi 字标" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5c7a841a-3d20-4a45-8c79-8d9174ce27b0.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5c7a841a-3d20-4a45-8c79-8d9174ce27b0.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3475,7 +3475,7 @@ A gym mat area in the evening — mirror wall nearby, water bottle on the floor,
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-18147d8a/preview.jpg" alt="冰川峡谷中的熔岩碰撞（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cf310057-95dd-4602-b74b-5e09182dc668.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cf310057-95dd-4602-b74b-5e09182dc668.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3490,7 +3490,7 @@ A river of molten lava flows through a glacier canyon at night. A wall of ice sl
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b64b52ae/preview.jpg" alt="向日葵夜空下放飞星光" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/1552b251-36af-4304-99bf-b42f3f6bd094.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/1552b251-36af-4304-99bf-b42f3f6bd094.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3631,7 +3631,7 @@ image1 と image2 は同じひとりの主人公。顔は常に image2 の顔の
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-5150702e/preview.jpg" alt="布拉格雨夜的时停对决" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cd78f657-8bb2-4d23-9147-8db7950ad4c3.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cd78f657-8bb2-4d23-9147-8db7950ad4c3.mp4) · 语言：zh-CN · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3889,7 +3889,7 @@ Lyrics, Korean, sung exactly:
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-07c1a9db/preview.jpg" alt="暴雨废城的机甲突袭" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9e9de308-223f-4a3e-94ed-4da2058257e9.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9e9de308-223f-4a3e-94ed-4da2058257e9.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3934,7 +3934,7 @@ Lyrics, Korean, sung exactly:
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-216c8c67/preview.jpg" alt="曼哈顿雨夜的外卖骑手（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/036877ad-5c21-42b9-8fb3-971a9d3692a9.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/036877ad-5c21-42b9-8fb3-971a9d3692a9.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3972,7 +3972,7 @@ Night in Manhattan, heavy rain. A delivery cyclist in a yellow rain jacket speed
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b1181354/preview.jpg" alt="水下教堂的发光水母（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2cac580c-7d30-4c54-816b-8f4990a09fa8.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2cac580c-7d30-4c54-816b-8f4990a09fa8.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -3987,7 +3987,7 @@ Deep ocean abyss, a colossal bioluminescent jellyfish drifts through the ruins o
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-62e86d09/preview.jpg" alt="涩谷屋顶的自拍大战" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cd0dd4c6-be67-48c4-89e6-f3e3d0e2cf84.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cd0dd4c6-be67-48c4-89e6-f3e3d0e2cf84.mp4) · 语言：zh-CN · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -4120,7 +4120,7 @@ Shot 1 と同じ、屋上に並ぶ2人を真正面から見る全身。後ろの
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-4f52b6d0/preview.jpg" alt="火星餐馆的机器人与奶昔（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/dfe00ff2-3d17-4df8-8f00-8fb2af5133ab.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/dfe00ff2-3d17-4df8-8f00-8fb2af5133ab.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -4135,7 +4135,7 @@ A bustling 1950s retro-futuristic diner on Mars at golden dusk, vibrant pastel c
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-e90b9fb5/preview.jpg" alt="王女夺回王座（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9834eabb-0ff4-4499-b410-1e9c52ea7677.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/9834eabb-0ff4-4499-b410-1e9c52ea7677.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -4348,7 +4348,7 @@ image1 は、この作品の2人を並べたキャラクターシート。王女
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-c84be2d5/preview.jpg" alt="玻璃蜂鸟的碎裂与重组" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/019bda10-6791-49ad-abab-0eac8efdad54.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/019bda10-6791-49ad-abab-0eac8efdad54.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -4574,7 +4574,7 @@ PHOTOREAL CINEMATIC ESCAPE ACTION。総尺20秒、アスペクト比1:1、15の�
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7e129483/preview.jpg" alt="赛博雨夜的摩托漂移（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ed1cc3e3-525c-48f3-b20f-72a423089a18.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/ed1cc3e3-525c-48f3-b20f-72a423089a18.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -4854,6 +4854,1813 @@ a red fox on a snowy path.
 
 </details>
 
+## short-film (27)
+
+### A Creative Life in Fukuoka Studio
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127493958016090272/poster.jpg" alt="A Creative Life in Fukuoka Studio" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/PrometheanAIX/status/2127493958016090272) · 作者：Promethean
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+A Creative Life in Fukuoka
+
+Model: MAGI-2 | Higgsfield platform
+
+Duration: 30 seconds
+
+Location: Fukuoka, Japan — Imaizumi
+
+Character: A commercial photographer and visual art director working at an independent advertising agency with an in-house photography studio.
+
+Scene 1 | 0–4s — Imaizumi Streets
+Starting from the reference image, she walks through a narrow commercial street lined with contemporary Japanese buildings, geometric concrete facades, modern glass-fronted offices, utility lines and independent creative businesses. Natural late-morning sunlight.
+
+Scene 2 | 4–7s — Advertising Agency
+
+She enters a contemporary advertising agency featuring exposed concrete, natural wood, expansive windows and minimalist Japanese interior design. She greets two colleagues.
+Woman 1: “Morning, everyone.”
+
+Man 1: “Hey, good morning.”
+
+Scene 3 | 7–11s — Creative Direction
+She stands beside a large computer monitor reviewing advertising campaign concepts, mood boards and product imagery with a male colleague. They discuss the visual direction for an upcoming campaign.
+
+Woman 1: “I like this direction.”
+
+Man 1: “Let's go with that.”
+
+Scene 4 | 11–15s — Photography Studio
+
+Inside the agency's professional photography studio, she adjusts her camera while two colleagues arrange products, backdrops and studio lighting for a commercial photo shoot.
+Woman 1: “Bring that light a little closer.”
+
+Scene 5 | 15–19s — Commercial Photo Shoot
+
+She photographs a contemporary Japanese consumer product against a minimalist studio backdrop. Cinematic cuts between her operating the camera, adjusting her composition and interacting with the production team.
+
+Woman 1: “Perfect. Hold it right there.”
+
+Scene 6 | 19–23s — Reviewing the Campaign
+She and a female colleague review the finished photographs on a large computer monitor. They compare images and select their favorites for the advertising campaign.
+
+Woman 2: “That's the one.”
+
+Woman 1: “Yeah, I agree.”
+
+Scene 7 | 23–27s — Around Imaizumi
+She leaves the agency with her female colleague. They walk past distinctive contemporary Japanese buildings, sculptural concrete facades, asymmetrical windows, recessed entrances, exterior staircases and landscaped building entrances.
+
+Warm late-afternoon sunlight creates geometric shadows across the architecture. They continue discussing their work.
+
+Woman 2: “Think the client will like it?”
+
+Woman 1: “I think they will.”
+Scene 8 | 27–30s — Late Afternoon
+
+Fixed street-level camera. She walks toward the camera alongside her colleague, continuing their conversation with relaxed smiles. Contemporary Japanese architecture frames the street behind them.
+
+They pass the camera naturally. Woman 1 looks at the camera and smiles at the camera as they pass.
+
+Hard cut to black.
+
+Cinematography & Realism
+Hyper-realistic footage captured with a professional-grade camera. Natural skin texture, consistent character identity, realistic human movement and believable physics.
+
+Emphasize the distinctive contemporary Japanese architecture of Fukuoka throughout exterior and interior scenes. Architecture is an environmental feature, not the subject of her photography.
+
+Varied camera angles, cinematic close-ups, natural handheld movement and hard cuts. No rear-facing shots. Protagonist visible in every scene.
+
+Supporting characters must have distinctly different facial features, hairstyles and clothing. No character duplication or twinning.
+
+All characters speak natural, conversational English with accurate lip synchronization, subtle gestures and authentic emotional expressions.
+
+Authentic Japanese signage without gibberish. Natural environmental audio, conversations, camera shutters, footsteps and passing traffic. No background mu…
+```
+
+</details>
+
+### A daughter's last goodbye
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/daughters-last-goodbye.webp" alt="A daughter's last goodbye" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126002009656766654) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create a 30-second, 1080p ultra-realistic live-action emotional drama about a little girl saying goodbye to her father at a railway station as he prepares to leave for another country to work. Focus entirely on authentic human emotions, realistic facial expressions, natural tears, subtle gestures and heartbreaking silence. Make the scene feel like a real moment captured by a professional film crew. No melodrama or exaggerated acting.
+
+MAIN CHARACTERS
+
+A little girl, approximately 6 years old, with expressive brown eyes, naturally curly dark hair, wearing a yellow sweater, blue jeans and small white sneakers.
+
+Her father, approximately 35 years old, with short black hair, a neatly trimmed beard, wearing a dark winter jacket, jeans and carrying a travel suitcase.
+
+Maintain exact facial identity, clothing, hairstyle, body proportions and appearance throughout the entire video.
+
+LOCATION
+
+A realistic railway station on a cold winter morning. Light rain outside, mist surrounding the railway tracks, passengers waiting with luggage, station announcements echoing softly, a train standing on the platform.
+
+SCENE
+
+The father kneels down in front of his little daughter, holding both her tiny hands.
+
+He gently tells her:
+"Be a good girl, okay? Daddy will come back soon."
+
+The little girl looks at him without saying anything.
+
+She suddenly wraps both arms tightly around his neck.
+
+Her father smiles gently, trying to hide his emotions.
+
+The little girl whispers:
+"Please don't go, Daddy."
+
+His smile slowly disappears.
+
+He closes his eyes and hugs her tighter.
+
+Show a realistic close-up of his eyes becoming watery.
+
+The train gives a departure announcement.
+
+He slowly releases the hug and stands up.
+
+The little girl grabs his jacket again.
+
+"Daddy..."
+
+Her voice breaks.
+
+He turns back, kneels down once more and kisses her forehead.
+
+He whispers:
+"I love you more than anything."
+
+She starts crying quietly.
+
+He picks up his suitcase and walks toward the train.
+
+The little girl remains standing, watching him.
+
+Just before entering the train, he turns around one last time.
+
+She raises her tiny hand and waves.
+
+He waves back, struggling to smile through his tears.
+
+The train slowly begins moving.
+
+The little girl runs alongside the platform for a few steps, waving and crying.
+
+Her mother gently holds her shoulders.
+
+The final shot shows the little girl standing still as the train disappears into the mist.
+
+CAMERA / VISUAL STYLE
+
+Ultra-realistic cinematic live-action photography.
+
+Natural handheld camera movements.
+Emotional close-ups of facial expressions.
+Realistic skin texture and imperfections.
+Physically accurate tears and subtle trembling lips.
+Natural winter lighting.
+Shallow depth of field.
+Authentic railway station atmosphere.
+Smooth cinematic tracking shots.
+24fps, 1080p.
+
+AUDIO
+
+Authentic railway station ambience.
+Soft train engine sounds.
+Distant station announcements.
+Footsteps and suitcase wheels.
+Natural breathing and quiet sobbing.
+Realistic dialogue with emotional pauses.
+
+No background music.
+No narration.
+
+EMOTIONAL DIRECTION
+
+Build the emotion gradually:
+
+Warmth → Affection → Separation → Fear → Tears → Heartbreak → Final goodbye.
+
+Make the audience feel the separation without relying on dramatic music or exaggerated performances.
+
+CONTINUITY / REALISM
+
+Preserve exact character identity throughout.
+Maintain consistent clothing and hairstyles.
+Realistic interaction between father and daughter.
+Natural body movements and physical contact.
+Consistent tears and facial expressions.
+No sudden scene transitions.
+No duplicated characters.
+No unnatural animation.
+```
+
+</details>
+
+### A domestic comedy about a misunderstanding
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2130215285621719140/poster.jpg" alt="A domestic comedy about a misunderstanding" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/TrixiHQ/status/2130215285621719140) · 作者：Trixi
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+She found women's panties on the couch and left him.
+
+Women act first and think later. That was her mistake.
+
+Made with MAGI-2 on @Wivyai 
+
+🎬Part 2 of this story is already rendering.
+🔖This is the exact prompt. You won't find it again in your feed tomorrow.
+
+Prompt
+
+15 seconds, vertical 9:16. A wordless domestic comedy in the cinematic 3D animation style of the two supplied character portraits. Expressive faces, warm daylight, believable weight and natural fabric motion. Play the misunderstanding sincerely. The audience discovers his secret only in the final shot.
+
+REFERENCES
+Image 1 = the man. Preserve his face, thick dark curls, eyebrows, light stubble and build. Keep his brown blazer with rolled cuffs and white pocket square, open black shirt, silver pendant, dark trousers, brown belt, watch and white sneakers.
+Image 2 = the woman. Preserve her face, freckles, green eyes, high lavender-pink ponytail and loose curls. Keep her shimmering lilac evening gown with thin straps, thigh slit and flowing hem, her jewelry and ankle-strap heels.
+Use only these two character images. Create the room, props and camera compositions from the descriptions below. Exactly two adult characters appear.
+
+LOCATION AND VISUAL CLUE
+A cream sofa with two adjoining seat cushions in a warm, sunlit living room. A short hallway with a pale wood floor leads to a paneled front door with a brass handle. A bright garden path is visible outside.
+The pair of briefs hidden in the sofa is vivid cherry-red lace with scalloped edges and a small red satin bow centered on the waistband. The man is already wearing a separate matching pair with an identical bow centered at the back. His blazer, shirt and trousers conceal the waistband completely until the final shot. Make the bow recognizable in both close-ups.
+
+0.00-0.85 | She spots something
+Seated eye-level two-shot. The man is on screen left, the woman on screen right, side by side. A sliver of red fabric peeks out of the cushion seam between them, beside her right thigh. She notices it, leans forward and reaches into the seam with her right hand. His eyes follow her hand.
+
+0.85-1.95 | The discovery
+Tight insert on the same seam. Her thumb and forefinger pinch the red edge and draw it upward in one continuous pull. The cushions compress, then spring back as the briefs come free. The lower part unfolds under its own weight.
+
+1.95-3.40 | She looks at him
+Medium close-up over his shoulder. She catches the opposite end of the waistband with her left hand and holds the briefs open at chest height, the little bow facing camera. Keep both her eyes and the red lace visible. Her mouth parts in surprise. Then her lips press together, her brows lower and her eyes shift from the briefs to the man. She holds his gaze.
+
+3.40-5.00 | His smile gives him away
+Reverse close-up of the man from her side. The red waistband is still in her hands at the lower edge of frame. He gives her a nervous smile. When she keeps staring, his smile collapses and both palms come up in a silent “wait” gesture. Hard cut as his palms reach chest height.
+
+5.00-6.70 | She packs
+Time jump. Overhead insert of an open navy-blue rolling suitcase on the hallway floor. A folded cream sweater is already inside. Her hands lay folded jeans on top. Cut to a low frontal angle as she presses the lid shut. Behind her, he leans forward with one hand extended. She keeps her eyes on the case.
+
+6.70-8.55 | She walks out
+Cut forward to the case fastened and upright, handle extended. Low tracking insert of the wheels rolling across the wood. Cut to a full-length view from outside the open front door. She strides through, looking straight ahead, pulling the suitcase beside and slightly behind her so its wheels stay clear of her gown. The wheels bump over the sill. Her train slides across the threshold. He remains inside, reaching after her.
+
+8.55-9.65 | The door closes
+His viewpoint from inside. His reaching hand is in the foreground. Beyond it, she is already on the path…
+```
+
+</details>
+
+### A man pauses time to steal milk tea
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126608599350992944/poster.jpg" alt="A man pauses time to steal milk tea" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/joshesye/status/2126608599350992944) · 作者：行者AI视频
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+《他暂停了整个世界，只为偷走她的……》
+
+他终于鼓起勇气走向心动已久的女孩。
+
+观众以为，他要趁这一刻勇敢告白。
+
+没想到，他小心翼翼拿走的，竟然是女孩手中的霸王茶姬「伯牙绝弦」！
+
+ MAGI-2 prompt 👇
+
+#AI短剧 #AI视频 #MGIA  #剧情反转
+```
+
+</details>
+
+### A missing shoe at the bottom of the well
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/missing-shoe-in-well.webp" alt="A missing shoe at the bottom of the well" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125760471340839051) · 作者：@john87445528 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+【成片】《她的一只鞋，在底下等她》｜陷空山无底洞。30秒，9:16竖屏，唐三藏双眼位置的第一人称，一镜到底。师徒四人进洞避风。一位女子坐在井边，请我扶她起身。我以为她站不稳，是因为掉了一只鞋。直到那只鞋穿在一只脚上，从井里走回来。
+
+【参考图】
+
+@图1@3c698b39-7c86-468b-8c6a-7d02f34cac25锁定女子的面容、眉眼和栗黑色高盘发。她约28岁，鬓边有两缕碎发，戴短铜坠耳环。
+
+本次上传的服装图@3b12acd3-8eab-4e6e-9212-9ea460dd7c73锁定黑金豹纹挂颈短裙。古铜金底、黑色斑纹、细碎亮片、挂颈深V、前襟窄横带、收腰，裙摆落在大腿上段。油灯移动时，转到光里的几片亮片依次亮起来。
+
+@图3@@7a831d83-2028-49b7-9804-ac0d89e6f27c锁定淡藕粉色薄丝袜，细密袜面有柔和珠光，大腿处可见浅粉花纹袜口。@图6锁定女子在正片中的完整造型和比例，鞋为黑漆皮尖头细高跟，鞋底朱红。右鞋前掌外缘磨掉一弯红漆，露出浅色月牙，左鞋底完整。
+
+@图4@c5333246-e095-45e6-a8d9-e7f467768b4d仅供唐三藏、孙悟空、猪八戒、沙僧的面容、体格、衣物与道具参考。@图5锁定洞内地形。女子开场时左脚穿鞋，空的右鞋斜搁在井沿。定装照里的双脚着鞋状态只在右脚归位后出现。
+
+【摄影、布景与站位】
+
+1974年意大利电影的35毫米Techniscope胶片质感，按竖幅构图。褪色Eastmancolor、粗颗粒、柔和老镜头、零星尘点与细划痕。唐代志怪电影的实体洞窟布景，湿石暗灰偏青。左后方洞口漏进一线阴天散光。沙僧右手提油灯，暖光只照到近处人脸、井沿和井口以下约一米。沙僧一收手，照在井壁上的光就跟着退回来。
+
+我站在石台中央，左侧是悟空、八戒，沙僧紧跟在我左后肩。女子侧坐在我右前方的矮石上，左脚着地，右膝在坐石背面，右小腿被石头和井沿挡住。她右手撑在石沿上，空鞋就在她手边。开场同一眼能看清她的脸、落地的左鞋、井沿上空着的右鞋。实拍视野约28毫米。风吹动我的袈裟，只有我挪脚、低头、失去平衡时，视线才跟着晃。
+
+【00—06秒｜她手边有一只空鞋】
+
+我进洞停步。女子坐在矮石上，左脚往回收了一点，细鞋跟在石上轻轻一响。沙僧的灯从我肩后送过来。我顺着声音看过去，先看见黑鞋口里淡粉色的袜踝，再看见旁边那只斜躺的右鞋。鞋口朝我，里面空着。鞋底翘起的一边露出朱红色，前掌那弯磨白的月牙正好迎光。
+
+女子向我伸出左手。等我从鞋上移开目光，她才轻声说：“长老，扶我一下。”
+
+【06—11秒｜她刚站起来，鞋就掉了】
+
+我递出右手。她握住我的手腕，左脚踩实，右手撑石起身。石面潮湿，她撑着的手掌往外滑了一寸，手背碰上空鞋的细跟。鞋在井沿上晃了半圈。
+
+我怕她跟着跌下去，赶紧托住她腰侧。她的重量落进我掌心，左手顺势覆在我的手背上。她抬脸看我，右耳的铜坠轻碰我胸前的袈裟搭扣。就在这声轻响后面，空鞋终于翻下去。红底朝上闪了一下，消失。 她仍靠着我，目光却已经落在井口，像在等人上来。
+
+【11—18秒｜等来的是一个人的脚步】
+
+八戒弯腰想捞。悟空横过金箍棒，轻轻拦住他胸口。几个人一起听。先留半拍风声和滴水。
+
+井下响起一声清脆的“嗒”。我以为是鞋跟撞了石头。紧接着，黑暗里传来前掌把水压开的湿响。隔一拍，又是鞋跟落下、前掌踩实，这一步离我们近多了。
+
+沙僧把灯往井口探。我低头，一只黑色尖头鞋正沿竖壁向上迈步。它抬脚时，朱红鞋底翻进灯光，外缘是刚才那道浅色月牙。脚再落下，这次我看清了鞋口：刚才看得见鞋垫的地方，现在紧紧裹着一只淡粉袜脚。 石壁上的水还在往下淌。它踩住水痕，一步一步往上走。
+
+【18—24秒｜她终于把重量从我手上移开】
+
+我沿着井沿俯低一点。左边，女子的左鞋还在原处，那只细跟牢牢抵着石面；右边，井里的右鞋已经翻过井唇。两只鞋第一次同时出现在我眼前。
+
+右鞋落在她身边，本该穿鞋的人却还没站到它上面。灯光擦过它后方：连着脚踝的淡粉袜腿仍有长长一截垂在井壁外，越过石唇，在坐石背后连回她屈着的右膝。她把右膝慢慢伸直。那一截过长的小腿贴着湿石往回收，水珠被袜面一路带上井沿。最后，膝盖、脚踝、鞋跟落到同一条承重线上。右鞋跟轻响一下。
+
+我掌心里忽然轻了。 她已经能用双脚站稳，我便想把手抽回来。她却在这一刻收拢手指，扣住了我的右腕。
+
+【24—30秒｜原来她要我扶她下去】
+
+“长老，扶稳。”她靠近我耳边，语气和刚才一样，“底下的路长着呢。”
+
+话说到一半，她已经侧过身。右脚踩上竖直的内壁，细跟先点石，前掌随后压实。左脚离开石台，跟着走下去。她与我错身时，铜坠第二次碰响袈裟搭扣，这次声音由胸前往下掠过。我的布鞋尖擦到井沿，视线被她牵得向黑处一沉。
+
+背后袈裟猛地绷紧。沙僧用空着的左手攥住我，提灯的右手也随身体后撤。暖光滑回石台。女子的手指这才从我腕上松开。
+
+最后一眼，我的僧袖悬在井沿外。人已经走出灯光，下面却听得清清楚楚：右跟一声，左跟一声，她穿齐了那双鞋，正从容地往下走。 第二声的回音刚起，画面截断。
+
+【声音】 全片只用洞风、滴水、衣料、两次铜坠碰扣、细鞋跟点石与湿鞋底受力的声音。女子只说两句。第一次井下鞋跟响起时，把它拍成空鞋撞石也能发出的寻常动静；直到紧随其后的前掌踩实声，观众才意识到底下有一只脚。无旁白、无字幕、无配乐。
+```
+
+</details>
+
+### A Pixar inspired 3D animated comedy
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125811678889791810/poster.jpg" alt="A Pixar inspired 3D animated comedy" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/AIwithkhan/status/2125811678889791810) · 作者：Smiling Khan
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+THE UNLIKELY HERO – A Hilarious Accident With a Happy Ending 🏆😂
+
+Made using MAGI-2 on @higgsfield
+
+#HiggsfieldPartner
+
+Prompt :
+
+Create a Pixar-inspired 3D animated comedy short set in a colorful seaside city on a beautiful sunny morning.
+
+A clumsy young delivery boy riding a small bicycle accidentally crashes into a street magician's performance. His delivery bag flies into the air, scattering dozens of colorful balloons. One balloon gets tangled around a wealthy man's wrist, pulling him away just as a giant runaway wedding cake rolls down the street.
+
+The delivery boy panics and jumps onto his bicycle, chasing the runaway cake. In the chaos, he accidentally saves a little girl standing in its path. The crowd gasps, then cheers.
+
+But the adventure is far from over.
+
+The runaway cake crashes into a fruit stall, sending hundreds of watermelons bouncing across the street. The delivery boy slips on one, flies into the air, and lands perfectly inside a passing parade float shaped like a giant golden eagle.
+
+The float suddenly takes off down the main street. The boy grabs its wings, accidentally steering it through a spectacular parade. The audience believes he is performing an incredible stunt. Cameras flash, people cheer, and the crowd starts chanting his name.
+
+Finally, the float stops directly in front of the city's mayor. The mayor, completely impressed, presents the terrified delivery boy with a giant golden medal for bravery.
+
+Just as everyone celebrates, the little girl he saved runs forward and gives him a warm hug. His worried mother arrives, sees the medal, and bursts into tears of happiness.
+
+Final scene: The boy rides his tiny bicycle home proudly, wearing his oversized golden medal. His delivery bag is still empty, but his face is glowing with happiness. A little puppy runs alongside him as golden sunlight fills the street.
+
+On-screen text appears:
+
+"Sometimes, you don't need a plan to become someone's hero." ❤️
+
+Visual style: High-end Pixar-inspired 3D animation, expressive facial expressions, hilarious slapstick comedy, exaggerated physics, colorful environments, cinematic tracking shots, dynamic camera movements, seamless scene transitions, emotional storytelling, playful orchestral music, beautiful lighting, polished animated short-film quality, 16: 9 aspect ratio.
+```
+
+</details>
+
+### A reunion in the mansion hall
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/mansion-hall-reunion.webp" alt="A reunion in the mansion hall" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125640284830835088) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create an ultra-realistic, emotional, cinematic multi-shot sequence with hard cuts between shots. Maintain perfect character consistency throughout. No background music or score — only natural diegetic sound.
+
+SHOT 1
+
+A young woman in her mid-20s, with messy dark brown hair, warm brown eyes, a dusty beige jacket, dark trousers and worn boots, stands inside an abandoned ornate mansion. She holds a traditional wooden bow with an arrow drawn, aiming toward someone standing in the shadows. Her face is exhausted, covered in dirt and tears. Her hands tremble. Just as she prepares to release the arrow, she notices something and slowly lowers her bow, visibly shocked and heartbroken.
+
+SHOT 2
+
+Over her shoulder, a wounded young man in his late 20s sits against a broken marble pillar on the debris-covered floor. His clothes are torn, his face is bruised, and blood stains his shirt. He looks weak and barely conscious. Their eyes meet. He tries to smile despite his injuries.
+
+SHOT 3
+
+She slowly approaches him, places the bow and arrow on the floor, kneels beside him and gently touches his face. Tears roll down her cheeks. He raises his trembling hand and wipes one of her tears. She smiles through her sadness and embraces him tightly.
+
+SHOT 4
+
+Extreme close-up of their hands holding each other on the dusty marble floor. A single tear falls onto their joined hands. Hold for a moment before a hard cut.
+
+HARD CUT / TRANSFORMATION
+
+SHOT 5
+
+Same camera angle and composition, but now inside a beautiful sunlit garden surrounded by flowering trees. The man's hand is now healthy, clean and gently holding hers. Both are wearing elegant, clean casual outfits. Warm afternoon sunlight illuminates their hands.
+
+SHOT 6
+
+Wide shot of the peaceful garden. The same couple walks slowly along a flower-lined pathway, smiling and looking into each other's eyes. The woman gently rests her head against his shoulder. He wraps his arm around her.
+
+SHOT 7
+
+Close-up of their faces. They stop walking, look into each other's eyes, smile emotionally and slowly lean toward each other.
+
+SHOT 8 — FINAL KISS
+
+A beautiful cinematic medium close-up as the couple gently kisses. She places both hands on his cheeks while he wraps his arms around her waist. Their kiss feels intimate, emotional and genuine. The camera slowly moves around them as sunlight filters through the trees. End with them embracing, smiling and resting their foreheads together.
+
+CHARACTER CONSISTENCY
+
+Same woman throughout: dark brown messy hair in the mansion, warm brown eyes, beige jacket, dark trousers and brown boots. Same facial features and body proportions after transformation.
+
+Same man throughout: late 20s, short dark hair, light stubble, warm brown eyes and identical facial features. Injured and exhausted in the mansion, completely healthy after transformation.
+
+MANSION ENVIRONMENT
+
+Abandoned ornate mansion, tall arched windows, torn dark-red curtains, peeling wallpaper, shattered mirrors, broken furniture, marble pillars, dust particles and dramatic sunlight beams.
+
+GARDEN ENVIRONMENT
+
+Beautiful romantic garden, flowering trees, lush green grass, stone pathway, soft golden sunlight, gentle breeze and warm late-afternoon atmosphere.
+
+VISUAL STYLE
+
+Ultra-realistic, photorealistic, natural human movement, realistic facial expressions, emotional storytelling, handheld camera, shallow depth of field, ARRI Alexa 35 cinematic look, warm cinematic colour grading, subtle film grain.
+
+AUDIO
+
+ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and subtle environmental sounds. Include realistic kissing and embrace sounds. ABSOLUTELY NO BACKGROUND MUSIC OR MUSICAL SCORE.
+```
+
+</details>
+
+### A romantic spark at a Miami auto garage
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2128175688322634035/poster.jpg" alt="A romantic spark at a Miami auto garage" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/PrometheanAIX/status/2128175688322634035) · 作者：Promethean
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Miami — Built, Not Bought
+
+Model: MAGI-2 | Higgsfield
+
+Duration: 30 seconds
+
+Location: Miami, Florida — Wynwood
+
+Time: Sunny afternoon
+
+Character & Environment References
+Man.png: Man 1, the main character and co-owner of Wynwood Auto Works. Handsome, charismatic, athletic and approachable.
+Mechanic.png: Man 2, an experienced automotive mechanic wearing a dark gray jumpsuit with subtle grease marks and a small Wynwood Auto Works chest logo.
+Woman.png: Woman 1, the client. An exceptionally beautiful woman in her early 30s with model-like facial features, wearing a white blouse, a finely checkered black-and-white pencil skirt and modest black heels.
+
+Shop1.png: Exterior architectural reference for the workshop, glass frontage, entrance and surrounding sidewalk.
+
+Shop2.png: Primary interior workshop reference, vehicle placement, automotive equipment and natural lighting.
+Shop3.png: Additional interior workshop reference, spatial layout and the restored silver Porsche 911.
+Maintain exact facial identities, hairstyles, clothing and physical proportions from the character reference sheets. Treat all three workshop images as different perspectives of the same physical location.
+
+Scene 1 | 0–3s — Arrival in Wynwood
+
+Man 1 (Man.png) walks along a vibrant Wynwood sidewalk toward his automotive workshop. Colorful street murals, palm trees, converted industrial buildings and casually dressed pedestrians. Beautiful Miami afternoon sunlight.
+
+Signature camera move 1: A dynamic tracking shot moves alongside him before sweeping into a frontal three-quarter angle, using passing pedestrians and architectural elements to create cinematic foreground parallax.
+
+Scene 2 | 3–6s — Automotive Craftsmanship
+
+Inside Wynwood Auto Works (Shop2.png, Shop3.png), Man 1 examines the restored silver Porsche 911 alongside Man 2 (Mechanic.png).
+Man 1 carefully examines the bodywork while the mechanic wipes his hands with a shop towel.
+
+Man 1: “How's she looking?”
+
+Man 2: “Almost ready.”
+
+They exchange confident, satisfied expressions.
+
+Scene 3 | 6–9s — Final Inspection
+
+Man 1 opens the driver's door and examines the beautifully restored cognac leather interior, classic dashboard and steering wheel.
+
+Signature camera move 2: A fluid cinematic sweep follows the Porsche's reflective silver bodywork, moves past the open driver's door and transitions into a close-up of Man 1 examining the interior. Sophisticated rack focus and realistic reflections across the polished surfaces.
+
+His expression communicates pride in the quality of their work.
+
+Scene 4 | 9–13s — The Client Arrives
+
+Woman 1 (Woman.png) enters through the glass-fronted workshop entrance (Shop1.png). Man 1 approaches her with a welcoming smile.
+
+He gestures toward her restored Porsche.
+Woman 1: “Wow. It looks incredible.”
+
+Man 1: “Wait till you see the engine.”
+
+She smiles with genuine enthusiasm.
+
+Scene 5 | 13–18s — An Unexpected Connection
+
+Man 1 and Woman 1 lean over the Porsche's open rear engine compartment. He points out details of the completed restoration while she listens with genuine interest.
+Man 1: “We rebuilt this from the ground up.”
+
+She turns toward him just as he turns toward her. Their faces are unexpectedly close. Their eyes meet, and spontaneous, warm smiles develop.
+
+An intimate cinematic close-up captures the subtle emotional connection. Brief lingering eye contact, softened expressions and a genuine smile that reaches their eyes.
+
+Neither character consciously initiates the flirtation. The attraction emerges naturally from the moment.
+
+Scene 6 | 18–22s — Back to Business
+
+They suddenly become aware that their eye contact has lingered longer than expected.
+
+Both straighten up and briefly look away, slightly awkward and flustered. Man 1 gives a sheepish smile and redirects his attention toward the Porsche. Woman 1 briefly looks d…
+```
+
+</details>
+
+### A traveler racing through the airport terminal
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125995165311770639/poster.jpg" alt="A traveler racing through the airport terminal" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/Ciri_ai/status/2125995165311770639) · 作者：Ciri
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create a 30-second cinematic, fast-paced travel-comedy sequence titled “THE WRONG TERMINAL”. One continuous story told through 30 quick, clearly readable beats.
+
+MAIN CHARACTER: One stylish young adult woman traveler, early 20s, expressive and athletic, wearing a cobalt-blue oversized travel jacket over a white fitted top, charcoal cargo trousers, white sneakers, small silver hoop earrings, and carrying a bright orange hard-shell carry-on suitcase with a distinctive white luggage tag. Keep her face, hairstyle, body proportions and outfit perfectly consistent in every shot. No other character should resemble her.
+
+STORY / 30 BEATS:
+1. Extreme close-up: airport departure app flashes a gate change on her phone; her confident smile vanishes.
+2. She looks up at an enormous terminal directory, eyes darting between arrows.
+3. Whip-pan to her orange suitcase as its wheels spin; she launches into a sprint.
+4. Low tracking shot: sneakers pound across a polished airport floor.
+5. Overhead shot: she weaves through a crowd with comic precision, suitcase trailing behind.
+6. A moving walkway carries her the wrong direction; she runs against it, barely progressing.
+7. Close-up: her hair lifts in the airflow; she gives the camera a determined, incredulous look.
+8. She steps off the walkway and nearly collides with a slow airport luggage trolley, swerving at the last second.
+9. Match cut: she rides an escalator two steps at a time, gripping the handrail and suitcase.
+10. At the upper level, she sees two identical corridor signs and hesitates.
+11. She chooses the left corridor; a quick push-in reveals a dead-end glass wall.
+12. She freezes, blinks, then pivots sharply and dashes back.
+13. A janitor's floor-polishing machine glides past; she sidesteps it in a playful near-miss.
+14. She spots a small airport shuttle train arriving beyond the glass.
+15. Side-tracking shot: she dashes through the doors as they begin to close, suitcase wheels rattling.
+16. Inside the shuttle, she catches her breath, then notices the suitcase tag has caught on the door handle.
+17. The doors open; she gently frees the tag and hops out.
+18. A wide reveal: the correct concourse stretches ahead, glowing with warm daylight.
+19. She checks the gate on her phone, then breaks into one final sprint.
+20. Long-lens tracking shot: she runs toward the gate while the boarding group is being called.
+21. The gate agent begins closing the stanchion; she raises her boarding pass high.
+22. Close-up: scanner flashes green; her shoulders drop in instant relief.
+23. She wheels the suitcase down the jet bridge, finally walking instead of running.
+24. Match cut to airplane cabin: she lifts the orange suitcase into the overhead bin with a satisfied little shove.
+25. She drops into the window seat and exhales, eyes closed.
+26. Cabin window close-up: aircraft taxiing past runway lights in soft evening glow.
+27. The plane lifts into a golden sunset; clouds glow peach and amber.
+28. A calm aerial view of the coastline and city lights far below.
+29. Cut to arrival: she steps into a beautiful modern hotel lobby at night, still in the same outfit, pulling the same suitcase.
+30. Final medium shot in the hotel elevator mirror: she gives herself a tiny exhausted victory salute, then leans her head against the wall with a relieved smile.
+
+VISUAL DIRECTION: High-end photorealistic live-action cinematic travel commercial with a playful comedy tone. Energetic handheld tracking, low-angle wheel and foot inserts, overhead crowd geometry, whip pans, push-ins, rack focus, speed-ramped transitions, brief natural motion blur, polished reflections, convincing airport architecture, believable crowd movement, realistic suitcase physics. Build a clear arc from confusion and frantic momentum to relief and quiet satisfaction. Use seamless match cuts and visual continuity between locations.
+…
+```
+
+</details>
+
+### A vintage Hong Kong wuxia scene
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/vintage-hong-kong-wuxia.webp" alt="A vintage Hong Kong wuxia scene" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125761364677529817) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。
+
+布景是那个年代的摄影棚质感：手绘的远山与晚霞背景板、夯实的黄土地面、木结构客栈、纸灯笼。暖色钨丝灯模拟黄昏，硬光、强轮廓光、人物脸上有明显的油彩妆感。
+
+所有特效都是实拍物理效果：吊威亚的腾跃、真实碎裂的木器、铁器撞击的火星、黄土扬尘。全片绝对没有能量光效、气功光、彩色剑气或数字特效。
+
+声音是那个年代的后期配音质感：兵器碰撞声、拳脚声略微过响、过干净；每一次重击配一记鼓点或锣声；急促的鼓点从第一帧贯穿到最后一帧，一刻不停。
+
+【柳寒霜·白衣女侠】
+
+成年东亚女性，身高 5 英尺 6 寸，身形修长挺拔，体态轻盈。黑色长发在头顶束成高髻，细长眉眼，那个年代的油彩妆容。白色交领长袍，蓝色宽腰带，袖口收紧，下摆宽大，腾跃时如花瓣展开。白色布鞋。手持细长直剑，深褐色木剑鞘，蓝色剑穗。
+
+她快、准、狠。出手幅度小，速度极快，以巧破力。全程神情冷静、专注。
+
+【熊霸天·黑衣山贼头目】
+
+成年东亚男性，身高 6 英尺 2 寸，体型魁梧厚重，肩宽背阔。光头，浓密的黑色络腮胡垂到胸口，粗眉，一颗金牙。黑色短打长袍镶金色滚边，敞胸，粗布腰带，黑色布靴。手持粗重铁棍，棍身黝黑，两端包铁。
+
+他凶、猛、重。每一棍都用尽全力，攻势一浪接一浪，砸到哪里哪里碎。
+
+【体型比例·必须严格遵守】
+
+柳寒霜 5 英尺 6 寸，熊霸天 6 英尺 2 寸。同框时柳寒霜的头顶只到熊霸天的下巴，熊霸天体宽是她的两倍。全程严格保持。
+
+【场景：黄昏客栈后院】
+
+荒野客栈的夯土后院。压实的黄土地面，散落干草与枯叶。一侧是两层木结构客栈，二楼有木栏杆回廊，深褐色木廊柱。院中有长木凳、木桌、木酒桶，墙角堆着一摞土陶酒坛。屋檐下一排红色纸灯笼。背景是手绘远山晚霞背景板。
+
+【可破坏结构】长木凳、木桌、酒桶、酒坛、回廊栏杆与栏柱、纸灯笼、木柱——全部可以被砸碎、踢飞、劈断、点燃。已损坏处永久保持。
+
+【刚性空间锚点】客栈、二楼回廊、木柱、墙角酒坛、远山背景板，全片绝不漂移、消失或改变数量。
+
+【全片从第一帧到最后一帧都是恶斗·必须严格遵守】
+
+第 0 帧两人已经在交手，兵器正在相撞。没有开场对峙、没有亮相、没有出鞘的仪式。
+
+第 0 秒到第 30 秒，两人的兵器始终在交击，任何一秒都不允许出现没有攻防的画面。最后一帧依然处在高速运动中。
+
+绝对禁止：对峙、凝视、慢慢走近、站着不动、单独的表情镜头、单独的反应镜头、僵持、蓄力、摆架势、慢动作、停顿、收剑、转身离开、结尾的静止画面、定格。
+
+变焦急推（crash zoom）只作为 0.3 秒的插入，插在两次交击之间，插完立刻回到打斗。
+
+每一招都有起手、轨迹、目标、接触反馈与收势；每一次移动都交代从哪里到哪里；每一次格挡都有火星、木屑、扬尘或身体后滑的真实反馈。
+
+【密度】全片每秒 6—8 次清晰的攻防状态变化，下方每段都写明了交击次数，必须全部打出来。速度快至巅峰，但不是快进，不用模糊残影掩盖动作。
+
+【伤害等级 0】无血、无伤口。凶狠体现为：衣袍被划破、兵器撞出火星、器物被砸碎、扬尘、被震退滑行。
+
+【胜负】柳寒霜赢。
+
+【对白规则】本片没有任何台词、对白、旁白或内心独白。所有文字都是画面说明，绝对不得念出、不得配音。
+
+【运镜·七十年代武侠语法】
+
+不使用现代手持晃动与 FPV。使用：横移跟拍跟随追打；腾跃时低角度仰拍；固定广角交代走位；0.3 秒的变焦急推插入作为节奏重音。
+
+近景与广角交替：每一段贴身快打之后立即切回广角让观众看清走位，绝不长时间停留在近景里。
+
+━━━━━━━━━━━━━━━━━━
+
+【0.0—3.0 秒｜开打·十次交击】
+
+第 0 帧：固定低角度广角，黄昏客栈后院正中央，熊霸天的铁棍正当头砸下，柳寒霜已经侧身让过——木凳被砸成两截，木屑飞溅。
+
+紧接着：她连刺三剑取胸口，他横棍连挡三下，三串火星；他回棍横扫腰际，她竖剑硬架，被震退半步；他扫堂棍扫脚踝，她翻身跃起越过铁棍；落地即反手一削，他仰身让过；他借仰身之势一棍上挑，她剑压棍头卸开。
+
+每一次碰撞配一记鼓点。
+
+【3.0—5.5 秒｜追打上廊·八次交击】
+
+横移跟拍。柳寒霜踩上酒桶借力，吊威亚跃上二楼回廊栏杆，白袍展开。
+
+熊霸天追到廊下向上连抡，她在栏杆顶上边跑边挡：一棍——她剑格开，栏柱断；二棍——她跳过，栏柱断；三棍——她踩住棍头借力，再断一根；四棍——她俯身反刺他肩头，他缩肩避开。灯笼被震落，在地上燃起小火。
+
+每断一根栏柱配一记锣声。
+
+【5.5—8.0 秒｜翻越反击·九次交击】
+
+0.3 秒近景插入：她的脚在最后一根栏柱上一蹬。
+
+切回广角：她从他头顶翻过，空中就已出剑——反手一剑划开他后背的黑袍，金滚边耷拉下来。落地瞬间他头也不回反手横扫，她矮身让过；他转身连砸三棍，她左、右、左连闪，三棍砸在地上黄土炸开；她趁他收棍连刺两剑取手腕，他转棍格开两下。
+
+【8.0—11.0 秒｜贴身快打·十二次交击】
+
+紧凑双人近景，全片最快的节奏之一：
+
+棍尾捣腹——剑脊格开；剑削手腕——转棍挡住；棍头砸肩——她沉肩让过；剑刺肋下——他扭身避开；肘撞——她掌推卸开；膝顶——她提膝封住；她剑挑下巴——他后仰；他回棍压剑——她旋腕脱开；她剑劈膝——他竖棍挡下；他棍尾撞胸——她侧身；她剑扫——他低头；他铁棍勾住她的剑身一绞——
+
+剑从她手中脱飞，旋转着钉进院中的木柱。
+
+【11.0—14.0 秒｜空手·十次交击】
+
+立刻切回广角，一拍都不停。柳寒霜空手迎着铁棍冲上去：
+
+他当头砸下，她侧滑躲过，一掌拍在棍身上把棍路拍偏；他横扫，她跃起踩住棍身借力，一脚踢在他胸口，他后退两步；他怒吼连砸四棍，她连闪四步，每一棍都砸碎一样东西——木桌、酒桶、长凳、一只酒坛；她已经被逼到墙角那摞酒坛前，转身就抬脚。
+
+【14.0—16.5 秒｜酒坛·八次交击】
+
+她连踢三只酒坛砸向他——他抡棍连挡三下，三只酒坛在棍上接连炸开，酒水喷了他满头满脸。
+
+他眼前一片模糊，胡乱横扫，她从棍下滑过冲向木柱，三步蹬上柱身，下落时拔出剑，落地的同时连劈两剑——他凭感觉举棍连挡两下，火星四溅，被震退一步。
+
+【16.5—20.0 秒｜旋风·十四次交击】
+
+广角与近景交替，全片密度最高段。
+
+熊霸天一边抹眼睛一边把铁棍抡成旋风直冲过来，卷起一圈黄尘，剩下的灯笼一盏接一盏被风吹灭。
+
+柳寒霜正面迎上，剑与旋转的铁棍连续交击：上、下、左、右、上、上、下、左、下、右——每一下都迸出火星，每一下都配一记鼓点。两人在院子里边打边转圈，踩过碎木与酒水，脚下黄土不断扬起，又撞翻了一条长凳。
+
+【20.0—23.0 秒｜回廊下·十次交击】
+
+两人边打边移到回廊底下的木柱之间。
+
+他一棍横扫，她绕柱闪过，木柱被砸出一道裂口；她从柱后刺出，他侧身；他一棍从柱旁捅来，她踩住廊下的木栏借力翻上半空；空中连劈三剑，他举棍连挡三下；她落在他身侧，他回身就砸，她滚地躲开，铁棍砸进地面半尺深，黄土炸开。
+
+【23.0—26.0 秒｜破棍·九次交击】
+
+他从地里拔出铁棍，双手高举全力劈下——这是他最重的一击。
+
+柳寒霜不退反进，迎着铁棍冲上去，剑刃贴着铁棍向下一滑——铁棍沿长度方向被劈成两半，左右两截飞了出去。
+
+他手里只剩两截短棍，左右开弓疯狂乱砸：左、右、左、右——她连格四下，火星连成一线；第五下她旋身贴到他胸前，剑刃从他下巴前一掠而过。
+
+【26.0—28.5 秒｜胡子·八次交击】
+
+0.3 秒变焦急推插入：熊霸天的眼睛瞪圆。
+
+他那把浓密的络腮胡被齐齐削断，正在空中飘散——他还不肯停，双手各持半截短棍又扑上来：左砸、右砸、双棍交叉合击——她连闪三下，一脚踹在他胸口，他倒飞出去撞上酒坛堆，酒坛哗啦倒了一片，又一脚踢飞他左手的短棍，一剑挑飞他右手的短棍。
+
+两截短棍在空中翻转。
+
+【28.5—30.0 秒｜收尾·仍在运动中】
+
+熊霸天从酒坛堆里挣扎着要爬起来，柳寒霜已经凌空扑到——她的剑尖在他光秃秃的下巴前一寸处急停，同一瞬间她借冲势在他头顶上方翻身而过，白袍在空中展开，落向他身后。
+
+两截被挑飞的短棍正从空中落下，砸在他身边的地上弹起。
+
+最后一帧依然在高速运动中：柳寒霜正在空中翻身，白袍飞扬；熊霸天跌坐在碎坛与酒水之中，惊恐地抬头；短棍还在弹跳；碎木与黄尘还在飞。横移跟拍随着她的翻身持续移动，画面在运动中结束。
+
+━━━━━━━━━━━━━━━━━━
+
+【全局约束】
+
+masterpiece, highest quality，1970 年代香港武侠片质感。
+
+柳寒霜始终白袍蓝腰带高发髻，熊霸天始终光头黑袍金滚边。熊霸天的胡子只在 26 秒被削掉。
+
+全场只有两件兵器。剑在 11—16.5 秒钉在木柱上，由柳寒霜亲手拔回。铁棍在 23 秒被劈成两半，此后熊霸天手持两截短棍，28 秒被全部打飞。
+
+破坏只能单向累积，必须由实际接触触发。两人体型差全程保持。
+
+全片 30 秒无任何静止时刻，最后一帧处于运动中。
+
+【负面提示词】
+
+开场对峙，亮相，拔剑仪式，对视，凝视，慢慢走近，站着不动，单独的表情镜头，单独的反应镜头，长时间的面部特写，变焦急推超过 0.3 秒，僵持，蓄力，摆架势，停顿，节奏缓慢，打斗中断，一招一停，互相等待，轮流表演，全片慢动作，收剑入鞘，转身离开，走出画面，结尾静止，定格帧，冻结画面，最后一帧静止；
+
+能量光效，气功光，彩色剑气，发光武器，数字特效，CGI 质感，粒子特效；
+
+现代数字摄影质感，饱和鲜艳的现代调色，手持晃动，FPV 运动，无人机镜头；
+
+快进感，跳帧加速，动作没有重量，模糊残影掩盖动作；
+
+流血，伤口，死亡；
+
+台词，对白，旁白，字幕，人名字幕，Logo，水印；
+
+换脸，换装，柳寒霜头发散开，熊霸天胡子提前消失，兵器复制，出现第三件兵器，出现第三个人；
+
+体型差消失，柳寒霜比熊霸天高；
+
+客栈消失，回廊消失，夜景，白天正午，现代建筑，背景板变成真实山景，破坏复原；
+
+硬切成黑屏，镜头瞬移，人物出画，低清晰度，卡顿，卡通渲染，动漫风格，3D 渲染。
+```
+
+</details>
+
+### A woman aiming a bow in a mansion
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125640284830835088/poster.jpg" alt="A woman aiming a bow in a mansion" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/AIwithkhan/status/2125640284830835088) · 作者：Smiling Khan
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+No, my dear. This is not a movie scene 🧩
+
+I made it using MAGI-2 on @higgsfield 
+
+#HiggsfieldPartner 
+
+Prompt :
+
+Create an ultra-realistic, emotional, cinematic multi-shot sequence with hard cuts between shots. Maintain perfect character consistency throughout. No background music or score — only natural diegetic sound.
+
+SHOT 1
+
+A young woman in her mid-20s, with messy dark brown hair, warm brown eyes, a dusty beige jacket, dark trousers and worn boots, stands inside an abandoned ornate mansion. She holds a traditional wooden bow with an arrow drawn, aiming toward someone standing in the shadows. Her face is exhausted, covered in dirt and tears. Her hands tremble. Just as she prepares to release the arrow, she notices something and slowly lowers her bow, visibly shocked and heartbroken.
+
+SHOT 2
+
+Over her shoulder, a wounded young man in his late 20s sits against a broken marble pillar on the debris-covered floor. His clothes are torn, his face is bruised, and blood stains his shirt. He looks weak and barely conscious. Their eyes meet. He tries to smile despite his injuries.
+
+SHOT 3
+
+She slowly approaches him, places the bow and arrow on the floor, kneels beside him and gently touches his face. Tears roll down her cheeks. He raises his trembling hand and wipes one of her tears. She smiles through her sadness and embraces him tightly.
+
+SHOT 4
+
+Extreme close-up of their hands holding each other on the dusty marble floor. A single tear falls onto their joined hands. Hold for a moment before a hard cut.
+
+HARD CUT / TRANSFORMATION
+
+SHOT 5
+
+Same camera angle and composition, but now inside a beautiful sunlit garden surrounded by flowering trees. The man's hand is now healthy, clean and gently holding hers. Both are wearing elegant, clean casual outfits. Warm afternoon sunlight illuminates their hands.
+
+SHOT 6
+
+Wide shot of the peaceful garden. The same couple walks slowly along a flower-lined pathway, smiling and looking into each other's eyes. The woman gently rests her head against his shoulder. He wraps his arm around her.
+
+SHOT 7
+
+Close-up of their faces. They stop walking, look into each other's eyes, smile emotionally and slowly lean toward each other.
+
+SHOT 8 — FINAL KISS
+
+A beautiful cinematic medium close-up as the couple gently kisses. She places both hands on his cheeks while he wraps his arms around her waist. Their kiss feels intimate, emotional and genuine. The camera slowly moves around them as sunlight filters through the trees. End with them embracing, smiling and resting their foreheads together.
+
+CHARACTER CONSISTENCY
+
+Same woman throughout: dark brown messy hair in the mansion, warm brown eyes, beige jacket, dark trousers and brown boots. Same facial features and body proportions after transformation.
+
+Same man throughout: late 20s, short dark hair, light stubble, warm brown eyes and identical facial features. Injured and exhausted in the mansion, completely healthy after transformation.
+
+MANSION ENVIRONMENT
+
+Abandoned ornate mansion, tall arched windows, torn dark-red curtains, peeling wallpaper, shattered mirrors, broken furniture, marble pillars, dust particles and dramatic sunlight beams.
+
+GARDEN ENVIRONMENT
+
+Beautiful romantic garden, flowering trees, lush green grass, stone pathway, soft golden sunlight, gentle breeze and warm late-afternoon atmosphere.
+
+VISUAL STYLE
+
+Ultra-realistic, photorealistic, natural human movement, realistic facial expressions, emotional storytelling, handheld camera, shallow depth of field, ARRI Alexa 35 cinematic look, warm cinematic colour grading, subtle film grain.
+
+AUDIO
+
+ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and subtle environmental sounds. Include realistic kissing and embrace sounds. ABSOLUTELY NO BACKGROUND MUSIC OR MUSICAL SCORE.
+```
+
+</details>
+
+### A woman rushing to catch a flight
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125863211102802157/poster.jpg" alt="A woman rushing to catch a flight" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/AIwithSynthia/status/2125863211102802157) · 作者：Synthia
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Things I do in rush 🏃
+
+Made using MAGI-2 on @higgsfield
+
+#HiggsfieldPartner
+
+Prompt :
+
+ENVIRONMENT: Bedroom → bathroom → kitchen → apartment hallway → street → taxi → airport entrance → check-in counter → security check → departure lounge → boarding gate → jet bridge → airplane cabin → airplane window → hotel lobby → hotel room at night.
+
+MOOD ARC: Late wake-up → morning panic → high-pressure travel rush → near-missed flight → relief → peaceful journey → quiet exhaustion.
+
+SHOT SEQUENCE (30 beat-synced shots):
+
+* Shots 1–3: Alarm rings loudly. She suddenly wakes up, checks her phone, realizes she's running late, and jumps out of bed.
+
+* Shots 4–6: Rushes into the bathroom, brushes her teeth, washes her face, and quickly fixes her hair while checking the time.
+
+* Shots 7–9: Runs into the kitchen, grabs a quick breakfast and coffee, stuffs essentials into her handbag, and zips up her suitcase.
+
+* Shot 10: Changes to crop top and shorts , Grabs her passport and phone, rushes toward the apartment door, and almost forgets her suitcase.
+
+* Shot 11: Exits the apartment and jumps into a fast-moving taxi. Rain streaks slide across the windows as the city rushes past.
+
+* Shots 12–14: Runs through the busy airport terminal pulling her suitcase, checks the flashing departure board, and rushes toward the check-in counter.
+
+* Shots 15–16: Places her suitcase on the check-in scale, receives her boarding pass, and quickly heads toward security.
+
+* Shots 17–18: Places her belongings in security trays, walks through the scanner, collects everything, and hurries away.
+
+* Shots 19–20: Runs through the departure lounge, spots her boarding gate number, and finally sees the boarding announcement.
+
+* Shots 21–22: Reaches the boarding gate just in time, scans her boarding pass, and walks through the jet bridge.
+
+* Shots 23–24: Enters the airplane cabin, finds her window seat, stores her handbag, and fastens her seatbelt.
+
+* Shots 25–26: Looks through the airplane window as the aircraft takes off. Beautiful city lights shimmer beneath the clouds.
+
+* Shots 27–28: Arrives at the hotel at night, enters her room, and drops her suitcase beside the bed.
+
+* Shots 29–30: Falls face-first onto the hotel bed, exhausted, with her suitcase still half-open. She slowly turns toward the camera with a tired smile before closing her eyes.
+
+VISUAL STYLE & CAMERA: Fast cinematic tracking shots, energetic handheld camera movements, dynamic whip pans, smooth match cuts, close-up facial expressions, overhead airport shots, low-angle running shots, realistic motion blur, dramatic transitions, detailed environments, natural character movements, cinematic lighting, polished AAA 3D animated-film quality.
+
+TECHNICAL: 4K, 24fps, 16:9, 30 seconds, perfectly synchronized 145 BPM editing, consistent character identity, seamless transitions, realistic physics.
+
+NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no duplicate characters, no face distortion, no outfit inconsistencies, no flickering, no unnatural movements, no teleportation, no low-detail environments.
+```
+
+</details>
+
+### After dark at an American railway station
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/american-railway-station-night.webp" alt="After dark at an American railway station" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795305920880995) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+A young American woman wearing a black leather jacket, a denim skirt, and black boots waits alone on a nearly empty New York City subway platform late at night. The station has a gritty American urban atmosphere, with old tiled walls, metal benches, flickering fluorescent lights, and a few American commuters scattered across the platform.
+
+Suddenly, her eyes turn completely milky white, dark veins spread across her face, and she begins laughing uncontrollably. Her expression becomes increasingly disturbing. As a subway train approaches, she suddenly drops to all fours and crawls unnaturally toward terrified American passengers. People scream and desperately run away. One male commuter escapes into a narrow maintenance corridor, but she suddenly appears directly behind him, moving unnaturally while dragging her fingers along the walls. He turns around in terror as the station lights begin flickering violently. The lights completely go out as the last train pulls away. In the darkness, her two pale white eyes slowly appear inside the train's final rear window, staring directly into the camera.
+
+STYLE: Photorealistic American zombie horror, authentic New York City subway environment, cinematic 4K, realistic American-looking characters and passengers, handheld documentary-style camera, natural human movements, terrifying facial expressions, creepy uncontrollable laughter, flickering fluorescent lights, atmospheric shadows, realistic film grain, intense suspense and immersive horror sound design.
+
+NEGATIVE: Cartoon, anime, obvious CGI, excessive gore, unrealistic movements, inconsistent character appearances, changing outfits, distorted faces, subtitles, text, logos, or watermark. No background music, no narration.
+```
+
+</details>
+
+### An independent musician working in a recording studio
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2128080448504865092/poster.jpg" alt="An independent musician working in a recording studio" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/PrometheanAIX/status/2128080448504865092) · 作者：Promethean
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Seoul — Finding Her Sound
+
+Model: MAGI-2 | Higgsfield
+
+Duration: 30 seconds
+
+Location: Seoul, South Korea — Seongsu-dong
+
+Time: Early afternoon into late afternoon
+
+Character: An independent musician and songwriter developing a new Trap & Future Bass track with her producer, recording engineers and fellow musicians inside a converted industrial warehouse recording studio.
+
+Scene 1 | 0–4s — Seongsu-dong
+
+Starting from the reference image, Woman 1 walks along a vibrant neighborhood street toward her recording studio. Converted brick factories, industrial windows, contemporary Korean architecture, independent creative businesses and natural pedestrian activity.
+Signature camera move 1: A fluid cinematic tracking shot moving alongside her before sweeping into a frontal three-quarter angle. Strong foreground parallax, sunlight filtering through trees and natural movement in her hair.
+
+Scene 2 | 4–7s — Recording Studio
+
+She enters a repurposed industrial warehouse featuring exposed brick, steel beams, polished concrete, high ceilings and professional recording equipment.
+Her music producer greets her from behind a large professional mixing console. Two additional recording engineers are preparing the equipment.
+
+Woman 3 is an exceptionally beautiful, stylish 20-year-old Korean female recording engineer wearing professional over-ear studio headphones.
+
+Man 3 is a handsome, stylish 28-year-old Korean mixing engineer carefully adjusting the console's controls, checking audio levels and preparing the recording session.
+
+Man 1: “You ready to finish this track?”
+Woman 1: “Let's do it.”
+
+She smiles with enthusiastic anticipation.
+
+Scene 3 | 7–11s — Developing the Track
+
+She sits beside her producer, listening to the unfinished track while examining the multitrack audio timeline on a large computer monitor.
+
+Woman 3 monitors the audio through her headphones while Man 3 makes precise adjustments to the mixing console.
+
+Woman 1: “I think the chorus needs more energy.”
+
+Man 1: “Yeah, I hear it.”
+
+She gestures rhythmically, explaining her creative idea.
+
+Scene 4 | 11–15s — Recording Session
+
+Inside a professional vocal recording booth, she wears studio headphones and performs an original melodic vocal passage into a condenser microphone with a pop filter.
+
+Intercut with Woman 3 attentively monitoring her vocal performance and Man 3 carefully adjusting gain levels and faders behind the mixing console. Woman 1 remains visible through the recording booth window during control-room shots.
+
+Close-up of Woman 1's face as she becomes emotionally immersed in the performance. Natural breathing, expressive eyes and accurate lip synchronization.
+
+Scene 5 | 15–19s — Musical Collaboration
+
+She collaborates with an exceptionally beautiful female keyboardist and a handsome male guitarist. The musicians experiment with melodies and arrangements inside the spacious warehouse studio.
+
+Woman 1: “That's it. Play that again.”
+
+Her expression brightens as the musical arrangement comes together.
+
+Scene 6 | 19–23s — Bringing It Together
+
+She stands beside the producer and both recording engineers at the mixing console as they listen to the completed section. Woman 3 listens attentively through her headphones while Man 3 fine-tunes the final mix.
+
+Signature camera move 2: An elegant cinematic camera sweep across the illuminated mixing console, capturing the engineers' precise hand movements before passing through foreground recording equipment and rising into an intimate three-quarter close…
+```
+
+</details>
+
+### British comedy short of a rainy day in London
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125945816229859418/poster.jpg" alt="British comedy short of a rainy day in London" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/AIwithkhan/status/2125945816229859418) · 作者：Smiling Khan
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+A Day in London with Me 🥰
+
+Made using MAGI-2 on @higgsfield
+
+#HiggsfieldPartner
+
+Prompt :
+
+Create one 30-second ultra-photorealistic live-action British comedy short in 16:9 landscape, 60 fps. a stylish young woman spending an ordinary rainy day exploring central London. She is enjoying her coffee, admiring the city and casually going about her day. However, everywhere she goes, a ridiculous chain of unexpected accidents unfolds around her. Sometimes she accidentally causes the chaos; sometimes she becomes its unfortunate victim.
+
+The comedy should feel like a high-budget British comedy film, featuring perfectly timed visual gags, believable slapstick, realistic physics, natural human reactions and unexpected comedic payoffs.
+
+Make this short, cinematic and entertaining, with seven fast-paced London sequences, each lasting approximately 4 seconds. Maintain perfect character consistency throughout. Use seamless scene continuity within each location and hard cuts between locations. No dialogue, narration, subtitles or background music.
+```
+
+</details>
+
+### From a night schoolyard to a sunset wedding
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/schoolyard-to-sunset-wedding.webp" alt="From a night schoolyard to a sunset wedding" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125431625991524398) · 作者：@TanLuAI · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+【影像风格——全片最高优先级】 极度写实的电影质感，观感如同真实拍摄的电影片段，不能有CG感、AI光滑感、偶像剧滤镜或广告片的精致感。35毫米胶片质感，有自然细腻的颗粒和真实的镜头景深，24帧电影运动质感，自然的运动模糊。结尾必须低角度构图！！！
+
+只使用场景中真实存在的光源，没有美化打光。夜晚操场的光来自远处教学楼一排排亮着的窗户，以及场边一盏昏黄的路灯，画面偏暗，至少一半处于阴影中，暗部保留细节和胶片噪点。婚礼段的光来自真实的黄昏阳光，低斜、温暖，不过曝。色彩克制，不使用浓重滤镜。
+
+人物是真实的人：皮肤有毛孔、细小的绒毛和自然的血色变化，奔跑后脸颊泛红，额角有细汗，碎发被汗粘在脸边，不磨皮、不美颜。运动服是真实的涤纶面料，有褶皱和起球；婚纱的蕾丝和纱裙有真实的重量和质感。动作有真实的重量和惯性。
+
+全片没有魔法光效、粒子特效或卡通感。换装在同一个连续的跟拍镜头中瞬间完成，没有渐变过程，没有闪光、火花或光点。
+
+【时长】 10秒，16:9横屏，共5个镜头，镜头之间硬切。镜头5是一个连续不切的侧面低角度中景跟拍镜头，在其中完成瞬间换装。
+
+【方位与光线】 学校的足球场是一片平坦的草地，教学楼在球场远处，窗户亮着暖黄色的灯。手电筒的光从画面右侧照来。两人被照到之后，向画面左侧逃跑。镜头5中，两人始终在平坦的草地上从画面右侧向左侧奔跑，男主在前，牵着女主的手，女主在他身后半步。婚礼段的夕阳从画面右侧照来，也就是从两人的身后照来。
+
+【人物】 女主严格参考图@女主运动服参考图 {{Mixed 3}} 和@女主婚纱参考图 {{Mixed 4}} ，男主严格参考图@男主运动服参考图 {{Mixed 1}} 和@男主西装参考图 {{Mixed 2}} ，都由二十岁出头的成年演员饰演，两套造型中面容一致。
+
+女主：黑色长发，中分，脑后束低马尾，两侧有几缕碎发。校园段穿白色衣身、宝蓝色插肩袖和立领的运动服外套，白色T恤，宝蓝色带两道白条纹的运动长裤，白色运动鞋。婚礼段穿白色高领蕾丝婚纱：贴颈高领缀着珠片，上身是缀珠饰的蕾丝胸衣，半透明薄纱长袖点缀着蕾丝花片，下身是蓬大的多层纱裙和长长的拖尾，发型仍是低马尾。
+
+男主：黑色短发，自然纹理，刘海略垂在额前。校园段穿与女主同款的运动服。婚礼段穿黑色礼服西装，缎面戗驳领，白衬衫，黑色领结，左胸别一朵白色玫瑰胸花，黑色西裤和皮鞋。
+
+老师只出现声音和手电筒的光，全片不出现老师的身影。
+
+【场景】 学校足球场：夜晚，一片平坦的天然草地球场，草地有些磨损，露出几块泥土，白色的场地线有些斑驳。远处教学楼的窗户亮着，那是正在上晚自习的教室。
+
+婚礼草坪：黄昏，一片平坦开阔的草坪，草地修剪整齐。夕阳从画面右侧低低地照来，在两人的头发、肩膀和婚纱边缘镶上一道金边。草坪上只有他们两个人，远处立着一座缀满白花和绿叶的婚礼拱门。
+
+【镜头1｜00:00—00:02｜男主第一视角，追女主】
+男主的第一视角，摄影机在他的视线高度，随着他的奔跑上下颠簸，带着真实的呼吸感和晃动。
+画面前方几步远，女主在夜晚的球场草地上向前奔跑，低马尾左右甩动，运动服在远处的窗光下泛着淡淡的白。她回头看了一眼，笑出了声，又加快脚步。男主的右手从画面下方伸出来，向她够去，越来越近。
+音效：男主急促的喘气声、两人踩在草地上的脚步声、女主的笑声、远处的虫鸣。
+
+【镜头2｜00:02—00:03｜牵手特写】
+紧接镜头1，两人仍在奔跑。摄影机在两人的侧面，与他们同速跟拍，构图为两只手的特写。
+男主的手一把握住女主的手，女主的手指先是一僵，随即和他的手指扣在一起。两人的脚步慢了下来。
+音效：手掌握住的轻响、放慢的脚步声、两人的喘气声。
+
+【镜头3｜00:03—00:04.30｜侧面双人面部近景，对视】
+紧接镜头2，两人停下脚步，面对面站在草地上，手仍然牵着。摄影机在两人的侧面，与他们视线平齐，构图为两人的面部近景：男主在画面左侧，面朝右；女主在画面右侧，面朝左，两人都是侧脸。
+远处的窗光在两人的脸侧勾出一道淡淡的轮廓光，脸的另一半在暗处。两人还在轻轻喘气，脸颊泛红。女主抿着嘴笑，有点害羞地看着他，男主安静地看着她。
+音效：两人轻轻的呼吸声、远处的虫鸣。
+
+【镜头4｜00:04.30—00:05.80｜手电筒，老师的画外音】
+紧接镜头3，构图不变，两人仍在对视。
+一道雪白的手电筒光从画面右侧直直地照在两人的脸上。两人同时眯起眼睛，转头看向光源，表情一愣。
+画外传来一位中年男老师的声音，用标准的普通话，语气严厉又带点无奈：“你们不上晚自习在干嘛？”
+音效：手电筒开关“咔嗒”一声，随后是老师的画外音。
+
+【镜头5｜00:05.80—00:10｜一镜到底的侧面低角度中景跟拍，瞬间换装】
+紧接镜头4。这是一个连续不切的镜头。摄影机在两人的右侧，放在腰部以下的低位，略微向上仰拍，与他们同速平行跟拍。构图为两人的中景：两人从膝盖往上入画，并排占据画面约八成的宽度和高度，画面边缘只留出少量背景。整个镜头中，摄影机的位置、高度、仰角和跟拍速度保持不变，两人在画面中的大小、位置和奔跑方向也保持不变。
+
+00:05.80—00:07.30，夜晚的球场：两人对视一眼，忍不住笑出来。男主牵着女主的手，转身沿着平坦的草地向画面左侧全速跑去，女主被拉着跟在身后半步，笑着回头看了一眼光源。低角度的背景里，是夜空和远处教学楼亮着的窗户，手电筒的光从画面右侧晃动着追来。
+
+00:07.30，瞬间换装：在两人同时落脚的那一瞬间，画面在一刹那间完成切换，没有任何过渡。男主的运动服变成了黑色礼服西装，女主的运动服变成了白色蕾丝婚纱，夜晚的球场变成了黄昏的婚礼草坪，冷暗的夜色变成了金色的夕阳。两人的奔跑动作在切换前后完全连贯，下一步自然地迈出，牵着的手没有松开，面容和发型不变。
+
+00:07.30—00:10，黄昏的草坪：两人穿着西装和婚纱，在平坦的草坪上继续向画面左侧奔跑。保持中景构图，依旧是占据85%以上的画面。低角度的背景里，是粉金色的黄昏天空，夕阳从两人身后照来，在他们的头发、肩膀和婚纱的蕾丝边缘镶上一道金边。男主牵着女主的手跑在前面，西装的下摆随着步伐摆动；女主一只手提着裙摆，蕾丝长袖和纱裙随着奔跑飘动，低马尾在逆光中甩动。两人一边跑一边笑，男主回头看她，两人相视而笑，和刚才在球场上一样。画面在两人奔跑的笑容中结束。
+
+音效：两人的笑声和踩在草地上的脚步声贯穿整个镜头；换装的瞬间，远处的虫鸣一下子变成了风声，之后是婚纱裙摆扫过草地的沙沙声。
+
+【视觉约束】 女主在两套造型中面容、发型完全一致，男主在两套造型中面容、发型完全一致。镜头1中只看到男主的手，不看到他的脸。
+
+镜头5全程是侧面低角度中景跟拍，两人从膝盖往上入画，占据画面约八成，不使用全景或远景。换装在00:07.30一瞬间完成，是瞬间切换，不是渐变，没有切镜、遮挡、闪白或叠化。换装前后，摄影机的位置、高度和仰角，两人的大小、位置、奔跑方向和牵手的姿势完全一致。换装之后，两人穿着西装和婚纱至少奔跑2.5秒。两段奔跑都在平坦的草地上。
+
+婚礼段的草坪上只有男女主两个人，没有宾客。
+
+老师只出现画外音和手电筒的光，不出现身影。全片只有老师的一句话：“你们不上晚自习在干嘛？”，用标准普通话说出，没有其他对白。
+
+无字幕、无水印、无背景音乐，只有环境声、动作音效、笑声和老师的那一句画外音
+```
+
+</details>
+
+### Girl changing seasons with her heart pendant
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127383210438918588/poster.jpg" alt="Girl changing seasons with her heart pendant" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/TGBA2023/status/2127383210438918588) · 作者：Tugba
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Prompt Share ✨
+
+A Smile Away from Spring 🤍
+
+Her feelings change her world through the heart pendant she wears. A little sadness brings snow, a shy smile wakes the blossoms and laughter fills the garden with sunshine.. 
+Her little raven stays close, loving her through every season 🤗
+Prompts are below #AZ8 #zumi Magi-2
+```
+
+</details>
+
+### Montage of an unproductive morning with a dog
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125996946049663370/poster.jpg" alt="Montage of an unproductive morning with a dog" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/oggii_0/status/2125996946049663370) · 作者：Oogie
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create a 30-second, 12-shot montage titled “THE MOST UNPRODUCTIVE MORNING EVER”. Use the supplied reference image as the identity reference for the woman. Preserve her exact facial identity, facial features, natural proportions, eye shape and long dark hair. The reference is a three-frame photo collage of the same woman; use it only as a character identity reference, not as a layout or storyboard. Do not reproduce the collage. In the video she wears an oversized pastel-blue cotton T-shirt and cream lounge shorts, barefoot, with loosely tied messy hair.
+
+A small playful dog appears throughout. Keep the same small dog consistent in every shot. Setting: one small, lived-in apartment with connected kitchen and living room, half-open curtains, warm soft morning sunlight, scattered cushions, coffee table, slippers, blanket, laptop, snacks and everyday clutter. Keep apartment geography consistent.
+
+STYLE: candid realistic home-video footage, like a friend casually recording an ordinary morning on a phone. Natural handheld movement, imperfect framing, subtle camera shake, occasional delayed autofocus, gentle exposure shifts, realistic skin texture, warm muted colours and subtle film grain. Never polished, staged, overly cinematic or commercial. Every shot has a distinct angle or framing.
+
+12-SHOT SEQUENCE:
+1. 0–2s — FAILED BREAKFAST: Handheld medium shot from kitchen counter. She tries to flip a pancake in a frying pan. It folds awkwardly and lands partly outside the pan. She stares at it, then looks at the camera with a tired, disbelieving expression.
+2. 2–4s — DOG'S PERFECT TIMING: Low floor-level shot. As she bends to pick up the fallen pancake, the little dog appears and sniffs toward it. She gently blocks the dog with one hand. The dog looks innocently up at her.
+3. 4–6s — COFFEE DISASTER: Close-up beside the kitchen sink. Distracted by her phone, she pours coffee into an already-full mug. Coffee spills over the rim. She notices too late and hurriedly grabs a dishcloth.
+4. 6–8s — UNINVITED WORKOUT PARTNER: Wide living-room shot from behind the sofa. She unrolls a yoga mat and attempts a simple morning stretch. The dog walks across the mat, sits directly in front of her and refuses to move. She gives up and sits beside it.
+5. 8–10s — LAPTOP TROUBLE: Over-the-shoulder shot. She opens her laptop and quickly adjusts her messy hair, preparing to join an online meeting. The screen lights up. Behind her, the dog stands with a toy in its mouth.
+6. 10–13s — VIDEO CALL INTERRUPTION: Side-profile handheld shot. She begins speaking politely to someone on the laptop. Suddenly, the dog jumps onto her lap and partly blocks the laptop camera. She tries to move it aside while keeping a professional smile.
+7. 13–15s — TRYING NOT TO LAUGH: Tight close-up. She listens seriously to the faint video-call voice and nods. Behind her, the dog slowly drags a blanket across the floor. She notices it in the corner of her eye and struggles not to laugh.
+8. 15–18s — DELIVERY SURPRISE: Camera near the apartment entrance. A doorbell rings. She opens the door and finds a small delivery package outside. She picks it up with a pleased smile; the dog waits excitedly beside her.
+9. 18–20s — THE PAPER THIEF: Low handheld shot near the sofa. She puts the package on the coffee table and reaches for scissors. The dog grabs a loose piece of packaging paper and runs away. She turns in disbelief and follows.
+10. 20–23s — LIVING-ROOM CHAOS: Wide shot from the kitchen doorway. She kneels on the floor collecting scattered packaging paper. The dog sits proudly in the middle of the mess, surrounded by paper scraps. She looks toward the camera, shakes her head and laughs.
+11. 23–26s — UNEXPECTED VISITOR: Medium shot facing the apartment entrance. A loud knock sounds. She freezes, looks at her messy T-shirt and the chaotic living room, then hurriedly tries to hide packaging …
+```
+
+</details>
+
+### Motorcycle journey through the Himalayan mountains
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127994234057765198/poster.jpg" alt="Motorcycle journey through the Himalayan mountains" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/saniaspeaks_/status/2127994234057765198) · 作者：𝗦𝗮𝗻𝗶𝗮
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Alone but never lonely. Life is better this way. 🏔️
+
+Made with Magi-2 via @openart_ai 
+
+Prompt
+Create a 30-second ultra-realistic 4K live-action motorcycle adventure film that feels like genuine travel footage captured by a professional motorcycle filmmaker.
+
+The video follows one young woman on a red and black motorcycle during an unforgettable journey through the Himalayan mountains. Make the experience immersive, energetic, emotional, and visually breathtaking.
+
+The video must have a real story, natural human behavior, dynamic camera angles, realistic motorcycle physics, and beautiful unexpected moments. Avoid generic travel footage and repetitive riding shots.
+
+CHARACTER AND MOTORCYCLE
+
+A young adult woman with natural facial features, dark brown hair tied in a low ponytail, wearing a black motorcycle jacket, dark riding pants, black gloves, riding boots, and a matte black full-face helmet with a clear visor.
+
+She rides the same red and black adventure motorcycle throughout the entire video.
+
+Her movements must feel natural and confident. She must always maintain proper control of the motorcycle.
+
+LOCATION
+
+A breathtaking Himalayan mountain road with sharp bends, enormous green mountains, deep valleys, waterfalls, pine forests, rocky cliffs, and patches of drifting fog.
+
+The road is realistic, paved, and surrounded by natural mountain scenery. Soft morning sunlight breaks through the clouds.
+
+30-SECOND STORY
+
+SCENE 1 — THE HOOK (0–4 seconds)
+
+Start with an immersive first-person helmet camera shot.
+
+The motorcycle engine starts with a deep, realistic sound. The rider's gloved hands grip the handlebars. The road ahead disappears into thick mountain fog.
+
+She slowly rides forward.
+
+Suddenly, the fog opens to reveal an enormous valley far below the road.
+
+The camera captures this breathtaking reveal from the rider's perspective.
+
+SCENE 2 — THE MOUNTAIN CURVES (4–8 seconds)
+
+Cut to a low-angle camera positioned near the road as the motorcycle approaches.
+
+The motorcycle passes close to the camera, its engine sound growing louder and then fading naturally.
+
+Cut to a side-tracking shot showing the rider smoothly navigating a beautiful mountain bend.
+
+Her body leans naturally with the motorcycle. The tires remain firmly on the road.
+
+The background reveals a spectacular green valley.
+
+SCENE 3 — THE UNEXPECTED ENCOUNTER (8–13 seconds)
+
+The rider rounds a bend and notices a small herd of mountain goats crossing the road.
+
+She naturally slows down and stops at a safe distance.
+
+One curious young goat briefly approaches the stationary motorcycle and looks toward the rider.
+
+The rider turns her helmet toward the goat and gives a small amused nod.
+
+The goat returns to its herd.
+
+Capture this moment with a natural handheld camera from beside the road.
+
+SCENE 4 — THROUGH THE WATERFALL (13–18 seconds)
+
+The rider continues her journey.
+
+A spectacular waterfall cascades down a rocky cliff beside the road.
+
+The camera tracks alongside the moving motorcycle as fine water mist drifts across the road.
+
+Sunlight creates a subtle rainbow in the waterfall spray.
+
+Water droplets briefly catch the light on the motorcycle's fuel tank and helmet visor.
+
+The engine sound blends naturally with the sound of falling water.
+
+SCENE 5 — THE GOLDEN VALLEY (18–24 seconds)
+
+The motorcycle emerges from a short mountain tunnel into brilliant golden sunlight.
+
+A huge panoramic valley opens ahead, with clouds floating between distant mountain peaks.
+
+Show a dramatic aerial drone shot of the motorcycle following the winding road through the mountains.
+
+The drone gradually rises, revealing the immense scale of the landscape.
+
+The motorcycle remains a small but clearly visible moving subject.
+
+SCENE 6 — THE FINAL MOMENT (24–30 seconds)
+
+The rider reaches a designated mountain viewpoint and parks her motorcycle safely.
+
+She switches off the engine, removes her helmet, and lets the cool mountain breeze move her hair.
+
+She looks toward the valley and takes a deep breath…
+```
+
+</details>
+
+### Parody short drama of Journey to the West
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2128300690459992108/poster.jpg" alt="Parody short drama of Journey to the West" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/shadouyoua/status/2128300690459992108) · 作者：bbshare
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+卧槽，兄弟们，这个 MAGI-2 拍中文古装短剧真的太爽了！我直接笑喷，这还原度和原声口型简直没天理！
+
+别光看乐子，「3 张剧照一键拍 6 镜有声搞笑短剧」的 Agent 导演指令 + 抽帧锁景工作流我全部开源，拿去小红书、抖音起号直接起飞！！
+
+顺带说一下，OpenDesign Go 刚拿下全网首个 MAGI-2「7 天不限量」无限抽卡（12 月 11 日前买任意年付套餐即送，年付低至 5 折）！
+
+兄弟们说真的，你们一定要开声音看这条 31 秒的 86 版《西游记》女儿国魔改短剧—— 女儿国国王含泪哽咽的声线、唐僧满头大汗捻佛珠后突然一本正经算账、孙悟空「砰」一声推窗大喊「八戒去应聘御膳房总管了」、甚至结尾唐僧狂奔后国王独自叹的那声「哎……」——
+
+没配过一句后期音，没切过一次剪辑软件，全片 6 个 1080p 镜头居然一遍过、零重抽！
+
+以前用 AI 拍多镜头剧情短片，简直是折磨： 切一个镜头主角就换张脸、背景从烛光寝宫秒变大晴天、人物嘴型和配音各演各的，剪完一股浓浓的「AI 塑料味」。
+
+直到把 MAGI-2 接进自己的 Agent 跑完这一整条 31 秒短剧，我觉得视频圈这次是真的变天了：
+
+它第一次把「1080p 不崩的真人骨相 + 6 镜统一片场 + 原生中文对白口型与拟音」焊进了同一条生成流里！
+
+怎么把 MAGI-2 接进你自己的 Agent（Claude Code / Codex / OpenCode / Antigravity / Cursor），只扔 3 张角色图就全自动写出分镜、锁死片场、出片加字幕？这套实测一遍过的导演级工作流和现成指令直接收好👇
+
+说实话，MAGI-2 这次不是挤牙膏，是底层架构直接换代了：
+
+1、底座一口气拉到 480B 参数，最变态的是「单主干原生音画同步」——画面、微表情、中文对白口型、情绪语气、推窗脚步声（Foley）、甚至古筝配乐，全部在同一个流里同时长出来，出片就是带原生声场的 1080p；
+
+2、再加上多图参考（最多 5 张），我在第 1 镜只喂了女儿国国王和唐僧两张老剧照，结果连凤冠步摇、五佛冠飘带、袈裟金线都咬得死死的，动起来完全不糊脸。
+
+但很多人拿到 MAGI-2 拍短剧还是拍得像「碎片拼接」，原因就两个：
+
+1、只写画面不写声场和情绪转折，浪费了一半原生音频能力；
+2、没给后续镜头做「片场锚定」，镜头一换，灯光和房间就全变了。
+
+我把今天亲手跑出这条 6 镜一遍过成片的「MAGI-2 短剧导演 + 自动调 API + 精剪字幕」终版指令整理好了。
+
+全程不用打开任何网页后台或客户端，去 OpenDesign Go 控制台建好密钥配进本地 .env（变量名 OPENDESIGN_API_KEY），把下面整段话直接甩给你的 Agent 就能开拍：
+
+「你现在是爆款短剧导演 + 视频流水线工程师。请先阅读 https://open-design.ai/zh/help/cloud-api/#choose-model 的『使用 MAGI-2 生成视频』一节，按下面流程帮我把【我的剧本脑洞 + 角色参考图】做成 1080p 原生中文有声成片： 1️⃣ 拆 5 秒黄金分镜：把剧情拆成 5–6 个独立 5 秒镜头，每镜严格只安排 1 人开口、台词控制在 15–22 字（防止赶嘴或截断），并补齐【人物微表情/动作反差】【固定布景与光影】【运镜节奏】【原生中文台词+情绪音色+环境拟音/BGM 转折】四维度英文 Prompt（台词保留精确中文引号）。 2️⃣ 先拍第 1 镜，再用『抽帧锁景』保连续性：先上传角色图并调 POST https://amr-link.open-design.ai/api/v1/media/videos/tasks（model: "magi-2", resolution: "1080p", duration: 5, ratio: "16:9"）跑出第 1 镜；验片通过后，用 ffmpeg 从第 1 镜直接抽一帧画面（单人镜再裁切单人背景图）上传作为 role: "reference"，喂给后续所有镜头，0 成本把片场灯光、红纱、道具 100% 锁死！ 3️⃣ 自动轮询下片 + 语音卡点精剪：请求带唯一 Idempotency-Key，遇 429 并发上限自动排队重试；全部下载后用 ffmpeg 的 silencedetect 测出每句对白起止毫秒，做 EBU R128 响度统一、无缝拼接并烧录高可读中文字幕，直接输出可发布的 1080p MP4 成片。」
+
+--------------------指令分割线--------------------
+
+三条今天实测踩出来的 MAGI-2 拍中文短剧压箱底技巧，照抄少走 90% 弯路：
+
+1️⃣ 「首镜抽帧锁片场」比纯靠文字描述稳 10 倍：唐僧原图背景其实是蓝天白云，但第 1 镜生成出烛光寝宫后，我直接从第 1 镜截帧喂给 S02–S06，结果全片 6 个镜头连烛台、宫灯和红纱位置都一模一样，一分生图费都没多花。
+
+2️⃣ Prompt 里一定要写「喜剧声场反差」：OpenDesign Go 的 MAGI-2 接口默认强制开原生音频，把「古筝骤停、木窗砰一声推开、急促脚步声、结尾无奈叹气」写进 Prompt，喜剧节奏直接拉满。
+
+3️⃣ 每镜单人说话 + 15–22 字最稳：MAGI-2 单条固定 4–5 秒，卡在这个字数区间，情绪停顿、口型同步和前后镜头的角色声线一致性高到离谱。
+
+说白了，跑这种多镜头短剧 Agent 工作流，最劝退的根本不是写代码，而是订阅太碎 + 抽卡烧钱心疼——以前写剧本一个 Key、画参考图一个 Key、跑视频一个 Key，按秒扣费稍微重抽几条就肉疼。
+
+我这次直接接的 OpenDesign Go（140K+ GitHub Stars 开源团队推出，SLA 99.99% 稳得一批）： 一个 API Key 直接接入 Claude Code、Codex、OpenCode 等 20+ Agent，打包 100+ 前沿大模型和图片 / 视频 / 音频模型（Claude、GPT、Gemini、DeepSeek、MAGI-2、Seedance、Seedream、Nano Banana、ElevenLabs 等），团队多人各自独立 Key 共享额度、0 席位费，首月只要 $8，最高 $220 额度。
+
+重点是现在窗口期真的太香了（活动权益截止 12 月 11 日）：
+
+🔥 全网首个推出 MAGI-2 不限量使用的平台：购买任意年付套餐，MAGI-2 直接送 7 天不限量（从购买时开始计时）！
+
+🔥 一共 7 款王炸模型全部 7 天无限用：MAGI-2 + DeepSeek V4.1 Flash、HunYuan 4 Flash + GPT Image 2.0、Nano Banana 2、Seedream 5.0、Seedream 5.5——写剧本、出定妆照、狂抽 1080p 有声视频全包圆！
+
+@OpenDesignHQ
+```
+
+</details>
+
+### Reconnaissance spacecraft flying over a gas giant
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127905080359989655/poster.jpg" alt="Reconnaissance spacecraft flying over a gas giant" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/AllaAisling/status/2127905080359989655) · 作者：Alexandra Aisling
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+The Hidden Fleet
+
+A small, sleek silver reconnaissance spacecraft with a clearly recognizable aerodynamic fuselage, swept wings, transparent cockpit and two powerful rear engines is racing just above the turbulent atmosphere of an enormous gas giant. The planet fills the entire background, with spectacular swirling bands of orange, deep red, cream and electric blue clouds.
+15-SECOND CINEMATIC SCI-FI BLOCKBUSTER.
+0–3 SECONDS:
+The spacecraft races through towering atmospheric storm clouds. Suddenly, an enormous dark silhouette shoots upward through the clouds directly ahead. The pilot banks sharply to avoid it. A colossal futuristic battleship emerges beneath the spacecraft, its gigantic engines illuminating the surrounding clouds.
+3–6 SECONDS:
+The camera swings around to reveal dozens of enormous spacecraft rising from the atmosphere. Massive battleships, angular cruisers and smaller fighter craft emerge in formation. Their engines ignite one after another, illuminating the clouds with brilliant blue-white light. The reconnaissance craft races between two enormous ships.
+6–10 SECONDS:
+The entire fleet accelerates upward toward space. Gigantic battleships break through the cloud tops, leaving enormous spiralling atmospheric trails behind them. Hundreds of smaller fighters sweep past the camera in tight formations. The camera races alongside the rising armada.
+10–13 SECONDS:
+The reconnaissance spacecraft breaks through the atmosphere into open space. The camera pulls back to reveal an immense fleet of hundreds of warships spreading across the planet's horizon. Their silhouettes stretch as far as the eye can see.
+13–15 SECONDS:
+The entire fleet suddenly activates its engines simultaneously. A spectacular wave of blue-white propulsion light sweeps across the armada. The ships accelerate together, transforming the dark space above the planet into a breathtaking field of moving lights.
+VISUAL STYLE:
+Premium photorealistic science-fiction cinema. Distinctive recognizable spacecraft designs, enormous battleships with believable proportions, intricate industrial detailing, spectacular gas giant atmosphere, colossal scale, beautiful planetary lighting, realistic propulsion effects. Grand, majestic and visually overwhelming.
+CAMERA:
+Fast atmospheric pursuit, aggressive banking, close passes between gigantic ships, aerial tracking alongside the ascending fleet and one enormous final wide reveal. No static shots.
+SOUND DESIGN:
+Precise realistic audio only. Powerful spacecraft engines, deep propulsion rumble, atmospheric turbulence, subtle cockpit vibration and layered mechanical engine sounds as the fleet launches. Clean, controlled cinematic sound with natural dynamics. No music, no orchestral score, no synthetic drones, no excessive bass impacts.
+Maintain consistent spacecraft geometry and recognizable ship silhouettes. The battleships must look like actual engineered spacecraft, not abstract floating objects. No text, no logos, no dialogue.
+
+Made with MAGI-2 in @openart_ai
+```
+
+</details>
+
+### Summer afternoon in a coastal village
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125803088523231600/poster.jpg" alt="Summer afternoon in a coastal village" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/SimplyAnnisa/status/2125803088523231600) · 作者：Anissa
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Some summer days feel like a beautiful little dream. 
+
+Made using MAGI-2 on @higgsfield
+#HiggsfieldPartner
+
+Create a 30-second, 1080p, 16:9 ultra-realistic early-2000s DV home video capturing a spontaneous summer afternoon in a quiet coastal village on Jeju Island, South Korea. Make it feel like a nostalgic vacation recording filmed by a close friend, not a professional production.
+
+CHARACTER CONSISTENCY
+
+One young Korean woman in her early 20s throughout the entire video. Natural beauty, realistic skin texture, expressive dark-brown eyes and long wavy dark-brown hair in a loose half-up hairstyle.
+
+She wears an ivory linen shirt over a sage-green camisole, light-wash denim shorts, white canvas sneakers, a tan woven crossbody bag, silver jewelry and black sunglasses resting on her head. Maintain identical facial features, hairstyle, proportions and outfit in every scene.
+
+LOCATION & ATMOSPHERE
+
+A peaceful Jeju fishing village with volcanic stone walls, colorful fishing boats, narrow coastal roads, flower stalls, traditional houses, green fields and sparkling ocean views. Warm summer sunlight, gentle sea breeze and distant volcanic hills.
+
+30-SECOND STORY
+
+- 00:00–00:05: She walks out of a blue wooden gate carrying breakfast, smiles at the camera and walks along a charming stone-walled road.
+- 00:05–00:10: At a tiny flower stall, she picks up delicate white flowers, playfully poses beside her face and laughs when the camera zooms too close.
+- 00:10–00:15: At a fishing harbor, she excitedly waves at a fisherman on a colorful boat. The camera quickly pans and briefly loses focus.
+- 00:15–00:20: A strong sea breeze blows her hair across her face. She catches her slipping sunglasses, laughs and says, "Not today!"
+- 00:20–00:25: Sitting on a volcanic stone wall overlooking the ocean, she enjoys a pastry, places a little flower behind her ear and smiles peacefully.
+- 00:25–00:30: She walks toward a wooden pier, turns back, waves and says, "See you tomorrow!" The camera accidentally tilts toward the sparkling ocean before abruptly cutting to black.
+
+CAMERA & VISUAL STYLE
+
+Authentic early-2000s consumer DV camcorder footage. Handheld movement, imperfect framing, accidental zooms, autofocus hunting, exposure shifts, faded colors, subtle digital noise, interlacing artifacts and natural motion blur. No cinematic stabilization, drone shots or professional camera movements.
+
+AUDIO & REALISM
+
+Natural synchronized dialogue, ocean waves, seagulls, coastal wind, footsteps, distant boats and genuine laughter. No music, narration, subtitles or watermarks.
+
+IMPORTANT CONTINUITY
+
+Keep the same woman, face, outfit and accessories across all six scenes. Natural expressions, believable movements, realistic wind and ocean physics. All scenes remain in the same Jeju village and afternoon.
+
+Avoid face distortion, duplicated characters, extra fingers, outfit changes, artificial beauty filters, exaggerated expressions, CGI appearance and overly polished cinematography.
+
+Overall feeling: A beautiful forgotten summer memory captured on an old family camcorder — warm, imperfect, intimate and genuinely magical.
+```
+
+</details>
+
+### The last train home
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/last-train-home.webp" alt="The last train home" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125849409078645150) · 作者：@oggii_0 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+TITLE: THE LAST TRAIN HOME. Create a 30-second ultra-realistic live-action Korean zombie-apocalypse horror sequence. The protagonist is the same beautiful young adult Korean university student throughout: long straight black hair, natural Korean facial features, fitted white blouse, dark pleated skirt, black knee-high socks and casual sneakers. Preserve her exact face, hairstyle, body proportions and clothing. 00:00–00:04: Wide cinematic shot of an underground Seoul subway platform late evening. Fluorescent lights flicker, a few passengers wait silently. The girl rushes down the stairs clutching her backpack, looks behind her, terrified. A distant emergency announcement echoes. 00:04–00:08: She notices a male passenger standing motionless beside a vending machine, head tilted unnaturally, dark liquid at his mouth, fingers twitching. She steps backward. 00:08–00:12: He violently turns and charges. She screams and dodges; he crashes into the vending machine, drinks scatter, passengers flee. 00:12–00:17: A subway train arrives with metallic screech. She runs inside as terrified passengers push past. In the train window reflection, infected figures sprint down the platform. Doors close as infected passengers slam their hands against the glass. 00:17–00:22: Train moves. She collapses into a seat gasping. Across the carriage, an elderly passenger sits motionless staring at her. A child beside him points toward her backpack. 00:22–00:26: She turns. Her backpack moves by itself; scratching comes from inside. She unzips it slightly and a bloodied infected hand reaches out. She recoils. The elderly passenger raises his head, revealing completely black eyes. 00:26–00:30: Carriage lights switch off one by one. Emergency red lights illuminate her terrified face. She looks toward camera. Her nose bleeds, black veins spread from wrist toward neck, eyes turn completely black. She lunges directly toward camera. CUT TO BLACK. Native realistic audio: subway ambience, distant Korean announcements, footsteps, electrical buzzing, subway braking, door chimes, glass impacts, screams, heavy breathing, metallic rattling, infected growls, sudden silence. No background music. Photorealistic Korean zombie-horror movie, cinematic live action, practical infection makeup, detailed skin, realistic expressions and body movement, handheld camera, subway lighting, dramatic shadows, motion blur, suspenseful pacing, cinematic color grading. Negative: anime, cartoon, illustration, plastic skin, artificial CGI, excessive gore, graphic dismemberment, duplicated characters, face morphing, changing clothes, inconsistent identity, distorted anatomy, extra limbs, floating objects, impossible physics, subtitles, text, logos, watermarks.
+```
+
+</details>
+
+### The thirteenth floor chooses you
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/thirteenth-floor-chooses-you.webp" alt="The thirteenth floor chooses you" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125920173903184107) · 作者：@Hope_Ai01 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+GENRE: Cinematic mystery thriller
+DURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look
+
+STYLE: Shot like a real feature film. Natural real-time motion at normal speed, NO slow motion, NO time-lapse. Handheld-steady cinematography, shallow depth of field, realistic skin texture, cold fluorescent lighting, subtle film grain. Moody teal and green color grade.
+
+CHARACTER (keep identical in every shot):
+Emma, 30-year-old woman, shoulder-length brown hair, beige trench coat, black work bag on her shoulder, tired but alert expression.
+
+SETTING: A modern 12-floor office building, late at night, empty and quiet.
+
+SHOT 1 (0-6s): Medium tracking shot. Emma walks quickly across the empty lobby, heels clicking on marble. She presses the elevator button, the doors open, she steps in and checks her phone. Natural walking speed.
+
+SHOT 2 (6-13s): Inside the elevator, close-up on the button panel: floors 1 to 12, and above them an extra glowing button labeled "13". Emma notices it, frowns, and says quietly: "This building only has twelve floors." She presses "Lobby". The elevator starts moving UP instead, the floor display counting 10... 11... 12... 13.
+
+SHOT 3 (13-20s): The elevator dings and stops. Doors open slowly at normal speed to a dim corridor with flickering lights. Emma hesitates, then steps out. Camera follows from behind as she walks down the hallway. Her footsteps echo. The elevator doors close behind her.
+
+SHOT 4 (20-26s): The corridor opens into an office floor that is an exact copy of her own workplace: same desks, same posters, same coffee mug. On the last desk, her own desk, a phone starts ringing. Emma approaches, looks at the phone screen. Close-up of her face reflecting the glow of the screen.
+
+SHOT 5 (26-30s): Close-up on the phone screen: caller ID reads "EMMA". Emma whispers: "That's... my number." Sudden cut to black. White text on screen: "THE 13TH FLOOR".
+
+AUDIO: Empty building ambience, fluorescent light hum, elevator ding, echoing footsteps, ringing phone, low tense cinematic score building slowly. English dialogue with natural voice, no music lyrics.
+
+AVOID: Slow motion, horror, ghosts, monsters, blood, cartoon look, slideshow effect, static images, face or outfit changes between shots.
+```
+
+</details>
+
+### Three dates by candlelight
+
+<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/three-dates-candlelight.webp" alt="Three dates by candlelight" width="360" />
+
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125805598239269190) · 作者：@ivanka_humeniuk · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+📌 PROMPT ( Video Episode 1):
+
+STRICT RULE: Absolutely no music, only diegetic sounds.
+Realism cinematic, real skin with pores and small marks, natural eyes, people and set lit only by this place's named sources: the tall candle burning on every table, lighting each face softly from below and in front, the far corners of the room and the gaps between the tables left dark; 1990 Kodak 35mm colour-negative film grade with softly faded shadows, soft halation around every flame and clearly visible organic film grain; still air with a faint haze.
+Framed on the rule of thirds, with a light anamorphic lens character: softly oval out-of-focus highlights in the background, and a fine 35mm film grain.
+Image reference 1 (location Restaurant Dining Room): the Restaurant Dining Room 100% as in the reference.
+Image reference 2 (character Stella): Stella, face, hair, body and clothes 100% as in the reference.
+Image reference 3 (character Brad): Brad, face, hair, body and clothes 100% as in the reference.
+Image reference 4 (character Tony): Tony, face, hair, body and clothes 100% as in the reference.
+Image reference 5 (prop Brick Phone): the Brick Phone 100% as in the reference.
+Image reference 6 (prop Newspaper): the Newspaper 100% as in the reference.
+Continuity: Stella is clean and unchanged from the reference, with no stain, mark or damage; Brad is clean and unchanged from the reference, with no stain, mark or damage; Tony is clean and unchanged from the reference, with no stain, mark or damage.
+In frame only: Stella, Brad, Tony and the background diners. Every other table is taken by elegant diners in 1990 evening wear who eat, talk and raise glasses, the whole room filled with their soft, wordless murmur and the clink of glasses and cutlery, and two waiters in white jackets pass far behind, always soft and out of focus, never near the leads; the grand piano closed. Stella and Brad sit face to face at the small candlelit table for two in the middle of the room, Stella screen left, Brad screen right, an arm's length apart across the table. Tony works the room behind them and comes to the table in S4 and S6. The brick phone stays at Brad's right ear the whole clip. The newspaper, folded and clean with no marks on it, and its gold lipstick stay in the pocket of Stella's long black wool coat, hung on a brass coat stand by the curtained arch, until S10. Eyelines never at the camera.
+Opening: diners moving between the tables; Brad seated, the brick phone at his ear; Stella seated across from him, her chin on her hand, an arm's length away.
+Brad speaks aloud 1 time between 1.3s and 3.5s and never again; silent before 1.3s and from 3.5s to the end.
+Tony speaks aloud 1 time between 7.8s and 10.0s and never again; silent before 7.8s and from 10.0s to the end.
+Stella speaks aloud 2 times between 10.4s and 17.9s and never again; silent before 10.4s and from 17.9s to the end.
+The background diners never speak a clear word in this clip.
+Performance: naturalistic screen acting, as in a serious drama shot on film; small, real reactions in the eyes, brows, mouth and jaw, nothing exaggerated.
+Stella is out to leave this date without one awkward word; once Tony brings the fake call she walks out toward her next date, with willpower.
+Brad is out to close his deal on the phone, rocking and turning in his chair, and never once looks at Stella, with persistence.
+Tony is out to rescue the lady as he has done before; he brings the fake call with a straight face, with perseverance.
+Pace: loud and comic at the start, then sly and quick; every shot opens in motion, a beat only where a line lands.
+S1 0.0-1.2s · wide, high, from the far end of the room, slow push-in · diners at every table lift glasses and lean in to talk, a waiter in a white jacket crosses the aisle; in the middle of the room, small at their candlelit table, Brad leaning back with the phone at his ear, Stella across from him.
+S2 1.2-3.6s · medium, two-shot across the table, eye level, slow push-in · Brad, leaning back in his chair, shouts into the brick phone, his free hand chopping the air, his eyes on the far tables; Stella, screen left, rests her chin on her hand, her eyes on him; soft diners behind; his voice begins at 1.3s and ends at 3.5s.
+S3 3.6-5.0s · close, cut at the collarbones, three-quarter from Brad's side, eye level, slow push-in · Stella's eyes stay on Brad, then slide right, past him, toward the room; her chin on her hand, her gold cuff in the candlelight; her look passing right of the lens, level; Brad's soft shoulder near right.
+S4 5.0-6.4s · insert, at tablecloth height, static · Stella's hand slides a folded banknote under the small silver saucer by the candle; a waiter's hand in a white sleeve comes in from the right and lifts the saucer away with the note under it.
+S5 6.4-7.6s · close, cut at the collarbones, front three-quarter, eye level, slow push-in · Tony, the saucer in his hand, meets Stella's look and gives one very small nod, his face still under the moustache; his look passing left of the lens, level; soft diners behind him.
+S6 7.6-10.2s · medium, three-shot at the table, eye level, handheld · Tony steps up beside the table, screen right behind Brad, and bends toward Stella, one hand behind his back; Brad sits half turned away in his chair, the phone at his ear, grinning; Stella screen left looks up at Tony; his voice begins at 7.8s and ends at 10.0s.
+S7 10.2-12.4s · close, cut at the collarbones, three-quarter from the right, eye level, tilting up with her · Stella presses her hand flat to her chest, her brows lifting, and rises from her chair; her voice begins at 10.4s and ends at 12.2s; her look passing right of the lens toward Brad, then rising; soft diners behind her.
+S8 12.4-13.6s · medium_close on Brad, over Stella's soft standing shoulder, eye level, static · Brad, the phone at his ear, glances at his gold watch and waves her off with the back of his free hand without turning his head; Tony soft behind him, screen right.
+S9 13.6-15.6s · medium, down the centre aisle, camera travelling backward ahead of her, eye level · Stella walks between the full candlelit tables toward the curtained arch and lifts her long black wool coat off the brass coat stand by the arch onto her arm without stopping; soft diners on both sides.
+S10 15.6-17.2s · insert, the newspaper in her hands at the arch, from above, static · the gold lipstick in Stella's hand draws one red line through a personal ad, then a small red cross beside the ad just below it; the coat over her forearm.
+S11 17.2-20.0s · close, cut at the collarbones, three-quarter, slightly low, slow push-in · Stella folds the newspaper against her coat, the corners of her mouth lifting; her voice begins at 17.4s and ends at 17.9s; her look passing left of the lens, low, on the newspaper; the red velvet curtain behind her.
+All speech is in English. Only the words inside double quotation marks are ever spoken aloud; every voice direction and every other word of this text stays silent.
+S2 (1.3-3.5s) Brad into the phone, to his broker, a man's voice of about 32, a loud, fast tenor with a light American accent, shouting: "Sell it, Jerry! Sell all of it!"
+S6 (7.8-10.0s) Tony to Stella, a man's voice of about 50, a dry, gravelly baritone with a light New York accent, low and formal: "Miss, a call for you. It's urgent."
+S7 (10.4-12.2s) Stella to her date across the table, a woman's voice of about 26, a bright, smooth mezzo with a light American accent, light and polite: "Oh no. Excuse me, Brad."
+S11 (17.4-17.9s) Stella to herself, quiet and dry: "Next."
+No speech in S1, S3, S4, S5, S8, S9, S10.
+Restrictions:
+- No music of any kind: no score, no soundtrack, no background music, no melody, no drone, no pad, no sting, no swell.
+- No added sound effects: no whoosh, no boom, no impact hit, no riser.
+- Only diegetic sound: the characters' voices and the natural sounds of this place.
+- No words but the quoted lines, each only inside its own Audio window; outside them no one on screen speaks, whispers or mouths a word.
+- Background people never copy the face or hair of any image reference; each referenced character appears once, as themselves.
+```
+
+</details>
+
+### Three dates by candlelight
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125805598239269190/poster.jpg" alt="Three dates by candlelight" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/ivanka_humeniuk/status/2125805598239269190) · 作者：Ivanna \| AI Art & Prompts
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+3 dates. 3 dresses. 3 men 🕯️ Same heroine in every shot, real candlelight, real acting. All at $0.08 a second.
+Created with MAGI-2 at Higgsfield
+Animation prompts below 👇 You'll definitely need this
+
+📌 PROMPT ( Video Episode 1):
+
+STRICT RULE: Absolutely no music, only diegetic sounds.
+Realism cinematic, real skin with pores and small marks, natural eyes, people and set lit only by this place's named sources: the tall candle burning on every table, lighting each face softly from below and in front, the far corners of the room and the gaps between the tables left dark; 1990 Kodak 35mm colour-negative film grade with softly faded shadows, soft halation around every flame and clearly visible organic film grain; still air with a faint haze.
+Framed on the rule of thirds, with a light anamorphic lens character: softly oval out-of-focus highlights in the background, and a fine 35mm film grain.
+Image reference 1 (location Restaurant Dining Room): the Restaurant Dining Room 100% as in the reference.
+Image reference 2 (character Stella): Stella, face, hair, body and clothes 100% as in the reference.
+Image reference 3 (character Brad): Brad, face, hair, body and clothes 100% as in the reference.
+Image reference 4 (character Tony): Tony, face, hair, body and clothes 100% as in the reference.
+Image reference 5 (prop Brick Phone): the Brick Phone 100% as in the reference.
+Image reference 6 (prop Newspaper): the Newspaper 100% as in the reference.
+Continuity: Stella is clean and unchanged from the reference, with no stain, mark or damage; Brad is clean and unchanged from the reference, with no stain, mark or damage; Tony is clean and unchanged from the reference, with no stain, mark or damage.
+In frame only: Stella, Brad, Tony and the background diners. Every other table is taken by elegant diners in 1990 evening wear who eat, talk and raise glasses, the whole room filled with their soft, wordless murmur and the clink of glasses and cutlery, and two waiters in white jackets pass far behind, always soft and out of focus, never near the leads; the grand piano closed. Stella and Brad sit face to face at the small candlelit table for two in the middle of the room, Stella screen left, Brad screen right, an arm's length apart across the table. Tony works the room behind them and comes to the table in S4 and S6. The brick phone stays at Brad's right ear the whole clip. The newspaper, folded and clean with no marks on it, and its gold lipstick stay in the pocket of Stella's long black wool coat, hung on a brass coat stand by the curtained arch, until S10. Eyelines never at the camera.
+Opening: diners moving between the tables; Brad seated, the brick phone at his ear; Stella seated across from him, her chin on her hand, an arm's length away.
+Brad speaks aloud 1 time between 1.3s and 3.5s and never again; silent before 1.3s and from 3.5s to the end.
+Tony speaks aloud 1 time between 7.8s and 10.0s and never again; silent before 7.8s and from 10.0s to the end.
+Stella speaks aloud 2 times between 10.4s and 17.9s and never again; silent before 10.4s and from 17.9s to the end.
+The background diners never speak a clear word in this clip.
+Performance: naturalistic screen acting, as in a serious drama shot on film; small, real reactions in the eyes, brows, mouth and jaw, nothing exaggerated.
+Stella is out to leave this date without one awkward word; once Tony brings the fake call she walks out toward her next date, with willpower.
+Brad is out to close his deal on the phone, rocking and turning in his chair, and never once looks at Stella, with persistence.
+Tony is out to rescue the lady as he has done before; he brings the fake call with a straight face, with perseverance.
+Pace: loud and comic at the start, then sly and quick; every shot opens in motion, a beat only where a line lands.
+S1 0.0-1.2s · wide, high, from the far end of the room, slow push-in · diners at every table lift glasses and lean in to talk, a waiter in a white jacket crosses the aisle; i…
+```
+
+</details>
+
+### Vintage 1970s Hong Kong martial arts film scene
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125761364677529817/poster.jpg" alt="Vintage 1970s Hong Kong martial arts film scene" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/abulu8/status/2125761364677529817) · 作者：Syed Abuthahir ∞
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。
+
+布景是那个年代的摄影棚质感：手绘的远山与晚霞背景板、夯实的黄土地面、木结构客栈、纸灯笼。暖色钨丝灯模拟黄昏，硬光、强轮廓光、人物脸上有明显的油彩妆感。
+
+所有特效都是实拍物理效果：吊威亚的腾跃、真实碎裂的木器、铁器撞击的火星、黄土扬尘。全片绝对没有能量光效、气功光、彩色剑气或数字特效。
+
+声音是那个年代的后期配音质感：兵器碰撞声、拳脚声略微过响、过干净；每一次重击配一记鼓点或锣声；急促的鼓点从第一帧贯穿到最后一帧，一刻不停。
+
+【柳寒霜·白衣女侠】
+
+成年东亚女性，身高 5 英尺 6 寸，身形修长挺拔，体态轻盈。黑色长发在头顶束成高髻，细长眉眼，那个年代的油彩妆容。白色交领长袍，蓝色宽腰带，袖口收紧，下摆宽大，腾跃时如花瓣展开。白色布鞋。手持细长直剑，深褐色木剑鞘，蓝色剑穗。
+
+她快、准、狠。出手幅度小，速度极快，以巧破力。全程神情冷静、专注。
+
+【熊霸天·黑衣山贼头目】
+
+成年东亚男性，身高 6 英尺 2 寸，体型魁梧厚重，肩宽背阔。光头，浓密的黑色络腮胡垂到胸口，粗眉，一颗金牙。黑色短打长袍镶金色滚边，敞胸，粗布腰带，黑色布靴。手持粗重铁棍，棍身黝黑，两端包铁。
+
+他凶、猛、重。每一棍都用尽全力，攻势一浪接一浪，砸到哪里哪里碎。
+
+【体型比例·必须严格遵守】
+
+柳寒霜 5 英尺 6 寸，熊霸天 6 英尺 2 寸。同框时柳寒霜的头顶只到熊霸天的下巴，熊霸天体宽是她的两倍。全程严格保持。
+
+【场景：黄昏客栈后院】
+
+荒野客栈的夯土后院。压实的黄土地面，散落干草与枯叶。一侧是两层木结构客栈，二楼有木栏杆回廊，深褐色木廊柱。院中有长木凳、木桌、木酒桶，墙角堆着一摞土陶酒坛。屋檐下一排红色纸灯笼。背景是手绘远山晚霞背景板。
+
+【可破坏结构】长木凳、木桌、酒桶、酒坛、回廊栏杆与栏柱、纸灯笼、木柱——全部可以被砸碎、踢飞、劈断、点燃。已损坏处永久保持。
+
+【刚性空间锚点】客栈、二楼回廊、木柱、墙角酒坛、远山背景板，全片绝不漂移、消失或改变数量。
+
+【全片从第一帧到最后一帧都是恶斗·必须严格遵守】
+
+第 0 帧两人已经在交手，兵器正在相撞。没有开场对峙、没有亮相、没有出鞘的仪式。
+
+第 0 秒到第 30 秒，两人的兵器始终在交击，任何一秒都不允许出现没有攻防的画面。最后一帧依然处在高速运动中。
+
+绝对禁止：对峙、凝视、慢慢走近、站着不动、单独的表情镜头、单独的反应镜头、僵持、蓄力、摆架势、慢动作、停顿、收剑、转身离开、结尾的静止画面、定格。
+
+变焦急推（crash zoom）只作为 0.3 秒的插入，插在两次交击之间，插完立刻回到打斗。
+
+每一招都有起手、轨迹、目标、接触反馈与收势；每一次移动都交代从哪里到哪里；每一次格挡都有火星、木屑、扬尘或身体后滑的真实反馈。
+
+【密度】全片每秒 6—8 次清晰的攻防状态变化，下方每段都写明了交击次数，必须全部打出来。速度快至巅峰，但不是快进，不用模糊残影掩盖动作。
+
+【伤害等级 0】无血、无伤口。凶狠体现为：衣袍被划破、兵器撞出火星、器物被砸碎、扬尘、被震退滑行。
+
+【胜负】柳寒霜赢。
+
+【对白规则】本片没有任何台词、对白、旁白或内心独白。所有文字都是画面说明，绝对不得念出、不得配音。
+
+【运镜·七十年代武侠语法】
+
+不使用现代手持晃动与 FPV。使用：横移跟拍跟随追打；腾跃时低角度仰拍；固定广角交代走位；0.3 秒的变焦急推插入作为节奏重音。
+
+近景与广角交替：每一段贴身快打之后立即切回广角让观众看清走位，绝不长时间停留在近景里。
+
+━━━━━━━━━━━━━━━━━━
+
+【0.0—3.0 秒｜开打·十次交击】
+
+第 0 帧：固定低角度广角，黄昏客栈后院正中央，熊霸天的铁棍正当头砸下，柳寒霜已经侧身让过——木凳被砸成两截，木屑飞溅。
+
+紧接着：她连刺三剑取胸口，他横棍连挡三下，三串火星；他回棍横扫腰际，她竖剑硬架，被震退半步；他扫堂棍扫脚踝，她翻身跃起越过铁棍；落地即反手一削，他仰身让过；他借仰身之势一棍上挑，她剑压棍头卸开。
+
+每一次碰撞配一记鼓点。
+
+【3.0—5.5 秒｜追打上廊·八次交击】
+
+横移跟拍。柳寒霜踩上酒桶借力，吊威亚跃上二楼回廊栏杆，白袍展开。
+
+熊霸天追到廊下向上连抡，她在栏杆顶上边跑边挡：一棍——她剑格开，栏柱断；二棍——她跳过，栏柱断；三棍——她踩住棍头借力，再断一根；四棍——她俯身反刺他肩头，他缩肩避开。灯笼被震落，在地上燃起小火。
+
+每断一根栏柱配一记锣声。
+
+【5.5—8.0 秒｜翻越反击·九次交击】
+
+0.3 秒近景插入：她的脚在最后一根栏柱上一蹬。
+
+切回广角：她从他头顶翻过，空中就已出剑——反手一剑划开他后背的黑袍，金滚边耷拉下来。落地瞬间他头也不回反手横扫，她矮身让过；他转身连砸三棍，她左、右、左连闪，三棍砸在地上黄土炸开；她趁他收棍连刺两剑取手腕，他转棍格开两下。
+
+【8.0—11.0 秒｜贴身快打·十二次交击】
+
+紧凑双人近景，全片最快的节奏之一：
+
+棍尾捣腹——剑脊格开；剑削手腕——转棍挡住；棍头砸肩——她沉肩让过；剑刺肋下——他扭身避开；肘撞——她掌推卸开；膝顶——她提膝封住；她剑挑下巴——他后仰；他回棍压剑——她旋腕脱开；她剑劈膝——他竖棍挡下；他棍尾撞胸——她侧身；她剑扫——他低头；他铁棍勾住她的剑身一绞——
+
+剑从她手中脱飞，旋转着钉进院中的木柱。
+
+【11.0—14.0 秒｜空手·十次交击】
+
+立刻切回广角，一拍都不停。柳寒霜空手迎着铁棍冲上去：
+
+他当头砸下，她侧滑躲过，一掌拍在棍身上把棍路拍偏；他横扫，她跃起踩住棍身借力，一脚踢在他胸口，他后退两步；他怒吼连砸四棍，她连闪四步，每一棍都砸碎一样东西——木桌、酒桶、长凳、一只酒坛；她已经被逼到墙角那摞酒坛前，转身就抬脚。
+
+【14.0—16.5 秒｜酒坛·八次交击】
+
+她连踢三只酒坛砸向他——他抡棍连挡三下，三只酒坛在棍上接连炸开，酒水喷了他满头满脸。
+
+他眼前一片模糊，胡乱横扫，她从棍下滑过冲向木柱，三步蹬上柱身，下落时拔出剑，落地的同时连劈两剑——他凭感觉举棍连挡两下，火星四溅，被震退一步。
+
+【16.5—20.0 秒｜旋风·十四次交击】
+
+广角与近景交替，全片密度最高段。
+
+熊霸天一边抹眼睛一边把铁棍抡成旋风直冲过来，卷起一圈黄尘，剩下的灯笼一盏接一盏被风吹灭。
+
+柳寒霜正面迎上，剑与旋转的铁棍连续交击：上、下、左、右、上、上、下、左、下、右——每一下都迸出火星，每一下都配一记鼓点。两人在院子里边打边转圈，踩过碎木与酒水，脚下黄土不断扬起，又撞翻了一条长凳。
+
+【20.0—23.0 秒｜回廊下·十次交击】
+
+两人边打边移到回廊底下的木柱之间。
+
+他一棍横扫，她绕柱闪过，木柱被砸出一道裂口；她从柱后刺出，他侧身；他一棍从柱旁捅来，她踩住廊下的木栏借力翻上半空；空中连劈三剑，他举棍连挡三下；她落在他身侧，他回身就砸，她滚地躲开，铁棍砸进地面半尺深，黄土炸开。
+
+【23.0—26.0 秒｜破棍·九次交击】
+
+他从地里拔出铁棍，双手高举全力劈下——这是他最重的一击。
+
+柳寒霜不退反进，迎着铁棍冲上去，剑刃贴着铁棍向下一滑——铁棍沿长度方向被劈成两半，左右两截飞了出去。
+
+他手里只剩两截短棍，左右开弓疯狂乱砸：左、右、左、右——她连格四下，火星连成一线；第五下她旋身贴到他胸前，剑刃从他下巴前一掠而过。
+
+【26.0—28.5 秒｜胡子·八次交击】
+
+0.3 秒变焦急推插入：熊霸天的眼睛瞪圆。
+
+他那把浓密的络腮胡被齐齐削断，正在空中飘散——他还不肯停，双手各持半截短棍又扑上来：左砸、右砸、双棍交叉合击——她连闪三下，一脚踹在他胸口，他倒飞出去撞上酒坛堆，酒坛哗啦倒了一片，又一脚踢飞他左手的短棍，一剑挑飞他右手的短棍。
+
+两截短棍在空中翻转。
+
+【28.5—30.0 秒｜收尾·仍在运动中】
+
+熊霸天从酒坛堆里挣扎着要爬起来，柳寒霜已经凌空扑到——她的剑尖在他光秃秃的下巴前一寸处急停，同一瞬间她借冲势在他头顶上方翻身而过，白袍在空中展开，落向他身后。
+
+两截被挑飞的短棍正从空中落下，砸在他身边的地上弹起。
+
+最后一帧依然在高速运动中：柳寒霜正在空中翻身，白袍飞扬；熊霸天跌坐在碎坛与酒水之中，惊恐地抬头；短棍还在弹跳；碎木与黄尘还在飞。横移跟拍随着她的翻身持续移动，画面在运动中结束。
+
+━━━━━━━━━━━━━━━━━━
+
+【全局约束】
+
+masterpiece, highest quality，1970 年代香港武侠片质感。
+
+柳寒霜始终白袍蓝腰带高发髻，熊霸天始终光头黑袍金滚边。熊霸天的胡子只在 26 秒被削掉。
+
+全场只有两件兵器。剑在 11—16.5 秒钉在木柱上，由柳寒霜亲手拔回。铁棍在 23 秒被劈成两半，此后熊霸天手持两截短棍，28 秒…
+```
+
+</details>
+
 ## omni-reference (25)
 
 ### Rococo Garden Three-Room One-Take
@@ -4975,7 +6782,7 @@ a red fox on a snowy path.
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-83628df6/preview.jpg" alt="八套高定色卡卡点换装" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cb42935f-25cc-4d9d-81b7-574d2e9469c0.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/cb42935f-25cc-4d9d-81b7-574d2e9469c0.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -5033,7 +6840,7 @@ NEGATIVE / 全片负面约束
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-6e779932/preview.jpg" alt="千金淑猫的三段卡点变装" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d4709066-c03f-417f-aeee-5f7d0925f90e.mp4) · 语言：zh-CN · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d4709066-c03f-417f-aeee-5f7d0925f90e.mp4) · 语言：zh-CN · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -5160,7 +6967,7 @@ Make it look like a real Hollywood Christmas movie scene.
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ebb51a35/preview.jpg" alt="居家穿搭变装短片" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/8ed328da-d4d3-46f4-95c5-f044acf394fd.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/8ed328da-d4d3-46f4-95c5-f044acf394fd.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -5235,7 +7042,7 @@ NEGATIVE / 全片负面约束：
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-eb13952d/preview.jpg" alt="山间木屋里的火鸡与拥抱" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/fd884f18-8876-4b11-8fc5-3f1040007852.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/fd884f18-8876-4b11-8fc5-3f1040007852.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -5406,7 +7213,7 @@ Keep: the Cerberus is a quadruped in every shot: it always stands, runs and figh
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-ea3e77d5/preview.jpg" alt="暴风雪后的雪板追逐" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d2f9eab6-8225-4012-92dd-5086d9596091.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/d2f9eab6-8225-4012-92dd-5086d9596091.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -5755,7 +7562,7 @@ No injuries, no gore, no blast damage, no collisions hurting people; no extra li
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-5cbb8a2b/preview.jpg" alt="水上综艺的螃蟹蹲挑战" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/17e708ae-aaf6-4ee9-bc14-aed4351abc32.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/17e708ae-aaf6-4ee9-bc14-aed4351abc32.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -5986,7 +7793,7 @@ No injuries, no gore, no blast damage, no collisions hurting people; no extra li
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1a25907a/preview.jpg" alt="牛仔布包的工艺广告" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5534815a-f81a-4c41-93d7-9680e93b062e.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/5534815a-f81a-4c41-93d7-9680e93b062e.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -6263,7 +8070,7 @@ AUDIO: loud high-pitched drone motor whine rising and falling with the throttle,
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-245a9427/preview.jpg" alt="米兰时装系列发布之夜" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2771abe7-2ab9-4f90-9849-5830bcc6076f.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2771abe7-2ab9-4f90-9849-5830bcc6076f.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -6378,7 +8185,7 @@ Authentic, legible signage. No invented text or gibberish. No subtitles, caption
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-da31aafa/preview.jpg" alt="红衣枪客与白衣剑客" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/548fbf69-73af-4d79-a875-dc674bc364cc.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/548fbf69-73af-4d79-a875-dc674bc364cc.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -6475,7 +8282,7 @@ Photorealistic, ultra-detailed fluid and object physics, perfect volume and surf
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1b4a5c7d/preview.jpg" alt="蚊子视角的潜行游戏（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/47f6a219-dcc2-45e5-b1f5-00033bbc623f.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/47f6a219-dcc2-45e5-b1f5-00033bbc623f.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -6706,7 +8513,7 @@ No exaggerated electronic gaming sound effects.
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-c69347ab/preview.jpg" alt="雨天公交站的七套换装" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/aa489226-dd12-4b00-8870-bf11db7f620b.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/aa489226-dd12-4b00-8870-bf11db7f620b.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -6810,7 +8617,7 @@ No cuts, jump cuts, fades, dissolves, flash transitions, camera stopping and res
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-970da26f/preview.jpg" alt="饭桌前的手机实拍感" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3372c1b5-62b1-47e1-9bea-6630f19909b0.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/3372c1b5-62b1-47e1-9bea-6630f19909b0.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -6867,7 +8674,7 @@ Shot 11：硬切后右下前景已空，黑碗已经在她左手里：她从碗�
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-b01d7382/preview.jpg" alt="麻省理工校园的一天" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7a0df788-ee12-4f0c-a6cd-eba42ba1d076.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/7a0df788-ee12-4f0c-a6cd-eba42ba1d076.mp4) · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -6947,6 +8754,803 @@ All dialogue is spoken in natural conversational American English. No exaggerate
 Authentic environmental audio: campus conversations, footsteps, classroom activity, laboratory equipment, keyboard typing and library ambience. No background music.
 
 Accurate MIT signage. No gibberish text, visual morphing or artificial transitions.
+```
+
+</details>
+
+## comparison (20)
+
+### A high-tech Japan scene
+
+<img src="https://www.sandbase.ai/lab/media/x/seedance-2-5/2126310681766994319/poster.jpg" alt="A high-tech Japan scene" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/johnAGI168/status/2126310681766994319) · 作者：John
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+令人印象深刻的高科技日本！😮
+
+来个尺度一点的测试，这条视频的话，SEEDANCE 2.5 就没有通过审核，MAGI-2 审核还是稍微宽松一点点🤏
+
+MAGI-2 prompt 👇
+```
+
+</details>
+
+### Actor monologue comparison in a therapist office
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126620061158834414/poster.jpg" alt="Actor monologue comparison in a therapist office" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/gillesguerraz/status/2126620061158834414) · 作者：Gilles Guerraz
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+I feel MAGI-2 gave a stronger performance than Seedance 2.5's here.
+
+What do you think ?
+
+Prompt : 
+Static close-up, locked-off camera, shallow depth of field. Quiet therapist's office, soft window light. One continuous take, no cuts.
+
+0–4s: He stares at the floor, exhausted, long breath out. Quiet, flat, worn out: "I can't do this anymore."
+4–7s: Silence. He swallows, eyes slowly drift up toward someone off-screen.
+7–12s: Faint nostalgic half-smile, soft and slow: "Back then... one gift. One child. That was it."
+12–14s: The smile fades. Pause.
+14–19s: Jaw tightens, bitter, voice rising slightly: "Now? Fifty. Sixty. For one kid. They don't even have time to open them all."
+19–22s: He looks away, eyes glistening, lips trembling, trying to hold it together.
+22–26s: Voice cracking, barely a whisper: "Some go straight in the bin. Unopened."
+26–30s: Long pause. Then, breaking: "My gifts... in the bin." He presses his lips together, holding back tears, eyes closed.
+
+Audio: only his voice, intimate and close-miked, shaky breathing, a sniff near the end, room tone, distant clock ticking. No music.
+Performance: understated and restrained, tiredness turning into bitterness, then quietly breaking. Subtle micro-expressions, tears welling but not falling, no exaggerated gestures.
+```
+
+</details>
+
+### Animated romantic ocean adventure comparison
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126543884130148365/poster.jpg" alt="Animated romantic ocean adventure comparison" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/saniaspeaks_/status/2126543884130148365) · 作者：𝗦𝗮𝗻𝗶𝗮
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Two versions one beautiful ocean adventure.
+
+Seedance 2.5 1080p vs Magi-2 1080p in @openart_ai 
+
+Prompt I used for both video ↓
+
+Create an exactly 30-second beautiful hand-painted 2D animated romantic ocean adventure, inspired by the provided reference images.
+
+CHARACTER DESIGN AND OUTFIT CONSISTENCY:
+
+The young man has messy black hair, round glasses, and wears a navy blue knitted sweater, cream-colored trousers, and brown leather shoes.
+
+The young woman has a short black bob haircut and wears a soft lavender dress, a white cardigan, and white ballet flats.
+
+Keep both characters' faces, hairstyles, clothing colors, body proportions and accessories exactly consistent throughout every scene. Their outfits must never change.
+
+SCENE 1 (0–4s): The couple stands beside a small wooden boat in a peaceful seaside village. The girl carefully steps into the boat while the boy holds it steady. Her lavender dress and white cardigan move gently in the ocean breeze.
+
+SCENE 2 (4–7s): The boy rows the boat into the sparkling blue ocean. The girl sits opposite him, smiling. White seagulls fly above them as sunlight reflects beautifully on the water.
+
+SCENE 3 (7–11s): A gentle ocean wave rocks the boat. The girl laughs and holds the side for balance. The boy smiles and steadies the boat. A curious seagull circles above them.
+
+SCENE 4 (11–15s): A beautiful white lighthouse appears on a small rocky island. The couple looks excited as they approach. Colorful wildflowers grow between the rocks, and waves gently splash against the island.
+
+SCENE 5 (15–19s): The boy securely ties the boat to a small wooden dock and helps the girl step out. Together they walk up a winding stone pathway toward the lighthouse.
+
+SCENE 6 (19–23s): The couple climbs the lighthouse's spiral staircase and reaches the top balcony. They discover a breathtaking panoramic ocean view. The girl excitedly points toward distant sailing boats.
+
+SCENE 7 (23–27s): The couple stands together on the lighthouse balcony. The boy gently holds the girl's hand. Her lavender dress flows softly in the ocean breeze as they watch seagulls gliding over the sparkling sea.
+
+SCENE 8 (27–30s): A gorgeous orange and pink sunset spreads across the ocean. The couple sits together inside their little wooden boat near the island, watching the glowing lighthouse beam sweep across the water. Finish with a wide cinematic shot of the lighthouse, boat and sunset.
+
+VISUAL STYLE: Soft watercolor textures, beautiful hand-painted 2D animation, delicate pastel colors, detailed ocean backgrounds, expressive characters, natural flowing movements, gentle waves, graceful seagulls, warm cinematic lighting and smooth transitions.
+
+STRICT RULES: Maintain identical character designs and outfits throughout the entire video. The boy always wears his navy blue sweater and cream trousers. The girl always wears her lavender dress and white cardigan. No outfit changes, no random color changes, no character redesigns, no disappearing objects, no distorted anatomy, no 3D or photorealistic rendering.
+
+The final result should look like a beautiful, professionally hand-painted 2D animated romantic adventure with a dreamy ocean atmosphere.
+```
+
+</details>
+
+### Avant-garde fashion film with visual effect bursts
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2129527055629140150/poster.jpg" alt="Avant-garde fashion film with visual effect bursts" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/ai_lifehack55/status/2129527055629140150) · 作者：AIライフハック
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+WAN3.0 ＆ MAGI-2 プロンプト公開
+残影炸裂｜ポージング・バースト
+
+Xの活動について今後の事を考えていたら動画を作るのを忘れてました💦WAN3.0で調整、MAGI-2と比較🎥
+
+※動画構成（同一プロンプト）
+・前半、SJinn WAN3.0（調整済未検証）
+・後半、SJinn MAGI-2（ほぼ未検証）
+
+※使い方
+・全身のアンカー画像用意
+
+※プロンプト（image1書換え）
+👇️👇️👇️
+[DECLARATION]
+AVANT-GARDE FASHION FILM／GRAPHIC VISUAL EFFECTS。総尺15秒、アスペクト比4:3。ファッション広告のモデルである主人公が5つのポーズを決め、ポーズが決まるたびに、そのポーズの形と向きのとおりに、ポーズごとに違う種類の視覚効果が空間に炸裂し、最後にすべてが消えて静けさだけが残る映像。6つのカットをハードカットでつなぐ。カメラはカットごとに画の大きさと角度を変え、主人公の全身が画面の中央付近に入る画を基本にし、Shot 5 だけ胸から上の寄りにする。カメラが大きく動くのは2か所だけで、Shot 3 では止まった主人公のまわりを半周回り、Shot 6 では放射と一緒に一気に後ろへ引く。主人公の動きは鋭く、ポーズが決まった瞬間にぴたりと止まる。
+
+[REFERENCE]
+image1 は主人公。顔、髪型、体型、衣装、靴は、この画像に描かれているとおり。この画像の灰色の背景は、この作品の世界にはない。
+
+[CONDITION]
+主人公は、果てが見えないほど広い光の空間にひとりだけでいる。四角い照明のパネルがすき間なく格子に並び、壁・天井・床の区別はなく、どこまで行っても壁に突き当たらない。どこにカメラを向けても、中から白くやわらかく光る照明のパネルが続き、パネルの格子は遠くへ行くほど細かくなって、光の中に溶けて消えていく。主人公はその光にどこまでも包まれている。パネルの境目は淡い銀灰色の細いすき間で、足もとのパネルには主人公の姿がかすかに映る。この場所では、主人公の体の動きがそのまま光と図形になる。ポーズが決まった瞬間、その体の形から、光の線、半透明の分身、透明な輪、四角い破片、光の帯が生まれて空間に広がり、まわりの照明のパネルもその動きに応えて形や光り方を変え、次のポーズが始まると元の白い光に戻っていく。効果はどれも、白い光と、透明なガラスと、銀でできていて、その縁にだけ真珠のような淡い虹色の反射がかすかに光る。空間も効果も白と銀と明るい灰色でまとまり、色があるのは主人公の姿だけで、画面は静かに締まっている。ただ一度だけ、最後の決めのポーズで両腕が開く瞬間に、シアンとマゼンタの強い光が弾けて、すぐに消える。主人公の顔はいつもはっきり見え、どのポーズでも高級なファッション広告のように鋭く美しい。
+
+[SHOT FLOW]
+[Shot 1｜0.00~2.20秒]
+[START]
+正面のやや低い位置から、照明のパネルの光の中を奥から歩いてくる主人公の全身を写した引きの画。主人公の背後に、照明のパネルの格子が続いている。主人公は最初からカメラへ向かって歩いている。
+[MAIN EVENT]
+主人公が大きく一歩踏み込み、片腕を体の前から横へ鋭く払って、その腕を横に伸ばしたまま決める。払った腕の通った道に、同じ腕の半透明の残像が何本も弧になって残り、主人公の輪郭が白い光と淡い影に左右へずれて点滅する。決まった瞬間、主人公の背後の照明のパネルから、細い白い光の筋が放射状に一瞬開いて消え、筋の縁が淡い真珠色にかすかに光る。カメラは踏み込みに合わせて少しだけ前へ寄る。
+[END]
+照明のパネルの光の中で腕を横に伸ばして止まった主人公の全身と、薄れていく弧の残像。
+
+[Shot 2｜2.20~4.40秒]
+[START]
+横から、主人公の全身を写した画。主人公の向こうに、照明のパネルの格子が並んでいる。主人公は背中を少しカメラに向けている。
+[MAIN EVENT]
+主人公が素早くターンしてカメラに横顔を向け、片腕を肩の高さでまっすぐ前へ伸ばし、手のひらを立てて止まる。止まった瞬間、時間が止まる。主人公を囲んで、ガラスのような透明な輪が何重にも浮かび、伸ばした腕の線に沿って、同じ姿の半透明の分身が腕の高さで帯のように重なって並ぶ。まわりの照明のパネルが一枚ずつ外れて四角い破片になり、宙に浮いたまま止まる。主人公も、分身も、輪も、破片も動かない。
+[END]
+輪と分身と、宙に浮いたパネルの破片の中で、腕を前へ伸ばしたまま止まっている主人公の全身。
+
+[Shot 3｜4.40~6.60秒]
+[START]
+ハードカットで切り替わる。主人公の左斜め前の、少し低い位置から、止まったままの主人公の全身を写した画。主人公は片腕を肩の高さでまっすぐ前へ伸ばし、手のひらを立てたまま止まっている。主人公のまわりには、透明な輪と半透明の分身と、宙に浮いたパネルの破片が止まっている。
+[MAIN EVENT]
+主人公も、分身も、輪も、破片も止まったまま動かず、カメラだけが主人公を中心に、左斜め前から背中の側へ、ゆっくりと半周回り込む。回り込むにつれて、背後の照明のパネルの格子と、宙に浮いた破片が、横へ大きく流れていく。
+[END]
+主人公の右斜め後ろから見た、腕を前へ伸ばしたまま止まっている主人公の背中と、その腕の先に浮かぶ輪と分身。
+
+[Shot 4｜6.60~8.80秒]
+[START]
+正面の広い引きの画。背後に照明のパネルの格子が画面いっぱいに続き、主人公の全身が画面の左寄りに入り、左右の空間が大きく見えている。
+[MAIN EVENT]
+主人公が画面の左から中央へ、横向きのまま大きな歩幅で3歩、横へ滑るように進む。一歩ごとに、その場所に主人公と同じ姿の半透明の分身が残る。中央で主人公が正面を向き、片手を腰に当てて止まると、横一列に並んだ分身もみな同時に正面を向き、主人公と同じポーズで止まる。同時に、背後の照明のパネルが縦の列ごとに順に明るさを変えて光り、白から銀、淡い真珠色へと移る縦の光の帯が次々に入れ替わる。
+[END]
+画面の中央で片手を腰に当てて立つ主人公と、その左に横一列に並んで同じポーズをとる半透明の分身たち。背後の照明のパネルは縦の光の帯に光っている。
+
+[Shot 5｜8.80~11.00秒]
+[START]
+正面から、主人公の胸から上を写した寄り。主人公の頭の後ろには、照明のパネルの格子がやわらかくぼけて見え、半透明の分身と四角い破片がまだ浮いている。
+[MAIN EVENT]
+主人公が両手を胸の前に引き寄せ、手のひらを下に向けて、ゆっくりと下へ押し下げる。押し下げるにつれて、まわりの分身と四角い破片と光が渦を巻きながら主人公の胸の中心へ吸い込まれていき、胸の前で白い光とガラスの破片の渦が小さく固く集まる。カメラは主人公の顔へ向かってゆっくり寄っていく。
+[END]
+胸の前で両手を押し下げて止まり、まっすぐ前を見据える主人公の顔と胸。胸の前で光の渦が小さく光っている。
+
+[Shot 6｜11.00~15.00秒]
+[START]
+正面のやや低い位置から、主人公の全身を写した画。主人公のまわりに、足もとと背後の照明のパネルが見えている。主人公は少し身を低く構えている。
+[MAIN EVENT]
+開始直後、主人公が前へ一歩強く踏み出して止まり、胸を張って、両腕を体の横から斜め下へ大きく開き、手のひらを外へ向け、あごを上げてカメラを見据える、ランウェイの先端で決めるようなポーズ。踏み出しの勢いで服の裾が大きく流れ、静かに落ち着く。両腕が開ききったその瞬間、胸の光の渦がはじけ、シアンとマゼンタの太い光の帯が主人公の体から放射状に走ると同時に、空間じゅうの照明のパネルが、足もとも、背後も、頭上も、遠くのものまで一斉に外れ、何千枚もの光る四角い破片になって、主人公を中心に外へ猛烈な勢いで吹き飛ぶ。破片の一部はカメラに向かってまっすぐ飛んできて、画面の手前をかすめて追い越していく。同じ瞬間、カメラは飛び散る破片と一緒に、一気に後ろへ大きく引いていく。シアンとマゼンタの光はすぐに消える。パネルがすべて吹き飛んだあとには、壁も床も格子もない、果てのない真っ白な光の空間だけが残る。カメラが引ききると、その真っ白な光の空間の中央に、両腕を開いたままの主人公がひとり小さく立ち、足もとにだけかすかな影が落ちている。最後の破片が遠くへ消えて、すべてが静かになる。主人公は動かない。
+[END]
+果てのない真っ白な光の空間の中央に、両腕を開いて決めたまま小さく立つ主人公の全身。
+
+[SOUND]
+低く重い一撃と、空気を切る鋭い音、短い電子のノイズで始まる。Shot 2 で止まった瞬間、高く引き伸ばされた音だけが残り、ほかの音が消える。Shot 3 のあいだも、その引き伸ばされた音だけが続く。Shot 4 は一歩ごとにデジタルの刻む音が鳴る。Shot 5 は低くうなる音がだんだん強くなる。Shot 6 で両腕が開いた瞬間、いちばん大きな衝撃音が鳴り、カメラが引ききったところで突然すべての音が止まり、かすかな残響だけが残る。台詞はない。
+
+[NEGATIVE]
+音楽なし、声なし。文字なし、ロゴなし。
+```
+
+</details>
+
+### Battle between a wizard and a candle wraith
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127854969743352141/poster.jpg" alt="Battle between a wizard and a candle wraith" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/0xKiriKev/status/2127854969743352141) · 作者：KiriKev
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+MAGI-2 costs 10x less than Seedance 2.5 & nails action scenes, making it super cost-efficient.
+
+Seedance is more cinematic imo, so it comes down to budget, or pushing MAGI-2 with richer prompts.
+
+Which would you prefer?
+
+Solflare Wizard vs. Red Candle Wraith
+
+Prompt below 👇
+```
+
+</details>
+
+### Camera descending in a gallery test comparison
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126491029935423717/poster.jpg" alt="Camera descending in a gallery test comparison" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/Creatify_Labs/status/2126491029935423717) · 作者：Creatify Labs
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Camera starts high in the gallery, then comes down. The roll stops at the step. Boreal-H3 lands both. Magi-2 stays on the floor, and the carpet climbs the step. Full prompt in the comments.
+```
+
+</details>
+
+### Camera move comparison with a rider and gunman
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126354110232375732/poster.jpg" alt="Camera move comparison with a rider and gunman" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/EvoLinkAi/status/2126354110232375732) · 作者：EvoLink.ai
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Seedance 2.0 🆚 MAGI-2 on the same Blender camera move.
+
+Seedance shows the rider cleanly. MAGI-2 has richer colors, but the green block stays in frame and the gunman never fires in the second half.
+
+Would you trade better camerawork for a lower cost per shot?
+
+Prompt below 👇
+```
+
+</details>
+
+### Camera movement comparison on a character with spoon
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126277781835117049/poster.jpg" alt="Camera movement comparison on a character with spoon" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/EvoLinkAi/status/2126277781835117049) · 作者：EvoLink.ai
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Tested Seedance 2.5 Flash 🆚 MAGI-2 on the same 30s Blender clip.
+
+Seedance 2.5 Flash is in another league for camera work, giving a smooth push-in close-up on the character holding the spoon. 
+MAGI-2 is cheaper at 1080p ($2.40), but stays a flat, static two-shot with zero camera movement.
+
+Real question: in real projects, would you trade camera work for lower cost?
+
+Explore Seedance 2.5 Flash prompts 👇
+http://github.com/Evolink-AI/awesome-seedance-2.5-flash-prompts
+```
+
+</details>
+
+### Comparison of Seedance 2.5 and MAGI-2
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125603169715503134/poster.jpg" alt="Comparison of Seedance 2.5 and MAGI-2" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/bywind_art/status/2125603169715503134) · 作者：往事随风
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+🐾：
+（第一段：seedance2.5; 第二段：MAGI-2；）终于出来个能打的视频模型了！！
+```
+
+</details>
+
+### Cross-model benchmark test using same prompt
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125872332745134469/poster.jpg" alt="Cross-model benchmark test using same prompt" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/caravfxaigc/status/2125872332745134469) · 作者：Cara卡拉
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+这两天用 @PJaccetturo 分享的《NEXUS》里一段Prompt 和参考图，做了验证，并且与平价模型做了横评。
+（拆解都在长文里，可自取⬇️）
+
+分两部分：
+1、用 Seedance 2.5 照着复刻了一遍，确认他分享的这套 Prompt 不是“卖家秀”，确实能跑出同等水准。
+
+2、拿同一套 Prompt，把 Wan 3、Seedance 2.5 Flash、MAGI-2 按 30 秒官方 API 价格从高到低拉出来同题过一遍，看看便宜模型到底能打到什么程度。
+
+【省流实测结论】
+1. Seedance 2.5（1080p，30s 官方 API 约 $15.3 / ¥111）
+PJ 分享的 Prompt 实测准确有效，镜头调度、角色脸和英音对白都跟得很紧，综合最稳，但单价也确实最高。
+
+2. Wan 3（1080p，30s $4.95 / ¥36）
+人物脸和衣服稳得住，但 Prompt 锁得偏松：出现了表错乱、台词复读、中段凭空又切回骑士的穿帮，还无视“无配乐”指令自己加了一整段BGM。
+
+3. Seedance 2.5 Flash（720p，30s 约 $4.1 / ¥29.7）
+综合性价比最高。切镜节奏、英音对白和结尾嘶吼的爆发力基本咬死旗舰版，代价是 720p 放大后皮肤和火焰细节会软一点。
+
+4. MAGI-2（1080p，30s $2.4 / 约 ¥17.4）
+全场最便宜，只有旗舰大约 1/6的价。很多人夸它表演好，逐帧看确实没吹——结尾从瞳孔震动到惊恐的微表情过渡非常自然，很有真人戏感。但原生声音发闷偏平（商业项目还是老老实实重配音吧），而且前面给足了戏，后段节奏慢半拍漏了收尾冲刺。
+```
+
+</details>
+
+### Fantasy action battle to reclaim the throne
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2129881680190255293/poster.jpg" alt="Fantasy action battle to reclaim the throne" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/ai_lifehack55/status/2129881680190255293) · 作者：AIライフハック
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+SJinn｜MAGI-2 VS Seedance2.5Flash
+異世界ファンタジー実写版 奪われた王座奪還
+
+調整済とは言えませんが、勝者はFlashで🏆️MAGI-2も悪くないんですがね～😆
+
+キャラシートは引用元ポストで💬
+
+※投入プロンプト（image1書換え）
+👇️👇️👇️
+[DECLARATION]
+PHOTOREAL CINEMATIC ACTION。総尺20秒、アスペクト比1:1。奪われた王城へひとりで戻った王女が、正門と兵の列を突破し、玉座の間で将軍と剣を交えて打ち負かす実写の短編。23の短いカットを、戦太鼓の拍に合わせたハードカットでたたみかける。1つのカットに1つの動作。極端な寄り（瞳、鍔、足もと）と、長い距離を見通す引きを交互に重ねる。この作品の見どころは速さの落差で、目に追えない速さ、すべてが止まる瞬間、ひとつだけがとてもゆっくり動く瞬間が、何度も入れ替わる。速く動く瞬間は激しいモーションブラーで一瞬に過ぎる。剣が振られると、刃の通った跡に光の弧が一瞬だけ残る。王女は、正門から玉座の間まで、いつも城の奥へ向かって進む。
+
+[REFERENCE]
+image1 は、この作品の2人を並べたキャラクターシート。王女は、区画 01・02・04 に写っている人物で、顔、髪、体つき、衣装（深紅のサーコートと胸の中央の王冠の紋章、白い衣服とブーツ、銀の肩当てと籠手）、銀の片手剣は、この画像のとおり。将軍は、区画 03・05・06 に写っている人物で、顔、体つき、黒い鎧と胸の金の獅子の紋章、黒いマント、幅の広い両手剣は、この画像のとおり。区画 06 は、将軍が降伏するときの姿。シートの白い背景、区切りの線、題字、見出しの文字は、この作品の世界にはない。
+
+[CONDITION]
+将軍に奪われた古い石の王城。城の外には雲ひとつない昼の光の広い草原が広がり、その中を一本の石畳の道がまっすぐ城の正門まで続いている。道の両側には、将軍の黒い獅子の旗が等間隔に立ち並んでいる。門の内側の広場には、兜で顔の見えない兵たちが、槍と盾を構えて列をなしている。城のいちばん奥の玉座の間は、高い窓から冷たい青い光の筋が差し込む暗い広間で、両側に背の高い燭台の炎が並んで灯っている。将軍は黒い玉座に深く座って待っている。王女はひとりだけで、この作品に王女の姿は一度にひとつしか現れない。将軍は王女より頭ひとつ背が高く、肩も厚い。王女の剣の光の弧は深紅と白の細い三日月、将軍の剣の軌跡は鋼色の幅の広い楔の形。刃がぶつかるたびに金色の火花が散る。
+
+[SHOT FLOW]
+[Shot 1｜0.00~0.60秒｜03]
+[START]
+暗い玉座の間。黒い玉座に座る将軍を、斜め下の横から見上げた引きの画。冷たい青い光の筋が斜めに差し込んでいる。
+[MAIN EVENT]
+将軍は両手剣を床に立てて柄に両手を重ねており、その指が柄をゆっくり握り直す。
+[END]
+玉座に座る将軍の全身を斜め下から。
+
+[Shot 2｜0.60~1.20秒｜05]
+[START]
+将軍の顔を斜め横から写した寄り。顔はうつむいている。
+[MAIN EVENT]
+将軍が顔を上げ、こちらへ鋭く目を向ける。
+[END]
+斜め横からこちらを見据える将軍の顔。
+
+[Shot 3｜1.20~1.80秒｜03]
+[START]
+将軍の胸を斜めから写した寄り。黒い胸甲の中央に金の獅子の紋章。
+[MAIN EVENT]
+青い光が胸甲を横切り、獅子の紋章が鈍く光る。
+[END]
+斜めから見た金の獅子の紋章。
+
+[Shot 4｜1.80~2.30秒｜04]
+[START]
+王女の目元だけの極端な寄り。
+[MAIN EVENT]
+王女の目が静かに開き、前を見据える。
+[END]
+鋭い王女の瞳。
+
+[Shot 5｜2.30~2.80秒｜01]
+[START]
+王女の剣の金の鍔と、柄を握る手の寄り。
+[MAIN EVENT]
+手が柄を強く握り直す。
+[END]
+握られた柄と鍔。
+
+[Shot 6｜2.80~3.80秒｜01]
+[START]
+草原の中の石畳の道の上。カメラは道の上の、王女の正面の少し離れた位置にある。王女はカメラのほうを向いて立っている。画面の奥には、王女の背後に広がる草原と空と、遠くへ延びていく道だけが見える。
+[MAIN EVENT]
+王女が剣を一気に抜き放ち、刃の通った跡に白い光の弧が一瞬残る。そのまま剣を低く後ろへ引き、深く身を沈めて、動かずに溜める。
+[END]
+カメラのほうを向いて、低く身を沈めて止まっている王女の全身。
+
+[Shot 7｜3.80~4.80秒｜01]
+[START]
+斜め上の高い位置から、王女の背中越しに道の先を見た引きの画。手前に低く身を沈めた王女の背中。草原の中の一本の石畳の道が、奥へすぼまりながらずっと遠くまで続き、その突き当たりに城の閉じた正門が小さく見える。道の両側に将軍の黒い旗が並んでいる。
+[MAIN EVENT]
+王女が飛び出した瞬間、王女のいた場所に白い水蒸気の輪が円錐の形に一気に広がり、その場に残って薄れていく。王女の姿はモーションブラーの中で、もう道の奥に小さくなっている。道の両側の黒い旗が、手前から奥へ順に、外側へ激しく吹き倒されていく。
+[END]
+手前のスタート地点には誰もいない。薄れる水蒸気の輪と、奥へ向かって順に倒れていく旗の列の先、道の奥に、走っていく王女の背中が小さく見える。
+
+[Shot 8｜4.80~5.60秒｜01]
+[START]
+城の正門の前の地面すれすれの低い位置から、正門を斜め横に見上げた画。画面の片側に、閉じた大きな木の扉がそびえ、もう片側には、門へ向かって延びる道が奥まで見える。その道の奥から、王女が迫ってきている。
+[MAIN EVENT]
+王女が門に着くより先に、透明な空気のゆがみの壁が道を走ってきて扉にぶつかり、扉が門の内側へ破裂する。飛び散りはじめた木片と鉄の金具が、音とともに宙で完全に止まる。道の奥の王女も、走る姿勢のまま止まっている。
+[END]
+宙に止まった木片と鉄の金具と、道の奥で止まっている王女。
+
+[Shot 9｜5.60~6.40秒｜01]
+[START]
+城の中の広場から、破裂した正門を見た画。カメラは城の中にいて、門のほうを向いている。宙に止まった木片と金具の向こう、門の穴から外が見え、外には来た道と草原が広がっている。その道の上を、王女がカメラのほうへ走ってくる。
+[MAIN EVENT]
+止まっていた破片が一気に城の中へ吹き飛び、その真ん中の穴から、王女が速さを落とさずに城の中へ飛び込んでくる。王女の体は門に触れない。
+[END]
+破片の中を、カメラのすぐ手前まで突き抜けてくる王女の正面。
+
+[Shot 10｜6.40~7.40秒｜01]
+[START]
+門の内側の広場を、高い位置から見下ろした画。槍を構えた兵の列が何列も並んでいる。
+[MAIN EVENT]
+兵たちはふつうの速さで槍を前へ向ける。その列の間を、王女が目に追えない速さで縫うように抜けていく。王女が通った順に、槍の穂先が切り落とされて宙に舞い上がる。
+[END]
+宙に舞う槍の穂先と、まだ前を向いている兵たち。
+
+[Shot 11｜7.40~8.40秒｜01]
+[START]
+低い位置から見上げた、盾を並べた兵の壁と、その上の空。
+[MAIN EVENT]
+王女だけがとてもゆっくり、盾の壁の上を跳び越えていく。サーコートの裾がゆっくり広がる。下の兵たちはふつうの速さで槍を突き上げるが、王女には届かない。
+[END]
+盾の壁の上の宙にいる王女。
+
+[Shot 12｜8.40~9.20秒｜01]
+[START]
+兵の列の内側を横から見た画。着地する王女の全身。
+[MAIN EVENT]
+王女が着地しながら一回転し、深紅の三日月の光の弧が大きく円を描いて、まわりから突き出された槍を一斉に弾き飛ばす。
+[END]
+弾かれた槍が宙に散っている。
+
+[Shot 13｜9.20~9.80秒｜01・02]
+[START]
+兵の列の中央、王女の全身。
+[MAIN EVENT]
+兵たちが後ずさり、王女が剣を斜めに構えて止まる。
+[END]
+王女の斜めの決めの構え。
+
+[Shot 14｜9.80~10.70秒｜01・03]
+[START]
+玉座の間。向かい合う王女と将軍を横から写した全身。将軍が頭ひとつ高い。
+[MAIN EVENT]
+将軍が両手剣を重く振り下ろし、王女が低く身を沈めて受ける。金と白の十字の火花が散った瞬間、火花も2人も宙で止まる。
+[END]
+止まった火花と、噛み合った2本の剣。
+
+[Shot 15｜10.70~12.00秒｜01・03]
+[START]
+王女の上半身を横から写した寄り。将軍の鋼色の両手剣が、横から王女の顔へ迫っている。
+[MAIN EVENT]
+すべてがとてもゆっくりになる。王女が上体を大きく後ろへ反らし、将軍の刃が王女の顔のすれすれを、鼻先をかすめるようにゆっくり通り過ぎていく。刃の通った跡の鋼色の軌跡も、散る火花も、宙の塵も、とてもゆっくり流れる。王女の目だけが、すぐ上を通る刃を追っている。
+[END]
+体を反らした王女の顔の上を、通り過ぎていく刃。
+
+[Shot 16｜12.00~12.50秒｜01・03]
+[START]
+真上から見下ろした玉座の間の床。刃を振り抜いた将軍と、その前で体を反らした王女。
+[MAIN EVENT]
+王女が一歩も動かないまま、一瞬でその場から姿がなくなり、次の瞬間、将軍の背後に立…
+```
+
+</details>
+
+### Gaming Video Generation Comparison Review
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127364801500471364/poster.jpg" alt="Gaming Video Generation Comparison Review" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/sairin_hamumu/status/2127364801500471364) · 作者：Sairi🐣AI Filmmaker
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+噂の激安コスパ「MAGI-2」を忖度無しでレビューします！
+※比較対象はseedance（SD）2.0 / 2.5
+
+①費用（1080p / 4秒）
+Renoise内のクレジット表記で…
+└MAGI ：44
+└SD 2.0：180（4倍）
+└SD 2.5：288（6倍）
+
+②プロンプト性能
+2日前、SD2.5で「告白機兵」というゲーム動画を作成したので、MAGIでも同じように30秒間の一括生成をしました！
+本当に遜色ないです。嘘だと思うなら過去ポスト見てください！笑
+
+③比較イメージ（低～高）
+【費用】
+MAGI ────2.0───2.5
+
+【性能】
+2.0─────MAGI──2.5
+
+【総合評価（忖度含む）】
+2.0─────2.5──MAGI
+
+※一括生成のプロンプトはリプあり
+
+🌎EN
+The prompt for the 30-second one-shot video I made with MAGI-2 is in the replies.
+@renoiseai @renoiseaijp
+```
+
+</details>
+
+### Golf bunker shot physics test comparison
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126485247684682220/poster.jpg" alt="Golf bunker shot physics test comparison" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/Creatify_Labs/status/2126485247684682220) · 作者：Creatify Labs
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+A bunker shot with a twist: one ball in the cup, one on the lip. Boreal-H3 lands it. Magi-2 drops a ball. Full prompt in the comments.
+```
+
+</details>
+
+### MAGI-2 versus MiniMax H3 video comparison
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2128045041696350319/poster.jpg" alt="MAGI-2 versus MiniMax H3 video comparison" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/johnAGI168/status/2128045041696350319) · 作者：John
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+MAGI-2 🆚  MiniMax H3 🎬
+
+参考视频生成效果 👇
+
+MAGI-2 最佳使用就是使用参考视频来重新生成新视频，使用参考视频不额外增加费用！
+
+如果不说是 AI 生成的 谁看得出来是 AI 呢❓
+
+👈左 MAGI-2 👉右 MiniMax H3 
+
+大家觉得哪个效果更好呢？ prompt 👇
+```
+
+</details>
+
+### Mosquito perspective game simulation test
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2129437526540829073/poster.jpg" alt="Mosquito perspective game simulation test" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/mi7_crypto/status/2129437526540829073) · 作者：M7［mi7］AI
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+蚊の視点ゲーム🦟（面白いね）...( ;∀;)
+素晴らしいプロンプトをお借りして(^_-)-☆
+（Thank you, @Just_sharon7 ）
+
+TOPVIEWのMAGI-2とSeedance2.5で作成比較
+どちらも再現度高いけど、どっち派...!?
+
+参照でやれるようにプロンプトを改良したので
+置いときます↓↓
+
+＜Prompt＞
+✅参照画像2枚用意
+（主人公＆ロケーション）
+
+===プロンプト開始===
+THE MOSQUITO HEIST — MISSION IMPOSSIBLE
+
+REFERENCE IMAGES
+
+@Image1 = Female Lead
+@Image2 = Environment
+
+Style: Ultra-photorealistic live-action footage, authentic early-2000s MiniDV consumer camcorder aesthetic, immersive insect survival game, dynamic mosquito-following perspective, humorous storytelling, realistic environmental physics, and interactive gaming HUD overlays.
+FEMALE LEAD — SITTING POSITION
+
+The Female Lead is sitting comfortably on a seat in the Environment in a naturally relaxed position.
+
+Her left leg is naturally extended, while her right leg is slightly bent. Both feet are barefoot. Her left foot extends slightly beyond the edge of the seat, allowing its toes, heel, arch, and sole to remain naturally visible from different camera perspectives.
+
+Her clothing is naturally arranged so that her feet remain visible.
+
+Her body language is relaxed, confident, playful, and naturally expressive.
+
+LOCATION AND ENVIRONMENT
+
+Faithfully reproduce the Environment throughout the entire video.
+MOSQUITO — MAIN GAME CHARACTER
+A tiny, anatomically accurate, photorealistic mosquito with translucent wings, slender legs, a segmented body, and realistic antennae.
+
+The mosquito remains visually consistent throughout the video. Its wings move at a believable frequency, and its flight includes natural hovering, sudden directional changes, brief landings, rapid escapes, and realistic reactions to human movement.
+
+The mosquito behaves like the playable character in a humorous insect survival video game.
+
+DYNAMIC CAMERA ANGLES
+
+The camera must not maintain a repetitive top-down perspective. It dynamically changes angles while following the mosquito's flight.
+
+Ground-level FPV: The camera flies extremely close to the ground surface, revealing both feet and the surrounding environment.
+
+Side-profile tracking: Capture the natural shape of the entire foot from toes to heel.
+
+180-degree orbital shot: Follow the mosquito as it flies around the left foot.
+
+Low frontal angle: Reveal both feet and the Female Lead's complete sitting position.
+Macro tracking: Clearly capture the mosquito's landings, takeoffs, and bite attempts.
+Rear three-quarter perspective: Reveal the heel and natural foot position.
+Wide-angle reveal: Capture the Female Lead's face, upper garment, legs, and both feet within the same frame.
+Camera movements should feel imperfect and spontaneous, combining immersive insect-following perspectives with authentic consumer camcorder characteristics.
+SCENE BREAKDOWN
+0–4 Seconds — The First Attack
+
+The video begins extremely close to the ground surface. The camera follows behind the mosquito as it rapidly approaches the Female Lead's bare feet.
+
+The mosquito performs a semicircular flight around her left foot. The camera naturally transitions between frontal, lateral, heel, and sole perspectives.
+
+The mosquito attempts to land, but the Female Lead unexpectedly moves her foot. The mosquito narrowly avoids a collision at the last moment and rapidly changes direction.
+
+HUD: “TARGET ACQUIRED — LEFT FOOT”
+Reward: +150 XP
+
+4–8 Seconds — Heel Checkpoint
+
+The mosquito flies alongside the Female Lead's left foot and approaches her heel.
+
+The camera maintains a low-angle tracking perspective, capturing the complete foot and its natural position.
+The mosquito lands briefly on the side of her heel and attempts to bite. Feeling slight irritation, the Female Lead naturally rotates her ankle and adjusts her foot position.
+
+The mosquito immediately takes off to avoid being disturbed.
+
+HUD: “CHECKPOINT — HEEL”
+HUD: “BITE INTERRUPTED”
+Reward: +250 XP
+
+8–12 Seconds — Ankle and Left Leg
+
+The mosquito circles her left ankle before flying upward alongside her left leg.
+
+The camera gradually pulls backward, revealing her extended left leg, both feet, …
+```
+
+</details>
+
+### Multi-reference video test with multiple shots
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126243684354068810/poster.jpg" alt="Multi-reference video test with multiple shots" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/xmliisu/status/2126243684354068810) · 作者：Melisa♡
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+been testing MAGI-2 on Renoise and the multi-reference is the real deal
+
+6 refs, 4 shots, timed hard cuts, no face drift. prompt is in the video if you want to steal it
+
+Black Friday pricing makes this kind of dumb cheap
+```
+
+</details>
+
+### NYC vlog comparison between Magi-2 and Seedance
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127344584556433777/poster.jpg" alt="NYC vlog comparison between Magi-2 and Seedance" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/CruiseAi_/status/2127344584556433777) · 作者：Cruise Ai
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+MAGI-2 ($2.40) 🆚 Seedance 2.5 ($22.16) 💸
+30s NYC vlog in 1080p. 9x price gap.
+
+MAGI-2: Real coffee pour. 
+Seedance 2.5: Nailed the street shot. 
+
+Who wins for you? 
+
+Prompt below👇
+```
+
+</details>
+
+### Replicating a duo dance using depth references
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127968411443769725/poster.jpg" alt="Replicating a duo dance using depth references" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/lgwny0120/status/2127968411443769725) · 作者：jinxi｜AIGC × Web3
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+鼠鼠刷牙这个选题太会挑了。一只小老鼠站在洗手台上认真刷牙，这种萌系日常最考验模型：毛发、泡沫、水花，细节一多就容易糊，它这条居然都稳住了。
+
+我这两天也在用 MAGI-2 做复刻，复刻的是一条双人舞，做法完整放出来：
+
+1. 原片是左右分屏，左半边就是现成的深度视频，裁出来当动作参考。深度图把衣服、颜色、背景全剥掉，模型只能读动作、站位和节奏，动作就是靠它锁的
+2. 人物先用 GPT 出三视图定妆，锁脸和衣服（女生的身材比例还专门改过一版，55 分太灾难）
+3. MAGI-2 Reference 里把每个输入的活写死：参考视频只管动作，两张图只管长相，场景靠文字描述
+4. 15 秒拆成三段、每段 5 秒生成，一段 20 积分，最后拼起来铺原片音轨
+
+实测结论：动作能跟到节拍级，两个人的脸和衣服全程没漂；但不是逐帧复刻，开头构图这种细节它会自己改。还有一条：纯文字提示词写舞蹈动作没用，只会编个大概，跳舞类复刻必须给动作参考。
+
+【完整提示词】三段共用同一段主体，每段只换一句追加：
+
+主体：Reference video 1 is a grayscale depth map of two dancers: copy ONLY their body movements, positions and rhythm, and ignore its grayscale look completely. Reference image 1 is the woman: keep her exact face, long light-blonde wavy hair with bangs, fitted pale yellow zip-up top, high-waisted grey flared pants, white sneakers, small black chain bag. Reference image 2 is the man: keep his exact face, styled black hair, orange-tinted sunglasses, black satin shirt with open collar, white wide-leg trousers, black loafers. Setting: a Seoul street at night with neon signs and wet pavement reflections, photorealistic cinematic look. Exactly two people in the whole video, vertical 9:16.
+
+段1追加：Medium shot framed from the waist up, following the framing of the reference video: the woman in front, the man entering beside and slightly behind her. Playful flirty expressions, pointing gestures and hip sways, exactly following the reference video's motion.
+
+段2追加：Full-body wide shot, both dancers side by side facing the camera, performing the synchronized dance exactly as in the reference video: steps in place, hands on hips, side steps.
+
+段3追加：Full-body wide shot, the synchronized dance continues exactly as in the reference video: arm raises, small kicks, ending in playful poses.
+
+负面：No split screen, no depth-map or grayscale look, no extra people, no face changes, no outfit changes, no text, no watermark, no cartoon or anime look.
+
+便宜是真便宜，能玩的花样也是真多。
+```
+
+</details>
+
+### Text to video test featuring actor Huang Xuan
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125480417847353448/poster.jpg" alt="Text to video test featuring actor Huang Xuan" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/johnAGI168/status/2125480417847353448) · 作者：John
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+MAGI-2 文生视频测试 🎬
+
+把演员黄轩都给整出来了🤣
+
+整体效果还是不错的，同样 1080p 比 Seedance 2.5 便宜很多很多，但是和 Seedance 2.5 480 p 的又差不太多！
+
+Seedance 2.5 又多了一个竞争对手了！
+
+prompt 👇
+```
+
+</details>
+
+### Turning a greybox animation into a photoreal tram
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126183644649697303/poster.jpg" alt="Turning a greybox animation into a photoreal tram" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/HexxRL/status/2126183644649697303) · 作者：Hexx ./
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+can magi-2 turn a greybox into a photoreal tram and keep the camera move?
+
+i tested it with a 10s greybox and one still.
+
+greybox → camera move + cut
+still → tram design
+
+prompt → wet tracks, blue-hour light + wheel hum
+watch the pillars, then the cut at 5s.
+
+the consistency across and replication of assets is incredible.
 ```
 
 </details>
@@ -7139,7 +9743,7 @@ CUTごとにカメラの移動方向と速度に変化があること。
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/blind-swordsman-folktale.webp" alt="A blind swordsman in a dark folktale" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125791629982437711) · 作者：@oggii_0 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125791629982437711) · 作者：@oggii_0 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7154,7 +9758,7 @@ Create a 15-second cinematic 2D animated dark-folklore sequence featuring a blin
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/hand-drawn-miniature-adventurer.webp" alt="A hand-drawn miniature adventurer" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125940546598293935) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125940546598293935) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7213,7 +9817,7 @@ No 3D rendering, photorealism, live-action, CGI, anime styling, character duplic
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/ova-sci-fi-fight.webp" alt="A late-1980s OVA sci-fi fight in 20 shots" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127611809943450073) · 作者：@Iancu_ai · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127611809943450073) · 作者：@Iancu_ai · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7266,7 +9870,7 @@ SOUND: wind, the rising buzz of the drone swarm, sharp retro laser shots, small 
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/miniature-athlete-sports-shop.webp" alt="A miniature athlete in a giant sports shop" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125869765927596471) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125869765927596471) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7303,7 +9907,7 @@ NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated characte
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/miniature-explorer-live-city.webp" alt="A miniature explorer in a live-action city" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125654313825628182) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125654313825628182) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7342,7 +9946,7 @@ AUDIO: No dialogue and no narration. Use immersive New York street ambience, dis
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/needle-felt-silk-road-caravan.webp" alt="A needle-felt caravan across 11 Silk Road cities" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129471769249743234) · 作者：@doctorwasif · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129471769249743234) · 作者：@doctorwasif · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7525,7 +10129,7 @@ The atmosphere blends technological wonder with approaching danger, suggesting a
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/tiny-delivery-cyclist.webp" alt="A tiny delivery cyclist in a giant city" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125574502285529485) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125574502285529485) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7541,7 +10145,7 @@ Combine expressive hand-drawn 2D animation with photorealistic urban environment
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/tiny-kitchen-crew-breakfast.webp" alt="A tiny kitchen crew cooks a giant breakfast" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125832298574590127) · 作者：@RuzainaMeer · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125832298574590127) · 作者：@RuzainaMeer · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7572,7 +10176,7 @@ IMPORTANT: Every scene must connect naturally to the next. Avoid sudden cuts, in
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/romantic-ocean-adventure-2d.webp" alt="Animated romantic ocean adventure comparison" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126543884130148365) · 作者：@saniaspeaks_ · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126543884130148365) · 作者：@saniaspeaks_ · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7617,7 +10221,7 @@ The final result should look like a beautiful, professionally hand-painted 2D an
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/dim-corridor-anime-action.webp" alt="Cinematic action in a dim corridor" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125812181040242977) · 作者：@studio_oneroom · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125812181040242977) · 作者：@studio_oneroom · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7765,7 +10369,7 @@ cut14:
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/dads-little-sous-chef.webp" alt="Dad's little sous-chef" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125522773258952776) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125522773258952776) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7819,7 +10423,7 @@ Negative: No distorted faces, extra fingers, flickering, scene jumps, subtitles,
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/bangkok-night-stalls.webp" alt="Night stalls in Bangkok" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125779677528863023) · 作者：@studio_oneroom · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125779677528863023) · 作者：@studio_oneroom · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -7998,7 +10602,7 @@ A vertical testimonial clip for a small business. The owner of a neighborhood bi
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/therapist-office-monologue.webp" alt="Actor monologue comparison in a therapist office" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126620061158834414) · 作者：@gillesguerraz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126620061158834414) · 作者：@gillesguerraz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -8045,7 +10649,7 @@ POSITIVE LOCKS: no people; no text or letters anywhere; the pool stays turquoise
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/korean-romance-autumn-confession.webp" alt="An autumn confession in a Korean romance" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125578530272821680) · 作者：@johnAGI168 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125578530272821680) · 作者：@johnAGI168 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -8299,7 +10903,7 @@ POSITIVE LOCKS: the clerk is always on the left behind the counter and the custo
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/chess-players-familiar-trap.webp" alt="Two chess players and a familiar trap" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125722448368951719) · 作者：@HelmyPad · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125722448368951719) · 作者：@HelmyPad · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -8387,7 +10991,7 @@ Negative:
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-db19eea5/preview.jpg" alt="出差归来时的门口迎接" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/28ed7ed5-58ba-41f7-8187-645a9feb7430.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/28ed7ed5-58ba-41f7-8187-645a9feb7430.mp4) · 语言：zh-CN · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -8578,7 +11182,7 @@ NEGATIVE / 全片负面约束：
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-cf85eeb8/preview.jpg" alt="小狗第一次见到雪" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/90f86e27-9a1a-4e05-af57-8e06ab1c7d93.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/90f86e27-9a1a-4e05-af57-8e06ab1c7d93.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -8737,7 +11341,7 @@ generation_requirements:纯文本生成，无输入图像 | 剪切：四次，�
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-297c16a6/preview.jpg" alt="日式小巷的时间暂停闹剧" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/25dae917-43ad-4649-94e2-0a7a3f5b8048.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/25dae917-43ad-4649-94e2-0a7a3f5b8048.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -8984,7 +11588,7 @@ NEGATIVE / 全片负面约束：
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-fb91acf1/preview.jpg" alt="桌面女孩把光标扔进回收站" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/75124f2b-5684-4af1-b4ec-279943049ceb.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/75124f2b-5684-4af1-b4ec-279943049ceb.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -9237,7 +11841,7 @@ generation_requirements:参考锁定：ref_keeper的胡须、帽子、外套和�
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-0120c340/preview.jpg" alt="耗时七十年的圣诞魔术" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f4063e4e-2839-4ead-bacc-9f2e883cc942.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/f4063e4e-2839-4ead-bacc-9f2e883cc942.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -9311,7 +11915,7 @@ Clip 2 场2 总时长 30s
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-5202eaac/preview.jpg" alt="雨夜加油站的骑手对峙（模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/382000a3-ce38-46e4-a616-f35f845ac22b.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/382000a3-ce38-46e4-a616-f35f845ac22b.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -9448,7 +12052,7 @@ A 30-second commercial for a folding electric scooter, five shots joined by hard
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/twelve-home-video-shots.webp" alt="A busy morning in twelve home-video shots" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125869111775461507) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125869111775461507) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -9497,7 +12101,7 @@ Consistency and quality: Preserve the woman's identity, clothing, dog appearance
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/fukuoka-studio-creative-life.webp" alt="A Creative Life in Fukuoka Studio" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127493958016090272) · 作者：@PrometheanAIX · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127493958016090272) · 作者：@PrometheanAIX · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -9585,7 +12189,7 @@ No subtitles or on-screen text.
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/jeju-summer-camcorder.webp" alt="A Jeju summer on a family camcorder" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125803088523231600) · 作者：@SimplyAnnisa · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125803088523231600) · 作者：@SimplyAnnisa · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -9652,7 +12256,7 @@ tested on @YouArtStudio
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/master-chef-food-commercial.webp" alt="A master chef's food commercial" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125853960187888050) · 作者：@ChillaiKalan__ · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125853960187888050) · 作者：@ChillaiKalan__ · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -9728,7 +12332,7 @@ no music, no subtitle
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/winter-day-camera-roll.webp" alt="A winter day from a camera roll" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125844812167569730) · 作者：@Ciri_ai · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125844812167569730) · 作者：@Ciri_ai · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10006,7 +12610,7 @@ She looks toward the valley and takes a deep breath.
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/one-hit-fashion-lookbook.webp" alt="One Hit fashion lookbook" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125557298135245012) · 作者：@joshesye · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125557298135245012) · 作者：@joshesye · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10110,7 +12714,7 @@ A product demo for a robot vacuum. A low tracking shot follows the robot at floo
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/parisian-coffee-city-bows.webp" alt="The city bows down for a Parisian coffee" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795679201304780) · 作者：@Ciri_ai · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795679201304780) · 作者：@Ciri_ai · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10125,7 +12729,7 @@ THE GENTLEWOMAN 02 — THE ART OF NOT CARING. CLIP 2: THE CITY BOWS DOWN. Create
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/multivitamin-unboxing-ugc-ad.webp" alt="UGC ad of a man unboxing multivitamins" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128372104793919518) · 作者：@abs_crea8or · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128372104793919518) · 作者：@abs_crea8or · 语言：en · 另见于：cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10219,7 +12823,7 @@ The final result should look like a genuine viral product-review video filmed by
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/cheetah-savannah-chase.webp" alt="A cheetah chase across the savannah" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125537498659225849) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125537498659225849) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10242,7 +12846,7 @@ Global style lock: photoreal cinematic FPV; the camera stays low, the animals st
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/desert-action-widescreen.webp" alt="A desert action sequence in widescreen" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125654127535665301) · 作者：@aanggaamc · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125654127535665301) · 作者：@aanggaamc · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10648,7 +13252,7 @@ Premium grounded live-action cinematic photorealism, authentic Japanese supernat
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/mountain-scree-chase.webp" alt="A mountain chase down a scree chute" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125719013473014266) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125719013473014266) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10673,7 +13277,7 @@ Global style lock: photoreal cinematic FPV; the chase only goes DOWN, nothing ri
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/night-motorcycle-chase-one-take.webp" alt="A night motorcycle chase in one unbroken take" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128074198404997574) · 作者：@anditiarizki · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128074198404997574) · 作者：@anditiarizki · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10784,7 +13388,7 @@ NEGATIVE: no cuts, no dissolves, no fades, no second angle; no zoom, no smooth c
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/racing-final-milliseconds.webp" alt="A racing final decided in milliseconds" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126045556946731324) · 作者：@Hope_Ai01 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126045556946731324) · 作者：@Hope_Ai01 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10823,7 +13427,7 @@ AVOID: Slow motion, crashes, fire, blood, real car brand logos, cartoon look, sl
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/stone-beast-downtown-rampage.webp" alt="A stone beast rampages through a downtown intersection" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127750955588571286) · 作者：@0kncn · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127750955588571286) · 作者：@0kncn · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -10995,7 +13599,7 @@ AVOID: a window frame, glass or wall in front of the lens; a visible sun disc, a
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/fpv-dinosaur-flight.webp" alt="An FPV flight through the age of dinosaurs" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125373412910747712) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125373412910747712) · 作者：@abulu8 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11018,7 +13622,7 @@ Global style lock: cinematic photoreal FPV documentary footage, consistent creat
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/hong-kong-kung-fu-sequence.webp" alt="An old-school Hong Kong kung fu sequence" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125950604694667400) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125950604694667400) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11255,7 +13859,7 @@ masterpiece, highest quality，1970 年代香港武侠片质感。
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/bus-rescue-bridge-collapse.webp" alt="Bus rescue on a collapsing bridge" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127865733858394435) · 作者：@Hope_Ai01 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127865733858394435) · 作者：@Hope_Ai01 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11279,7 +13883,7 @@ Medium shot in pouring rain at night as the female uniform officer steps out of 
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/open-world-game-livestream.webp" alt="Open world gaming livestream using MAGI-2 on AZ8" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126644451611123786) · 作者：@abs_crea8or · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126644451611123786) · 作者：@abs_crea8or · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11308,7 +13912,7 @@ The final result must look like an authentic PC gaming livestream recording, not
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/robot-boxing-arena.webp" alt="Robot boxing in an industrial arena" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125775625797632020) · 作者：@VirgowatiShema · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125775625797632020) · 作者：@VirgowatiShema · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11323,7 +13927,7 @@ A premium futuristic robot boxing match inside a huge industrial arena. Two athl
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/machines-face-off-neon-rain.webp" alt="Two machines face off in neon rain" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125794173051953252) · 作者：@VirgowatiShema · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125794173051953252) · 作者：@VirgowatiShema · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11340,7 +13944,7 @@ A cinematic ultra-realistic battle in a rain-soaked futuristic city at night. A 
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/bedroom-scare-funny-ending.webp" alt="A bedroom scare with a funny ending" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129523749208621212) · 作者：@anditiarizki · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129523749208621212) · 作者：@anditiarizki · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11387,7 +13991,7 @@ Avoid: a dark room, army green walls, rushed movement, fast motion, skipped reac
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/cat-on-lisbon-tram.webp" alt="A cat on a vintage Lisbon tram" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126304231179309362) · 作者：@doctorwasif · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126304231179309362) · 作者：@doctorwasif · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), cheercheung/awesome-magi-2.5-use-cases-and-prompts (cheercheung-2.5), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11412,7 +14016,7 @@ Diegetic sound only and absolutely no background music, not even at the end: tra
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/day-in-london.webp" alt="A day in London" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125945816229859418) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125945816229859418) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11431,7 +14035,7 @@ Make this short, cinematic and entertaining, with seven fast-paced London sequen
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/laundromat-dinner-date.webp" alt="A laundromat mix-up turns into a dinner date" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127559539738415615) · 作者：@Kiber_Alla · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127559539738415615) · 作者：@Kiber_Alla · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11666,7 +14270,7 @@ generation_requirements:纯文本生成，无输入图像 | 剪切：五次，�
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/market-marriage-proposal.webp" alt="A marriage proposal at the market" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125929153639936164) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125929153639936164) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11881,7 +14485,7 @@ masterpiece, highest quality，1970 年代香港武侠片生活段落质感。
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/body-camera-routine-stop.webp" alt="A routine stop through a body camera" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125873134322733507) · 作者：@weiinberg · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125873134322733507) · 作者：@weiinberg · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -11959,7 +14563,7 @@ with the action. No background music, dialogue, or subtitles.
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/wedding-banquet-dart-chase.webp" alt="Dart and arrow trend at a wedding banquet" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126127498358649073) · 作者：@VeraVCreates · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126127498358649073) · 作者：@VeraVCreates · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -12099,7 +14703,7 @@ LOCKS: Exactly one featured person, HERO. Walks RIGHT to LEFT along kerb; umbrel
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/bedroom-to-taxi-rush.webp" alt="In a hurry from bedroom to taxi" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125863211102802157) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125863211102802157) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -12167,7 +14771,7 @@ Photorealistic comedy short, 16:9. The full frame shows third-person open-world 
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/three-brothers-drunken-master.webp" alt="Three brothers meet a drunken master" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125909905882415605) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125909905882415605) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -12426,7 +15030,7 @@ POSITIVE LOCKS: the same woman, hair, coat, scarf, cup and seat for the whole ta
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/giant-black-bird-deck.webp" alt="A giant black bird on the observation deck" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125963692999328074) · 作者：@MinaminAiXX · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125963692999328074) · 作者：@MinaminAiXX · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -12454,7 +15058,7 @@ POSITIVE LOCKS: the same woman, hair, coat, scarf, cup and seat for the whole ta
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/knight-faces-cerberus.webp" alt="A knight faces Cerberus on the stone steps" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795267643589086) · 作者：@AwajiAqua · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795267643589086) · 作者：@AwajiAqua · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -12490,7 +15094,7 @@ Keep: the Cerberus is a quadruped in every shot: it always stands, runs and figh
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/shrine-festival-swordswoman.webp" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129055603310125203) · 作者：@ai_lifehack55 · 语言：ja · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2129055603310125203) · 作者：@ai_lifehack55 · 语言：ja · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -12802,7 +15406,7 @@ Sound: wind on the mic, a deep growing hum, the roar of the swarm.
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/five-art-styles-one-take.webp" alt="Five art styles in one continuous take" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125658296052813844) · 作者：@Dheepanratnam · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125658296052813844) · 作者：@Dheepanratnam · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -12862,7 +15466,7 @@ Audio: steady soft wind throughout and a single gentle solo piano melody that sl
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/skyfall-protocol-ten-shots.webp" alt="Skyfall Protocol in ten timed shots" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125765023653843175) · 作者：@MaAyyoub · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125765023653843175) · 作者：@MaAyyoub · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13119,7 +15723,7 @@ generation_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/sunken-stone-town.webp" alt="Sunken Stone Town" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125953898360029477) · 作者：@akakuma0219 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125953898360029477) · 作者：@akakuma0219 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13188,7 +15792,7 @@ generation_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/door-in-the-sky.webp" alt="The door in the sky" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125650981350428965) · 作者：@Naiknelofar788 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125650981350428965) · 作者：@Naiknelofar788 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13208,7 +15812,7 @@ Create a breathtaking 15-second cinematic fantasy short film titled “THE DOOR 
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/wooden-faerie-queen-dawn.webp" alt="The wooden faerie queen at dawn" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125709346759929957) · 作者：@maxescu · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125709346759929957) · 作者：@maxescu · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13275,13 +15879,820 @@ Queen Ashwen keeps exactly the design of the supplied sheet in every shot: the h
 
 </details>
 
+## short-films (13)
+
+### A blacksmith hears the patrol outside
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/poster-cc0ffc53904c96a9.jpg" alt="A blacksmith hears the patrol outside" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+6 shots. Total 25 seconds — shot 1 0.0–4.0s, shot 2 4.0–8.0s, shot 3 8.0–12.0s, shot 4 12.0–16.0s, shot 5 16.0–21.0s, shot 6 21.0–25.0s. Hard cuts, no transitions. Slow motion only on 1.0–3.0s and 13.0–15.0s; all other footage real-time.
+
+Style: 8K photorealism, shot on large-format film, organic grain and halation, high dynamic range. NOT a 3D render, NOT a game engine, NOT a game cutscene, NOT a cartoon. Period drama, tactile worn materials, pore-level skin. Technical: 24fps, 180-degree shutter, real motion blur, no flicker, no warping, no morphing, no frame interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no captions, subtitles, titles, logos, watermarks or overlays of any kind. Clean frame first to last.
+
+THE SMITH: a broad-shouldered blacksmith, 182cm, weathered olive skin, short dark beard flecked with grey, dark hair tied back, an old burn scar across the left forearm. Sleeveless rough linen shirt dark with sweat, heavy scorched leather apron, leather wrist wraps.
+
+LIVING BODIES — CRITICAL: breath is heavy and irregular, shoulders rising on each inhale, a short grunt on every hammer release; sweat beads roll down the temple and drip off the beard; blinks uneven, a hard squeeze-blink on each spark burst; jaw clenching so the cheek muscle jumps; fingers re-grip the hammer handle between strikes; weight shifts foot to foot. When he listens he holds his breath, eyes moving first, head following a beat later.
+
+LIVING ENVIRONMENT — CRITICAL: the forge fire breathes and flickers irregularly, embers lifting on the draft; bellows-driven flame pulses; ash drifts; steam rises off the quench trough; rain drips through a gap in the roof into a puddle that ripples.
+
+LOCATION: a cramped stone forge at night, low timber beams, anvil centre, coal forge frame-left, water trough frame-right, a slatted wooden shutter on the back wall, a narrow back door.
+
+SHOT 1 (0.0–4.0s) — 12° (200mm) macro, low beside the anvil: the glowing orange blade fills frame, the hammer lands, a fan of sparks bursts toward lens in slow motion 1.0–3.0s, the blade flexing under the blow. Gentle handheld drift.
+
+SHOT 2 (4.0–8.0s) — 47° (50mm) side medium, waist-up, heavy handheld riding his rhythm: three real-time strikes, sweat flying. Far off, marching boots on stone. The hammer stops mid-air. He holds his breath, eyes snap to the shutter, head follows.
+
+SHOT 3 (8.0–12.0s) — 63° (32mm) over his shoulder toward the shutter, slow push-in: through the slats, an armoured patrol with torches passes in the street, firelight strips sliding across his face. He stays motionless, only his chest moving, a swallow. The light passes; he exhales slowly.
+
+SHOT 4 (12.0–16.0s) — 29° (85mm) low at trough height: tongs lift the blade, he plunges it into the water; slow motion 13.0–15.0s, a violent eruption of steam and boiling bubbles, droplets spitting, his face half-lost in vapor, eyes narrowed.
+
+SHOT 5 (16.0–21.0s) — 84° (22mm) low wide, slow push-in: he kneels, prises up a floor plank, revealing a hidden pit packed with dozens of finished blades wrapped in oiled cloth. He lays the new blade among them, palm resting on it a moment, thumb rubbing the cloth, jaw set.
+
+SHOT 6 (21.0–25.0s) — 18° (120mm) close-up, slow tilt up as he rises: three soft deliberate knocks at the back door, a pause, then one more. His eyes cut to the door first, head following. Firelight on half his face, the other half in shadow. His hand closes on the hammer handle. He breathes in and holds. Hold on his face; the clip ends unresolved.
+
+CAMERA: handheld throughout, real shoulder-mounted weight, breath and small over-corrections, never stabilized, never gimbal-glide, never floating drone; every move smooth and continuous in its own travel.
+
+LIGHT & COLOUR: forge fire as the single hard warm key from frame-left, deep falloff into black; ~70% near-black stone and soot; ~20% molten orange from the forge, blade and sparks; ~10% cold blue moonlight through the shutter slats. Blacks rich, highlights blooming on the hot steel.
+
+ATMOSPHERE: smoky forge air at real density, embers and ash from the fire, steam only from the trough, breath visible in the cold near the shutter.
+
+PHYSICS: a 2kg hammer with real weight, the arm absorbing each rebound, sparks falling with gravity, the plank resisting before it lifts. Nothing floats.
+
+AUDIO: diegetic only. Ringing hammer on steel, crackling coals, wheezing bellows, the hiss and roar of the quench, distant marching boots and armour clinks, dripping rain, the plank creaking, three knocks and one more on wood, his breathing. No music, no score, no swell, no drone, no dialogue, no voices.
+
+LOCKS: strike, listen, patrol passes, quench, hide the blade, the knock. Same face, beard, scar and apron in every shot. Light direction constant. Skin matte, never plastic. No CGI look, no AI smoothness.
+```
+
+</details>
+
+### A canyon romance on 35mm film
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/poster-9059aebcbff83417.jpg" alt="A canyon romance on 35mm film" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Duration：24秒
+Aspect ratio：9:16竖屏
+Overall style：90年代好莱坞冒险爱情片实拍质感，35mm柯达胶片颗粒与暖色光晕，大峡谷午后5400K暖金斜阳，赤红砂岩与蔚蓝晴空电影调色；真实皮肤毛孔、泪痕反光与风吹发丝；物理动量连贯，每镜开场已在运动中；严禁静止发呆、字幕、水印和录屏UI。
+
+SUBJECT / 角色与道具绑定：
+@ 图片1 命名为【男主】，面容、发型、体型、服装严格以角色卡为准；新增道具：背后背一只浅灰色大号户外双肩背包（内置降落伞）。
+@ 图片2 命名为【女主】，面容、发型、体型、服装严格以角色卡为准。
+【大角公羊】（纯文本）：体格健壮的落基山大角公羊，灰褐粗毛沾红岩微尘，头顶粗壮螺旋大弯角，琥珀色横瞳沉稳带戏谑感。
+（@只在此处声明一次，正文一律用中文角色名指代）
+比例与状态约束：公羊肩高至男主腰腹；崖边强风持续吹动发丝与衣角。
+
+ENVIRONMENT / 空间轴线：
+大峡谷赤红砂岩悬崖边，画左为深邃红岩峡谷深渊，画右为崎岖崖顶；午后暖阳高角度前侧斜射。女主在画左前方面朝画右，男主在画中偏左背对深渊，公羊在画右面朝画左逼近。
+
+AUDIO / 声音与台词位置，严格按时间：
+- 0.2s：【女主】（惊恐嘶喊）"Get away from him!"
+- 1.6s：【男主】（吃力大喊）"Stay back!"
+- 3.4s：重击闷响与碎石声；4.2s：【男主】（失重回声长喊）"Whoa— Ahhhh!"
+- 7.8s：【女主】（崩溃哭喊）"No, John!"
+- 9.6s：开伞充气闷响，风声退居底层。
+- 16.0s：【女主】（破涕为笑狂喜大喊）"Yes! Idiot!"
+- 21.0s：【大角公羊】短促傲娇鼻息轻哼 "Huh!"；22.2s：【男主】（画外音带笑夸赞）"Well done, buddy..."
+配乐：0.0s-9.5s 仅真实狂风与人声无配乐；9.6s 开伞瞬间切入90年代美式抒情摇滚风格纯器乐高潮（木吉他、失真电吉他与弦乐齐鸣，无人声歌词），22.0s后自然渐弱。
+
+--------------------------------------------------------------------------------
+
+SHOT 1（0.0s-1.2s）| 女主惊恐扑前呼喊
+Subject：女主
+Action：0.0s 逆风冲前急停，左臂高抬前伸；0.2s 紧皱眉头张口朝画右惊恐嘶喊，碎发狂舞。
+Environment：虚化蓝天与红岩灌木快速晃动，暖阳照亮面部。
+Camera：50mm 近景微仰拍，手持急促微晃。
+Style：35mm胶片颗粒，暖金侧光勾勒发丝与肤质。
+Performance / Dialogue：0.2s 嘶喊 "Get away from him!"。
+Constraints：禁止静止开场，面容服装一致，手部正常。
+
+SHOT 2（1.2s-3.6s）| 悬崖边人羊角力与被顶飞
+Subject：男主、大角公羊
+Action：1.2s 男主背浅灰背包立于崖边，双手紧握公羊双角后仰角力；1.6s 侧头朝画左急喊；2.6s 公羊猛低头上顶挣脱控制，弯角撞中男主腰胯；3.2s 男主扬臂失衡向画左深渊倾倒。
+Environment：脚下红岩碎石飞溅，背景为深邃峡谷沟壑。
+Camera：35mm 手持中景跟拍，随撞击剧烈微晃。
+Style：硬朗自然日光，羊毛与衣料质感清晰。
+Performance / Dialogue：1.6s 咬牙大喊 "Stay back!"，严格先命中后失衡。
+Constraints：双手握角不穿模，背包稳固，禁止无接触飞出。
+
+SHOT 3（3.6s-4.6s）| 腾空飞出断崖
+Subject：男主
+Action：3.6s 男主仰面飞出画右砂岩崖缘，双腿悬空蹬踢、双臂挥舞，背着浅灰背包坠向画左深谷。
+Environment：画右层叠红岩崖头，画左壮阔峡谷全景。
+Camera：28mm 侧拍中全景，微摇跟拍抛物线轨迹。
+Style：午后暖阳通透，红岩层理分明。
+Performance / Dialogue：4.0s 失重惊呼 "Whoa—"。
+Constraints：比例自然不漂浮，服装与背包连贯。
+
+SHOT 4（4.6s-6.8s）| 高空自由落体坠入深谷
+Subject：男主
+Action：4.6s 男主四肢微张紧贴垂直红岩高速下坠，衣摆与头发被强风向上吹翻，不断远离镜头。
+Environment：巨大赤红峭壁高速向上掠过，带强烈速度模糊。
+Camera：24mm 垂直高俯拍，急速向下跟拍并微拉远。
+Style：胶片动态模糊，紧张窒息感。
+Performance / Dialogue：强风呼啸中回荡长喊 "Ahhhh!"。
+Constraints：人物与背包清晰可辨，肢体不扭曲。
+
+SHOT 5（6.8s-9.6s）| 女主崖边崩溃落泪
+Subject：女主
+Action：6.8s 逆风立于崖边，长发向后吹散，瞪眼张口僵住；7.6s 泪珠滚落暖光脸颊；8.0s 眉心紧拧、下唇颤抖崩溃哭喊。
+Environment：虚化峡谷天空，强风持续吹动发丝。
+Camera：85mm 极近景特写，轻微手持呼吸感。
+Style：暖金光照亮晶莹泪珠与泛红眼眶。
+Performance / Dialogue：7.8s 哽咽嘶喊 "No, John!"。
+Constraints：泪痕自然，表情不僵硬，面容严格一致。
+
+SHOT 6（9.6s-12.8s）| 降落伞绽放求婚反转
+Subject：男主
+Action：9.6s 深谷上空巨大纯白矩形翼伞骤然充气展开，平稳托起悬吊的男主滑翔；伞面正中印有巨大醒目红色粗体英文："WILL YOU MARRY ME?"。
+Environment：下方广袤红岩谷地与荒漠灌木，阳光明媚。
+Camera：35mm 悬崖大俯拍远景，平稳跟摇追踪滑翔轨迹。
+Style：开阔胶片大场面，白伞红字视觉冲击力极强。
+Performance / Dialogue：开伞闷响后抒情摇滚器乐高潮爆发。
+Constraints："WILL YOU MARRY ME?" 拼写严格准确无乱码，伞绳真实。
+
+SHOT 7（12.8s-17.6s）| 女主破涕为笑狂喜答应
+Subject：女主
+Action：12.8s 含泪微怔、双唇轻启；13.8s 双手颤抖捂嘴，眼角涌出笑意、泪珠滑落；15.6s 放下双手破涕为笑，笑眼弯弯朝崖下放声大喊。
+Environment：虚化暖色峡谷背景，金色阳光洒满面庞。
+Camera：85mm 极近景特写，极缓慢前推5厘米。
+Style：90年代浪漫胶片柔暖高光，泪光与笑容交织。
+Performance / Dialogue：16.0s 含泪狂喜大喊 "Yes! Idiot!"。
+Constraints：五指自然不穿模，情绪过渡流畅，严禁换脸。
+
+SHOT 8（17.6s-20.6s）| 男主伞下仰望灿烂大笑
+Subject：男主
+Action：17.6s 男主坐于吊带中双手握操纵带随风轻晃；18.4s 迎着暖阳仰头望向崖顶，绽放得意深情的灿烂大笑。
+Environment：头顶巨大纯白伞面与红字 "WILL YOU MARRY ME?" 占据上半画幅，背景湛蓝晴空。
+Camera：35mm 低角度仰拍中近景，随滑翔平稳轻晃。
+Style：阳光穿透白伞洒下暖光，青春浪漫感十足。
+Performance / Dialogue：无台词，灿烂大笑，满眼爱意。
+Constraints：伞带与双手握持结构合理不穿模，面容服装一致。
+
+SHOT 9（20.6s-24.0s）| 喜剧彩蛋：公羊得意直视镜头
+Subject：大角公羊
+Action：20.6s 公羊正面填满画面，琥珀色横瞳直视镜头神情淡定；21.0s 鼻孔微张轻哼一声；22.2s-24.0s 随男主画外音夸赞，公羊下巴轻微咀嚼、半眨眼定格，尽显冷面大佬喜感。
+Environment：崖顶虚化红岩背景，暖阳勾勒粗粝羊角与毛发绒光。
+Camera：100mm 极近景对称特写，稳如磐石制造冷面反差。
+Style：超写实动物毛发微距质感，延续35mm胶片色调。
+Performance / Dialogue：21.0s 公羊轻哼 "Huh!"；22.2s 男主画外音笑称 "Well done, buddy..."。
+Constraints：双角对称自然，禁止卡通拟人化变形。
+
+--------------------------------------------------------------------------------
+
+NEGATIVE / 全片负面约束：
+静止发呆开场，禁止镜头以静止画面开场，任何字幕、花字、水印、Logo、手机录屏UI，塑料CG皮肤，过度磨皮，跨镜头换脸，服装发型漂移，人数增减，多手多指，手部穿模，人物漂浮，伞面英文拼写错误或乱码，公羊卡通化变形，台词错位。
+```
+
+</details>
+
+### A Christmas greeting on a skyscraper
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/poster-961269a3f087c1a8.jpg" alt="A Christmas greeting on a skyscraper" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+No music. 20-second spectacular urban Christmas film following two professional window cleaners on a securely suspended maintenance platform outside a modern skyscraper. One wears a navy waterproof jacket and the other a red jacket. They decide to surprise the office employees by drawing a gigantic festive snowflake using removable white window-cleaning foam. Beautiful winter cityscape, dramatic perspective and realistic glass architecture.
+00:00–00:02: Extreme downward-looking shot revealing the dizzying height above a snowy city street.
+00:02–00:04: Wide aerial shot of the maintenance platform suspended outside the skyscraper.
+00:04–00:06: Close-up of a gloved hand drawing a long white foam line on the glass.
+00:06–00:08: Interior office shot of curious employees looking toward the window.
+00:08–00:10: Exterior side shot as both window cleaners rapidly add symmetrical branches to their design.
+00:10–00:12: Macro shot of delicate foam bubbles against the reflective glass.
+00:12–00:14: Interior reaction shot as the employees realize what the workers are drawing.
+00:14–00:17: Sweeping aerial pullback revealing the enormous completed snowflake covering several window panels.
+00:17–00:20: The two workers wave from their platform as the employees applaud through the glass.
+Maintain consistent skyscraper geometry, platform construction, safety equipment and snowflake design. Realistic glass reflections, foam texture, atmospheric perspective and coherent interior-exterior spatial relationships. SFX: wind, squeaking squeegees, platform machinery and muffled applause. No music.
+```
+
+</details>
+
+### A domestic comedy about a misunderstanding
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2130215153836642304/img/J4eMyZKZ3QH9SkI5.jpg" alt="A domestic comedy about a misunderstanding" width="360" />
+
+来源：[freebeatfit/awesome-magi-2-prompts](https://github.com/freebeatfit/awesome-magi-2-prompts/blob/main/data/prompts.json) · [原帖](https://x.com/TrixiHQ/status/2130215285621719140) · 作者：TrixiHQ · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+15 seconds, vertical 9:16. A wordless domestic comedy in the cinematic 3D animation style of the two supplied character portraits. Expressive faces, warm daylight, believable weight and natural fabric motion. Play the misunderstanding sincerely. The audience discovers his secret only in the final shot.
+
+REFERENCES
+Image 1 = the man. Preserve his face, thick dark curls, eyebrows, light stubble and build. Keep his brown blazer with rolled cuffs and white pocket square, open black shirt, silver pendant, dark trousers, brown belt, watch and white sneakers.
+Image 2 = the woman. Preserve her face, freckles, green eyes, high lavender-pink ponytail and loose curls. Keep her shimmering lilac evening gown with thin straps, thigh slit and flowing hem, her jewelry and ankle-strap heels.
+Use only these two character images. Create the room, props and camera compositions from the descriptions below. Exactly two adult characters appear.
+
+LOCATION AND VISUAL CLUE
+A cream sofa with two adjoining seat cushions in a warm, sunlit living room. A short hallway with a pale wood floor leads to a paneled front door with a brass handle. A bright garden path is visible outside.
+The pair of briefs hidden in the sofa is vivid cherry-red lace with scalloped edges and a small red satin bow centered on the waistband. The man is already wearing a separate matching pair with an identical bow centered at the back. His blazer, shirt and trousers conceal the waistband completely until the final shot. Make the bow recognizable in both close-ups.
+
+0.00-0.85 | She spots something
+Seated eye-level two-shot. The man is on screen left, the woman on screen right, side by side. A sliver of red fabric peeks out of the cushion seam between them, beside her right thigh. She notices it, leans forward and reaches into the seam with her right hand. His eyes follow her hand.
+
+0.85-1.95 | The discovery
+Tight insert on the same seam. Her thumb and forefinger pinch the red edge and draw it upward in one continuous pull. The cushions compress, then spring back as the briefs come free. The lower part unfolds under its own weight.
+
+1.95-3.40 | She looks at him
+Medium close-up over his shoulder. She catches the opposite end of the waistband with her left hand and holds the briefs open at chest height, the little bow facing camera. Keep both her eyes and the red lace visible. Her mouth parts in surprise. Then her lips press together, her brows lower and her eyes shift from the briefs to the man. She holds his gaze.
+
+3.40-5.00 | His smile gives him away
+Reverse close-up of the man from her side. The red waistband is still in her hands at the lower edge of frame. He gives her a nervous smile. When she keeps staring, his smile collapses and both palms come up in a silent “wait” gesture. Hard cut as his palms reach chest height.
+
+5.00-6.70 | She packs
+Time jump. Overhead insert of an open navy-blue rolling suitcase on the hallway floor. A folded cream sweater is already inside. Her hands lay folded jeans on top. Cut to a low frontal angle as she presses the lid shut. Behind her, he leans forward with one hand extended. She keeps her eyes on the case.
+
+6.70-8.55 | She walks out
+Cut forward to the case fastened and upright, handle extended. Low tracking insert of the wheels rolling across the wood. Cut to a full-length view from outside the open front door. She strides through, looking straight ahead, pulling the suitcase beside and slightly behind her so its wheels stay clear of her gown. The wheels bump over the sill. Her train slides across the threshold. He remains inside, reaching after her.
+
+8.55-9.65 | The door closes
+His viewpoint from inside. His reaching hand is in the foreground. Beyond it, she is already on the path…
+```
+
+</details>
+
+### A swordswoman pours wine in disguise
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/poster-690d7ae7b588cfd1.jpg" alt="A swordswoman pours wine in disguise" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+7 shots, 25s: S1 0–3.5, S2 –5.5, S3 –9.5, S4 –12.5, S5 –17.5, S6 –20.0, S7 –25.0. Hard cuts, real-time, no slow motion. Opens mid-moment, no establishing hold.
+
+STYLE: 8K photorealism, shot on 35mm film, organic grain, warm halation on candle flames. NOT 3D render, NOT game engine, NOT cutscene, NOT cartoon, NOT anime. Operating style: classical martial-arts suspense, still compositions. Skin: pore-level, asymmetric, unsmoothed. Technical: 24fps, 180° shutter, natural motion blur, no morphing, no interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no captions, subtitles, titles, logos, watermarks, Chinese characters or overlays of any kind, first frame to last.
+
+THE SCRIPT — CRITICAL: the only words spoken, by the woman, once, in shot 5, softly in Mandarin: "敬我师父。" Nothing added. The man never speaks; his mouth stays closed except to drink.
+
+LIVING BODIES — CRITICAL: Woman: slow controlled breath that catches once, irregular blinks, eyes reading both of his eyes, a fine tremor in her pouring wrist she cannot fully stop. Man: steady nasal breath, unhurried blinks, eyes flicking between her face and her hands, fingers resting loose near his sword.
+
+LIVING ENVIRONMENT — CRITICAL: heavy night rain pouring off the inn's eaves outside the open shutters; candle flames shuddering in each draught, light trembling across faces; a paper lantern swaying on its cord; steam curling from a clay teapot.
+
+ASSETS: Woman: 165cm, slender, fair warm skin, black hair in a low bun with a plain wooden pin, deep-brown eyes, faint red rims. Plain indigo cotton robe with a server's apron, a hollow silver ring on her right index finger. Man: 180cm, broad, weathered skin, black topknot, short beard, a thin old scar through his left brow, dark leather-trimmed robe, a long sword in a worn black scabbard lying on the table.
+
+GEOMETRY MAP: an empty roadside inn at night. A square wooden table centre frame; the man seated screen-left, the woman standing screen-right beside the table pouring; candles on the table between them; open shutters and the rain curtain deep background. Nobody else in frame.
+
+LENS LOCK: S1 63° (35mm). S2 12° (200mm). S3 18° (135mm) over his shoulder. S4 29° (85mm). S5 47° (50mm) profile two-shot. S6 12° (200mm). S7 84° (22mm) low, under the table edge.
+
+CAMERA: near-locked tripod weight, a barely perceptible 1–3° handheld breath, slow push-ins only, never gimbal-glide.
+
+LIGHT & COLOUR: three table candles as the only key, low and warm from between them, hard shadows climbing the walls; cool blue-grey rain light from the shutters behind as a rim. ~60% deep umber wood and shadow, ~30% candle amber on skin, ~10% cold rain blue. Rich contrast, warm blacks.
+
+ACTION TIMING:
+0.0–3.5s SHOT 1 wide: the man eats in silence; the woman approaches with a ceramic wine flask, rain roaring outside.
+3.5–5.5s SHOT 2 insert: her hand pouring wine into his cup; on her finger the hollow silver ring, its tiny lid open and empty.
+5.5–9.5s SHOT 3 on her past his soft shoulder: she sets the flask down and smiles warmly — the mouth warm, the eyes cold and still, lower lids tight; her gaze checks both his eyes for any sign he knows.
+9.5–12.5s SHOT 4 close-up on him: he lifts the cup, pauses; his eyes drop to her wrist, catching the tremor; a flash of understanding crosses his face for a fraction of a second, then is masked; he looks up slowly.
+12.5–17.5s SHOT 5 profile two-shot across the table, slow push-in: he smiles back; both smiling, neither meaning it; he raises the cup toward her; she says "敬我师父。" with a catch on the last word; a tear pools and spills down her cheek while her smile holds; she does not wipe it.
+17.5–20.0s SHOT 6 extreme close-up of his eyes: a slow blink, the scar shifting with his brow; his throat moves as he drinks the whole cup anyway.
+20.0–25.0s SHOT 7 low under the table edge: her left hand slides a short blade out of her sleeve; across from her, his hand already rests on the sword hilt beneath the tabletop; above, the candle flames shudder; both hold still.
+
+PHYSICS: real weight, wine stream arcing and splashing into the cup, the cup set down with a dull knock, sleeve cloth dragging over the blade. Nothing floats.
+
+ACTING: she plays the perfect hostess so he never suspects, reading him for knowledge; the tear is the one crack she lets through. He plays the grateful guest, deciding whether to let her finish. Gaze always engaged, never into the lens.
+
+AUDIO: diegetic only — heavy rain on the eaves, candle flutter, wine pouring, cup knocks, his swallow, cloth rustle, the faint scrape of steel in a sleeve, her breath and the single line. No music, no score, no swell, no pad, no off-frame voices.
+
+LOCKS: same faces, wardrobe, ring and sword across all cuts; candle light direction consistent; every shot a new angle. Skin true matte, fine pores, flattering. No CGI, no AI smoothness, no stabilized glide.
+```
+
+</details>
+
+### A weary knight falls from his horse
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-weary-knight-falls-from-his-horse/poster-651fa124c68ddecf.jpg" alt="A weary knight falls from his horse" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create a 15-second, 16:9 horizontal, ultra-realistic live-action medieval atmosphere film. Show one simple and emotionally clear action: an exhausted knight slowly falls from his horse, and his beloved catches him.
+QUALITY LOCK: Preserve premium photorealistic cinematic quality throughout the entire video. Detailed steel armor, realistic horse anatomy, natural fabric movement, soft diffused overcast lighting, misty atmosphere, stable anatomy, subtle film grain, realistic motion blur, and smooth professional camera movement. Do not reduce, blur, simplify, or stylize the image.
+The knight wears a complete enclosed medieval helmet throughout the entire video. The visor is fully lowered, locked, and opaque. His face, eyes, skin, and hair must never be visible. He wears scratched plate armor, chainmail, dark clothing, and a faded burgundy cape.
+The entire image uses a consistent overcast gray-blue color grade with light drizzle, pale fog, wet grass, and low contrast. No bright sunlight, no dramatic color changes.
+SHOT 1 — 0.0–3.0s
+Wide cinematic landscape shot of a misty medieval meadow with wet grass, dark red roses, bare trees, and distant Gothic ruins. The exhausted knight slowly rides a tired dark horse through the fog. The composition emphasizes the lonely atmosphere and surrounding landscape.
+SHOT 2 — 3.0–6.0s
+Side-tracking medium-wide shot following the horse walking slowly through the meadow. The knight's posture gradually becomes weaker and his upper body begins to lean slightly. His faded burgundy cape moves naturally and drags lightly across the wet grass. His fully enclosed helmet remains securely in place.
+SHOT 3 — 6.0–9.0s
+Near a ruined stone chapel, his beloved appears through the mist and walks toward the horse. The horse gradually slows and stops beside her. She gently reaches toward the knight's armored arm, preparing to support him.
+SHOT 4 — 9.0–12.0s
+The exhausted knight gradually loses his balance and slides gently from the saddle. His beloved catches and supports him, guiding his weight down carefully onto the wet grass. The movement is slow, realistic, emotionally restrained, and dignified. No sudden fall, no awkward movement, no violence.
+SHOT 5 — 12.0–15.0s
+The horse lowers its head and stands quietly close beside them. The woman cradles and supports the knight, holding his sealed helmet close against her shoulder as he rests. Pale mist slowly thickens around the three figures. The camera gently settles into a wide emotional composition. End with quiet grief and stillness.
+BACKGROUND MUSIC STYLE:
+Original slow medieval elegy, approximately 52 BPM, minor key. Felt piano, solo cello, low viola, soft sustained strings, and a distant dark harmonic texture. Very sparse opening, gradual emotional swelling, then a fragile unresolved ending. No vocals, lyrics, choir, heroic brass, trailer drums, or sudden climax.
+SOUND DESIGN:
+Wet horse hooves, light rain, wet grass movement, saddle leather, armor creaks, chainmail movement, horse breathing, quiet human breathing, and one distant church bell. Sounds should be natural, subtle, cinematic, and spatially consistent.
+STRICT NEGATIVE CONSTRAINTS:
+No dragon, battle, blood, gore, visible wounds, magic, modern objects, dialogue, text, logos, watermarks, bubble sound, water-drop sound effect, magical chime, synthetic whoosh, cartoon effect, UI sound, or digital transition sound.
+No exposed knight face, no visible eyes, no open visor, no helmet removal, no changing armor, no distorted anatomy, no extra limbs, no sudden movements, no unnatural horse movement, no abrupt cuts, no dramatic lighting changes.
+FORMAT: 16:9 horizontal landscape, 15 seconds, premium photorealistic live-action cinematic film, smooth continuous visual storytelling, natural motion and consistent character design.
+```
+
+</details>
+
+### An afternoon at a Japanese school baseball field
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/poster-d920a3ed78f1cdd1.jpg" alt="An afternoon at a Japanese school baseball field" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@TanLuAI · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+更多玩法评测见 文章（饮料名称和样子可以随时替换）
+
+【影片总述】  制作一支30秒、16:9横屏、真人实拍质感的日式青春校园饮料广告。故事发生在初夏放学后，日本一所高中的棒球场边。以女生为第一视觉主角，讲一个完整的情绪变化：一颗意外滚来的棒球碰到她的脚，一个很高的棒球部男生带点挑衅地开玩笑，女生漂亮回击，男生主动赔礼，两人产生好感。全片表现青春期特有的较劲、局促和心动。叙事清楚，每个动作都有前因后果。前半段有轻微冲突和运动节奏，后半段逐渐放慢，最后落到冰镇葡萄汽水的清凉质感和两个人之间的默契上。  
+【整体影像风格】  真实摄影、真实校园、真实人物表演，具有日式青春运动电影的蓬勃感，以及校园爱情片细腻克制的情绪。人物之间带一点漫画式的戏剧张力，但所有画面都是真人实拍。人体比例、投球动作、衣服摆动、汗水和光照都遵循现实物理。不出现漫画线条、卡通表情、夸张特效、速度光带或二维文字贴纸。  整体色调略微偏暗。环境用低饱和的灰绿、青蓝、藏青和暖灰，人物皮肤保持干净自然的浅暖色。树荫下的暗部轻微偏青绿。白色水手服和白色棒球服都呈柔和的米灰白，高光不刺眼。棒球场的土地是低饱和的暖褐色。葡萄汽水的浅紫色是画面里唯一偏紫的颜色，让产品一眼就能被注意到。阳光照到的墙面和人物发丝带少量暖白光，避免大面积金黄、橙红和过重的青橙对比。画面有空气感和初夏的湿润温度，但不发灰、不糊脸，也不用浓雾掩盖细节。  画面清晰、细腻、噪点低。保留轻柔的光学过渡和极轻微的高光晕染，不加明显粗颗粒、老胶片划痕或脏污纹理。脸部保留真实皮肤质感，但不刻意放大毛孔，汗水不要表现成密集的白色颗粒。运动段落画面利落；近景里眼睛清楚；背景适度虚化，环境依然认得出来。  
+【校园环境与空间关系】  主要场景是日本一所高中的室外棒球场边，时间是下午四点半左右。最后一节课已经结束，棒球部正在训练，远处本垒附近有人在做打击练习。  球场： 地面是日本高中常见的整片土质操场，颜色是浅暖褐色，带着钉鞋踩出的痕迹和耙平的纹路。白色石灰边线略有磨损。本垒后方立着高大的绿色挡球网，三垒外侧有一个简单的球员休息区。 围网： 球场外围是深绿色铁丝围网。靠近女生的这一段围网有一扇敞开的边门，边门外紧挨着学生通行的水泥小路。 售货机： 一台日式自动售货机立在边门外、体育器材室侧面的水泥地上，头顶是一棵大树的树荫。机身干净，带轻微使用痕迹，透明展示窗里整齐排着两排饮料瓶，下方有投币口、退币口和取物口。机身上没有二维码、条形码、能读出的文字或品牌标志。 矮墙： 售货机旁边有一段到膝盖或大腿高度的浅灰色水泥矮墙，可以放饮料和书包。  固定方位（以女生面朝球场为准）：  围网的边门在她正前方偏左。 球场在围网后面，远处能看到本垒的挡球网和正在练习的队员。 售货机在她右后方，矮墙在她左侧。 棒球从边门方向滚过来。 男生从球场里穿过边门走来，停在她正前方偏左约三米处，面朝她。  女生始终站在边门外的水泥地上。全片的空间方向保持一致。  背景能看到三层浅灰白色教学楼，长窗规则排列，二楼有外侧走廊，有些窗内拉着白色窗帘。还能看到一条连接体育馆的带顶连廊和排列整齐的自行车棚。少量穿白衬衫或水手服的学生结伴离校，远处棒球部队员在收拾球具、用耙子整理场地。背景里不出现任何能读出的校名、招牌或标语。背景人物自然活动，不看镜头、不抢戏，也不突然围观起哄。  
+【女主外貌与服装】  女主是18岁的高中毕业年级女生，形象清秀、自然，有安静但不怯弱的气质。  脸型是柔和的小椭圆脸，颧骨不突兀，下颌线自然，脸颊保留轻微的青春饱满感。深棕色眼睛清楚明亮，眼神有观察力。眉毛自然平直，眉尾柔和，没有刻意修饰的锐利眉形。鼻子比例适中，嘴唇是自然的淡粉色。表情变化主要在眼睛、眉梢和嘴角，不使用夸张瞪眼、鼓腮或撅嘴。  黑色齐颈短发，发尾在下颌附近自然收拢。刘海轻薄、略有不齐，侧面有少量发丝随风贴近脸颊。妆容近乎素颜，没有浓眼线、假睫毛、闪亮唇釉或明显修容。额角因为天热有一层很薄的汗意，脸颊有健康的浅红色，整体清爽。  她穿白色短袖日式水手服：藏青色翻领上有两道细白线，胸前系藏青色布质领结。衣服合身但不紧绷，肩部和袖口有自然褶皱，白色布料完全不透明。下身是深蓝色百褶裙，长度接近膝盖，褶线整齐，走动时轻轻摆动。白色短袜配棕色乐福鞋，鞋面有柔和的皮革光泽。左肩背一个深色学生包，包上只挂着一个小巧的布质挂件。  她开场有一点被暑气困扰的疲倦。被棒球碰到后露出真实的不满，然后用行动回应男生的挑衅。她的回击干脆、有分寸，扔完球只轻轻挑一下眉，不做胜利手势。结尾的笑容从忍住到慢慢浮现，带一点“你也有今天”的得意。  
+【男主外貌与服装】  男主是18岁的高中毕业年级男生，棒球部成员。他非常高，约188厘米，比女生高出一大截。身形修长，肩膀宽而舒展，四肢有运动练出来的紧实感，是高中运动员的自然体态，不是健美式的肌肉。  他长得很帅：五官清爽立体，脸型略长，下颌线清晰。眉毛浓而自然，双眼皮，眼睛明亮，目光自信。鼻梁高挺，唇形清楚。嘴角习惯性地微微偏向一侧，形成一点不太服气的坏笑。  黑色短发，压在帽子下面，额前和鬓角露出几缕被汗打湿的头发。额角、鼻梁和颈部有少量汗水，脸颊因为训练微微泛红。没有胡须，没有浓妆，也不刻意打扮得成熟。他的“小坏”来自散漫的站姿、带笑的目光和爱逗人的性格，不表现为凶狠、轻浮或故意伤害女生。  他穿日本高中棒球部的训练打扮：  白色短袖棒球服，藏青色领边和袖口，胸前和背后印藏青色数字“7”，没有校名、队名或任何真实球队标识。 里面是藏青色短袖打底衫，袖口从棒球服袖子里露出一点。 白色棒球裤，裤腿收在膝盖下方，露出藏青色长袜；腰间系黑色皮带。 黑色棒球钉鞋，鞋面沾着褐色的土。 藏青色棒球帽，帽子上没有标志。 左手戴一只深棕色皮革棒球手套。  棒球服的领口和后背有汗湿痕迹，裤子膝盖处沾着一点土。跑过来时呼吸略急，停下后肩膀慢慢放松。  发现球碰到女生后，他先抬手碰一下帽檐、点头道歉，却因为对方瞪着自己的表情忍不住笑了，接着举起手套，挑衅地要她把球扔回来。被她一记快球打进手套后，他立刻露出意外又好笑的表情。最后他主动买饮料赔礼，神情比开场认真。  
+【饮料与道具】  全片使用同一款虚构品牌的冰镇葡萄汽水，品牌名为“紫遇”。  瓶子：500毫升透明塑料瓶，瓶身线条简洁。 液体：透亮的浅葡萄紫色。 瓶盖：深葡萄紫色。 标签：奶白色底，印着简洁的葡萄插画，留有清楚的品牌展示区。标签上没有二维码和条形码，也不出现任何真实品牌标识。 质感：瓶身有自然的冷凝水，较大的水珠慢慢滑落，瓶内能看到细小气泡不断上升。  女主开场买的那瓶和男主后来买的那瓶包装完全一样。  棒球是正常尺寸的白色硬式棒球，有红色缝线，表面带一点土痕。全片只有这一颗球。棒球、手套和饮料的大小在所有镜头里保持不变。女生的饮料和书包放到矮墙上后，由她本人拿回；男生买的新饮料一直在男生手里。棒球被扔回后一直在男生的手套里，不凭空消失。避免凭空多出或消失瓶子和球。  
+【摄影与剪辑原则】  24fps电影运动质感。人物近景用50mm到85mm焦段，交代空间和运动的全景用35mm，产品细节用85mm到100mm近摄。动作和反应交替剪辑：先拍来球，再拍女生的反应；先拍男生挑衅，再拍女生处理球；球进手套后再切男生的表情。关键的投球动作必须在一个连续镜头里看清，不用快速碎切掩盖动作关系。  拍棒球碰到脚时，用侧前方的正常低机位，只拍小腿以下和地面，不从裙底方向拍。拍女生投球时，摄影机在两人连线的侧面，高度正常，完整看到她的出手、棒球的飞行路线和男生的手套。不使用有窥视感的角度。两人产生好感的段落用正面上半身双人近景，让双方的表情都清楚可见。两人身高差明显，女生需要抬头看他。  
+【声音总要求】  配乐是无旋律的背景音乐：只有很轻、很薄的夏日氛围铺底，比如柔和的低频长音和一点空气感，没有旋律、和声、歌曲和人声哼唱，没有钢琴、弦乐或明显的节奏鼓点。  其余全部是现场音效：蝉鸣、树叶声、远处模糊的校园活动声、远处清脆的击球声、棒球在地上滚动、钉鞋踩在水泥地上的声音、球进手套的“啪”、投币、瓶子落入取物口、呼吸、衣料摩擦、塑料瓶轻碰、拧盖和气泡泄压声。  不加旁白，不加对白，不加夸张的卡通音效。校园环境声里不出现能听清的台词，不使用带旋律的上下课铃，也不出现棒球部整齐的口号声。  
+【分镜】  [00:00–00:04] 镜头一：女生的清凉瞬间被打断  85mm正面面部近景开场，摄影机在她正前方，从球场方向拍过来。女生站在售货机旁的树荫边缘，白色水手领和藏青色领结清楚可见，左肩背着深色学生包。她刚从取物口拿出一瓶冰镇“紫遇”葡萄汽水，把瓶身轻轻贴在右侧脸颊上，眼睛短暂地、放松地眯起，嘴角带一点舒服的弧度。瓶身上的冷凝水和浅紫色液体在散射光下清楚可见，背景是虚化的绿色围网和浅白色教学楼。  远处传来一声清脆的击球声。  切侧前方低机位中近景，只拍她小腿以下和地面，摄影机在她的左前方。一颗被打偏的白色棒球从她正前方偏左的边门方向滚过来，在水泥地上轻轻弹了两下，速度已经很慢，最后“咚”地碰到她左脚的乐福鞋鞋侧，停在鞋边。接触力量很小，她只是下意识把左脚往后缩了一下，身体微微后移，没有跌倒，也没有受伤。  切回她的上半身：拿着饮料的手停在脸边，她低头看了一眼脚边的球，再迅速抬眼看向边门。  音效：近处轻微的蝉鸣，远处一声清脆的击球声，瓶身和手指的摩擦声，棒球在水泥地上滚动和轻弹的声音，碰到鞋子的一声轻响，女生短促的吸气声。  [00:04–00:08] 镜头二：很高的7号棒球部男生  紧接镜头一，女生仍站在售货机旁，右手拿着饮料停在脸边，棒球停在她左脚边。切50mm中景，摄影机在女生右后方，越过她的右肩拍向边门。男生从边门慢跑出来，钉鞋从土地踩上水泥地，停在她正前方偏左约三米的地方。他比她高出一大截，胸前藏青色的数字“7”清楚可见，左手戴着棒球手套。他抬起右手碰了一下帽檐，轻轻点头表示歉意，胸口因为刚跑过来而轻轻起伏。  切男生面部近景，摄影机在女生的位置附近，略微仰拍以表现他的身高。帽檐下他的眼睛清楚可见。他看到女生不高兴地盯着自己，嘴角忍不住偏向一侧，露出一点顽皮的笑。他用眼神示意她脚边的棒球，然后把戴手套的左手懒懒地举到胸前，手套口朝着她，右手手指轻轻往自己这边勾了一下，示意她把球扔回来，好像笃定她只会软软地抛过来。  切女生正面近景，她仍抬头看着他。她没有马上回应，视线先停在他的坏笑上，再移向脚边的棒球，最后落在他胸前的手套上，眉梢极轻地扬了一下。她把贴在脸边的饮料放下来，表情从不满变成已经有了主意的平静。  音效：钉鞋从土地踩上水泥地的声音，男生轻微的喘气声，远处又一声模糊的击球声。没有口哨、挑衅台词或喜剧提示音。  [00:08–00:14] 镜头三：一记快球，漂亮回击  紧接镜头二，男生仍站在她正前方偏左约三米处，手套懒懒地举在胸前。先拍50mm腰部以上的中近景：女生把饮料稳稳放在左侧的矮墙上，瓶底碰到墙面发出一声轻响。她把左肩的学生包取下，放在饮料旁边。然后屈膝弯腰，一只手轻轻按住百褶裙前摆，另一只手捡起脚边的棒球，站直身体，右手手指搭在缝线上握好球。  切35mm连续动作镜头，摄影机在两人连线的侧面，高度正常：女生在画面右侧，男生在画面左侧，两人全身和中间三米的空间都在画面里。男生仍然松松地站着，手套随意地举在胸前。  女生左脚向他的方向迈出一小步，身体侧转，右臂从肩后挥出，用干净标准的上手投球动作把球扔出去。她不抬高腿，百褶裙随着迈步和转身轻轻摆动，短发发尾跟着甩起。棒球又快又直，水平飞过三米，“啪”的一声正中男生的手套。  男生的手套被球的力道带得往后一顿，他下意识退了半步，左手在半空停住，然后轻轻甩了甩戴手套的左手，像被震麻了。完整保留“迈步 — 出手 — 球飞行 — 进手套 — 男生反应”的连续关系。棒球不变形，不拐弯，不穿过人物身体，最后稳稳留在他的手套里。  音效：乐福鞋踩地的轻响，出手时衣料的摩擦声，棒球破空的短促风声，进手套时一声清脆响亮的“啪”，男生钉鞋后退半步的摩擦声。  [00:14–00:18] 镜头四：他的坏笑变成服气  紧接镜头三，棒球仍在男生的手套里。85mm男生近景，摄影机在女生的位置附近。男生低头看了一眼手套里的球，眉毛微微抬起，嘴角的自信停住了半拍。他又轻轻甩了一下左手，然后抬头看着女生，短促地呼出一口气，露出一个带点无奈的笑，轻轻点了点头，像是承认这一局输给了她。  切女生正面近景，她站在原地，仍面朝他。她没有大笑，只是微微抬起下巴，眼睛看着他，嘴角出现一个很小的得意弧度。然后她侧身，从左侧的矮墙上拿回自己的饮料，把学生包背回左肩，准备离开，动作从容。  镜头保持轻快。不加围观学生起哄，不出现夸张的丢脸表情。两人的较劲只是青春期的玩笑，情绪已经从小冲突变成互相注意。  音效：男生短促的呼气声，手套皮革的轻响，女生拿起饮料时瓶底擦过墙面的轻响，书包带和校服的摩擦声。蝉鸣持续，但音量低于人物动作。  [00:18–00:22] 镜头五：这一瓶，算我赔礼  紧接镜头四，女生拿着自己的饮料，刚转身准备走。50mm中近景，摄影机在售货机侧面，拍男生的侧身。男生两步跨到她右后方的售货机前，棒球仍留在左手的手套里。他用右手从棒球裤口袋里摸出几枚硬币。  用三个清楚的细节镜头完成购买：  硬币投进投币口。 他的手指按下同款葡萄汽水的按键。 饮料落进取物口。  售货机上没有二维码和可读文字。然后他俯身用右手取出饮料，直起身，转向还没走远的女生。  切正面双人中近景，女生在画面左侧，男生在画面右侧。他比她高很多，微微低头看着她。他右手把新买的葡萄汽水递到她面前，伸手的幅度自然，瓶子停在她身前，不碰到她。戴着手套的左手垂在身侧。他不再坏笑，先低头看了一眼她刚被球碰到的左脚，再看回她的脸，轻轻低一下头，用认真又有点不好意思的表情道歉。  女生看着递过来的饮料，目光在新瓶子和自己手里的瓶子之间移动，嘴角渐渐放松。  音效：几声连续但不机械的投币声，按键轻响，饮料落进取物口的闷响，塑料瓶被拿起的摩擦声。不要把售货机的声音处理成音乐节拍。  [00:22–00:26] 镜头六：两瓶刚刚好  紧接镜头五，男生仍把新饮料递在她身前。85mm正面上半身双人近景，女生在画面左侧，男生在画面右侧，两人胸前都能看到浅紫色的饮料瓶，女生抬头看着他。女生没有接过他的新饮料，而是举起自己那瓶，轻轻碰了一下他递来的瓶身，动作短小、准确。  她看着他，露出一个真正放松的笑。男生先是微微一怔，随后眉眼舒展开，嘴角自然上扬。他收回瓶子，用戴手套的左手夹住瓶身，右手拧开瓶盖。女生同时拧开自己的瓶盖，男生稍早一点，女生紧接着拧开。两声短促的气泡泄压声先后响起，空气里的尴尬随之松开。  保持两人之间的眼神交流，不突然拥抱，不牵手，不摆拍。女生的笑里有一点赢了之后的得意，男生的笑里有一点被她吸引的局促，情感停在刚刚开始的校园好感上。  音效：两只塑料瓶轻轻相碰的闷脆声，瓶盖螺纹的转动声，两声自然的“嘶”，微弱的呼吸声和衣料声。没有心跳声，没有浪漫音乐。  [00:26–00:30] 镜头七：葡萄汽水与青春的广告定格  紧接镜头六，从瓶身近景自然切到产品画面。两瓶“紫遇”葡萄汽水并排放在浅灰色矮墙上，标签朝向镜头，冷凝水清晰可见，浅紫色液体里的细小气泡缓缓上升。用85mm到100mm近摄，焦点锁定在前面的饮料上，背景适度虚化，但仍能看出是日本高中的棒球场边。  背景里，女生坐在矮墙稍远的位置，双腿自然垂下，学生包放在身旁，手里拿着拧开的那瓶饮料。男生已经回到边门旁，用右手把那颗棒球轻轻往上抛起，再用左手的手套稳稳接住，然后偏头看向女生，像是想挽回刚才的面子。女生轻轻笑了起来。两人的动作都只是陪衬，产品始终占据最主要的视觉位置。  画面右侧留出干净的空间，用纤细、清楚的深灰色字体出现两行字：  紫遇 葡萄汽水 气泡升起，刚好遇见你。  文字在第27秒前完整出现，一直保持到第30秒。最后的构图保持稳定，只允许冷凝水滑落、树叶轻晃和背景人物的轻微动作，不再切换画面。不出现任何真实品牌，也不出现未经确认的功效宣传。  音效：清楚但柔和的气泡细响，远处一声棒球落进手套的轻响，树叶沙沙声和蝉鸣。结尾自然收住，没有音乐落点。  
+【必须保持的执行约束】  第一幕始终先拍女生，男生在棒球碰到她之后才出现。 棒球是在地上慢慢滚过来、轻轻弹了两下后碰到她的左脚，不飞起来砸人，不砸脸、不撞倒人。 男生的顽皮只通过表情和姿态表现，他不会再朝女生扔球。 女生的投球必须真实可见：迈步、转身、出手连贯，棒球直线飞行，正中手套。 全片只有一颗棒球，扔回后一直留在男生的手套里或手上。 全片只有两瓶主角饮料：女生一瓶、男生一瓶，包装一致，位置连续。 人物面貌、齐颈短发、水手服、领结、百褶裙、乐福鞋、学生包、7号棒球服、棒球帽、手套和钉鞋保持一致。两人的身高差在每个双人镜头里保持一致。 日本高中校园的氛围贯穿每个镜头。至少在开场、投球镜头和结尾保留以下环境信息中的两项：教学楼、绿色围网、土质棒球场或挡球网、学生制服、社团训练。 画面保持略暗的青绿色阴影、柔和的灰白高光和干净自然的肤色，不加明显颗粒。 全片任何画面都不出现二维码、条形码或付款码，包括售货机、饮料标签、贴纸和背景墙面。 声音只有无旋律的背景音乐和现场音效：环境音、动作音效和呼吸声。不出现旋律、歌曲或人声哼唱。  
+【负面】  二维码、付款码、条形码；真实品牌标志、能读出的校名、队名、招牌或日文字样；漫画线条、卡通表情、速度光带、文字贴纸；棒球飞起砸人、砸脸、人物摔倒；棒球变形、拐弯、穿过身体、凭空出现第二颗球；手套换手；凭空多出或消失的饮料瓶；女生长发、浓妆、高抬腿投球；从裙底方向拍摄、有窥视感的角度；五官漂移、手指畸形；过度磨皮、塑料皮肤、粗颗粒、浓雾；旋律、歌曲、人声哼唱、心跳声、卡通音效、上下课铃旋律、棒球部整齐口号。
+```
+
+</details>
+
+### Christmas cooking cut like an action film
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/poster-87d1cb0784db4406.jpg" alt="Christmas cooking cut like an action film" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+20-second cinematic cooking montage filmed with the intensity of an action movie. An extremely serious female chef with short dark hair, a white shirt and a crimson apron prepares an elaborate plant-based Christmas dinner in a rustic kitchen. Warm candle-colored lighting, dramatic contrast, intense close-ups and fast rhythmic editing.
+- 00:00–00:02: Extreme close-up of the chef dramatically tightening her apron.
+- 00:02–00:04: Overhead shot of a kitchen knife rapidly chopping colorful vegetables.
+- 00:04–00:06: Slow-motion macro of rosemary and coarse salt falling onto potatoes.
+- 00:06–00:08: Low-angle shot of vegetables tumbling inside a roasting pan.
+- 00:08–00:10: Close-up of the oven door opening as warm steam escapes.
+- 00:10–00:12: Macro shot of mushroom gravy swirling around a wooden spoon.
+- 00:12–00:14: Overhead shot of the chef slicing a golden vegetable Wellington, revealing its layered filling.
+- 00:14–00:16: Rapid slider shot along the beautifully arranged festive dishes.
+- 00:16–00:18: She triumphantly places the final dish before her hungry relatives.
+- 00:18–00:20: A guest raises a bottle and asks, "Anyone want ketchup?" The chef's expression turns to absolute horror.
+Photorealistic culinary textures, accurate hand-object interactions, dramatic macro cinematography, consistent kitchen geography and sharp rhythmic transitions. SFX: chopping, sizzling, oven door, bubbling gravy, plate contact and synchronized dialogue. No music.
+```
+
+</details>
+
+### Cinematic kendo with japanese dialogue
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2129546969899220993/img/4_5__tGgCLk8-lO0.jpg" alt="Cinematic kendo with japanese dialogue" width="360" />
+
+来源：[freebeatfit/awesome-magi-2-prompts](https://github.com/freebeatfit/awesome-magi-2-prompts/blob/main/data/prompts.json) · [原帖](https://x.com/apaajadesainin/status/2129547164804334006) · 作者：apaajadesainin · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Use the exact female character from the reference image:
+- Short, messy layered magenta-red hair with bangs.
+- Beautiful Japanese-inspired facial features.
+- Black floral Japanese kimono-style robe with dark red and pink sakura patterns.
+- Black inner outfit, layered silver necklaces and choker.
+- Black platform boots.
+- Preserve her exact face, hairstyle, outfit, body proportions and accessories throughout the video.
+
+### SCENE 1 — THE BEGINNING (0–6 SECONDS)
+Early morning inside an ancient Japanese dojo surrounded by wooden walls and sliding shoji doors.
+
+The woman stands silently in the middle of the dojo, holding a traditional wooden katana (bokken).
+
+Camera slowly pushes toward her face. Her magenta hair gently moves in the cold morning breeze.
+
+She closes her eyes, takes a deep breath, then slowly draws the wooden sword into a ready stance.
+
+**Japanese Monologue:**
+「剣を握る理由は、誰かを傷つけるためじゃない。」
+
+*Romaji: Ken o nigiru riyū wa, dareka o kizutsukeru tame janai.*
+
+### SCENE 2 — THE FIRST STRIKE (6–13 SECONDS)
+She suddenly opens her eyes and performs a series of precise Japanese sword-training movements.
+
+Fast horizontal slash, vertical strike, defensive block, followed by a controlled spinning movement.
+
+Dynamic camera tracking, cinematic side angles, detailed sword motion, realistic cloth physics and natural hair movement.
+
+Wooden sword cuts through the air with powerful whooshing sounds.
+
+**Japanese Monologue:**
+「自分自身の弱さを、乗り越えるため。」
+
+*Romaji: Jibun jishin no yowasa o, norikoeru tame.*
+
+### SCENE 3 — SPEED AND PRECISION (13–22 SECONDS)
+She increases her speed.
+
+A beautiful sequence of advanced sword kata:
+- Fast forward dash.
+- Two consecutive diagonal strikes.
+- Quick sword rotation.
+- Low defensive stance.
+- Powerful upward sword swing.
+
+Camera follows her movements with cinematic tracking shots, brief slow motion during the most powerful strikes, and subtle motion blur.
+
+Her expression becomes serious and determined.
+
+**Japanese Monologue:**
+「恐怖に負けず、迷いに負けず、ただ前へ進む。」
+
+*Romaji: Kyōfu ni makezu, mayoi ni makezu, tada mae e susumu.*
+
+### SCENE 4 — THE FINAL FORM (22–30 SECONDS)
+She performs one final powerful overhead strike, stopping the wooden sword precisely in front of her.
+
+Silence.
+
+She slowly lowers the sword and returns to a calm traditional Japanese martial arts stance.
+
+Close-up of her eyes. A subtle breeze moves her magenta hair and floral kimono.
+
+She looks directly forward with quiet confidence.
+
+**Final Japanese Monologue:**
+「それが、私の剣の道。」
+
+*Romaji: Sore ga, watashi no ken no michi.*
+
+Camera slowly pulls back, revealing the entire dojo as morning sunlight enters through the shoji doors.
+
+### AUDIO & ATMOSPHERE
+- Traditional Japanese cinematic instrumental soundtrack.
+- Emotional shakuhachi flute.
+- Deep Japanese taiko drums during sword movements.
+- Authentic sword swishing and wooden impact sound effects.
+- Natural Japanese female voice, calm, mature, confident and determined.
+- Japanese dialogue must be spoken naturally with accurate pronunciation and synchronized timing.
+
+### VISUAL QUALITY
+Ultra-detailed cinematic lighting, realistic facial expressions, physically accurate sword movements, realistic fabric simulation, atmospheric dust particles, beautiful Japanese environment, dramatic shadows, professional action choreography.
+
+**IMPORTANT:** Maintain exact character identity and outfit consistency. No character transformation, no extra characters, no outfit changes, no extra limbs, no distorted hands, no subtitles, no watermark.
+```
+
+</details>
+
+### Deadpan comedy in a busy London market
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2126928274333028352/img/DRl4SemCmDdxZHVf.jpg" alt="Deadpan comedy in a busy London market" width="360" />
+
+来源：[freebeatfit/awesome-magi-2-prompts](https://github.com/freebeatfit/awesome-magi-2-prompts/blob/main/data/prompts.json) · [原帖](https://x.com/meng_dagg695/status/2126931669081112858) · 作者：meng_dagg695 · 语言：en · 另见于：sandbase-lab/awesome-magi-2 (sandbase-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+SCENE: Photoreal deadpan comedy in a busy London market, 4:3, 5 seconds, one continuous take. [HERO] walks through the aisle, casually nudging a banana peel into [PORTER]'s path with the tip of his closed umbrella. The porter slips and falls harmlessly onto his backside, knocking over wooden apple crates. Apples bounce and roll across the stone floor.
+HERO REFERENCE: @[Image 1] is [HERO]. Preserve his exact face, dark messy curls, stubble, thin moustache, heavy-lidded eyes, long open black coat, white shirt, thin black tie, black cuffed trousers and brown Chelsea boots. Closed black umbrella with wooden crook in LEFT hand; white coffee cup with black lid in RIGHT. Never copy the reference sheet background or layout.
+ACTION & PERFORMANCE: 0–1s: walking frame-RIGHT to frame-LEFT, casually nudges peel with umbrella tip. 1–2s: continues walking and exits frame-LEFT. 2–3s: [PORTER] slips and lands on his backside, unhurt. 3–5s: wooden crates fall and apples spill, bounce and roll naturally. [HERO] never looks back, never reacts, never changes expression. Pure bored indifference, no smirk.
+CAMERA: Low camera, 30 cm above the stone floor, fixed in the middle of the aisle, looking down the market. One continuous take, no cuts, real-time speed, no slow motion.
+ENVIRONMENT: Busy market with stalls, shoppers and vendors independently moving, breathing and blinking. Light breeze lifts [HERO]'s curls and coat hem. Nobody else reacts.
+PHYSICS: Slippery peel, realistic fall. Wooden crates weighing approximately 10 kg fall and crack against the stones without breaking apart; apples have realistic weight and bounce. Umbrella stays closed; coffee never spills.
+LIGHT & STYLE: Soft diffuse daylight through glass roof, warm stall lighting, muted greens, greys and wood, red apples as visual accents. Photoreal London footage, natural film grain, authentic skin texture, no beauty smoothing.
+AUDIO: Market ambience, footsteps, umbrella-tip scrape, hurried porter footsteps, squeak, heavy fall, wooden crate crash and apples rolling. No dialogue, no subtitles, no BGM.
+LOCKS: Exactly two featured people: [HERO] and [PORTER]. HERO crosses RIGHT to LEFT, umbrella in LEFT hand and coffee in RIGHT throughout. Peel nudged at 0–1s, HERO exits at 1–2s, porter falls at 2–3s, apples spill at 3–5s. Fixed camera, one take, no cuts, no slow motion, no text or logos.
+
+SCENE: Photoreal deadpan comedy on a narrow Soho street in London, dry overcast day. A man walks past a pavement café without looking, casually piercing the hanging corner of a white tablecloth with the metal tip of his closed umbrella. As he walks, the cloth pulls everything off the table in a disastrous cascade. He keeps walking, coffee in hand, while the couple sit stunned.
+HERO REFERENCE: @[Image 1] = [HERO]. Preserve exact facial identity, curls, stubble, moustache, heavy-lidded eyes, long open black coat, white shirt, thin black tie, black cuffed trousers and brown Chelsea boots. Closed black umbrella held by its wooden crook in LEFT hand; white coffee cup with black lid in RIGHT. Do not copy reference sheet background or layout.
+LOCATION: Bottle-green café storefront, striped awning without lettering, marble bistro tables, wicker chairs and a narrow pavement. [TABLE] has a white cotton cloth with two plates, cutlery, teapot, cups, saucers and two wine glasses filled with red wine. [WOMAN], around 30, mustard coat and dark bob, sits frame-LEFT; [MAN], around 35, grey jumper, sits frame-RIGHT. Both are eating with forks raised. Other diners and pedestrians remain distant.
+ACTION: 0–1.5s: [HERO] walks frame-LEFT to frame-RIGHT in full profile, camera tracks at his pace. The couple eat and laugh. 1.4s: without looking or slowing, he pierces the hanging cloth corner with the umbrella tip. 2–3s: cloth drags sideways, pulling plates, cups, teapot and wine glasses off the table; everything crashes onto the pave…
+```
+
+</details>
+
+### Keeping the lighthouse running in a storm
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/poster-b63e0c9cdbdd281a.jpg" alt="Keeping the lighthouse running in a storm" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+# global_caption
+core_caption:一段 30 秒、共 9 个镜头的电影大片质感序列，讲述狂风骤雨的黑夜里，穿黄油布雨衣的守塔人在海崖石砌风暴灯塔内拉下锈铸铁黄铜闸刀箱、重启黄铜玻璃菲涅尔透镜组，使整座断电灯塔重新划破暴风雨夜海面，情绪从突发断电的危机骤紧过渡到破暗照明的震撼释然。
+format_and_structure:30 秒，16:9，真实时间运动。9 个镜头分别在 3.5s、6.8s、8.5s、12.2s、15.8s、17.5s、21.5s 与 25.0s 处通过硬切衔接。
+narrative_and_emotional_design:暴雨夜灯塔骤然断电陷入全黑，应急红灯急促闪烁加剧紧迫感，守塔人稳住身形眼神锁紧并用力合闸拉出电弧，巨大棱镜逐层点亮旋转投出强光刺穿雨夜海浪；情绪由红转白的强光跳变、湿透躯体动态、重型机械手感与风暴电弧声效共同推进。
+visual_design:35mm 变形宽银幕电影画质配细腻潮湿胶片颗粒；深青黑暴雨夜色被急促闪烁的猩红应急灯、蓝白电弧火花与耀眼暖白强光柱依次打破，高对比度，饱满自然饱和度；主光由闪电与红灯警报过渡至强力旋转棱镜光束；依次运用 24mm、35mm、50mm、65mm 与 85mm 焦段视角配合中等到浅景深；狂风裹挟斜织雨线与海浪水雾。
+audio_design:怒吼的大西洋狂风与暴雨猛烈抽打厚玻璃灯室声；干脆的断电继电器咔哒声、沉重黄铜拉杆卡合伴随电弧噼啪炸响以及逐渐攀升的发电机齿轮嗡鸣声；无配乐；无对白。
+continuity_requirements:穿黄油布雨衣的守塔人全程保持一致的带胡茬湿面容、贴额湿黑发、未扣兜帽、湿透亮黄雨衣与黑橡胶手套 | 海崖石砌风暴灯塔全程保持一致的斜框玻璃灯室窗格、铁质外走道与受浪拍打的礁石 | 锈铸铁黄铜闸刀箱全程保持墙面固定安装位置与手柄朝向一致 | 黄铜玻璃菲涅尔透镜组在所有切镜中保持环形棱镜层级与中心电弧灯泡完全一致
+# reference_bank
+## reference_bank1
+reference_identifier:ref_keeper
+reference_type:character
+label:守塔人
+role:在狂风冲击的灯室内手动恢复灯塔供电的唯一值守者。
+description:穿黄油布雨衣的守塔人
+appearance_or_design:四十岁末期男性，饱经风霜带胡茬的湿润面容，湿透黑发紧贴额头，厚重湿透的亮黄色防水油布雨衣高领系紧内搭深色羊毛衫，双手在 0.0s 时戴着厚实黑色绝缘橡胶手套。
+## reference_bank2
+reference_identifier:ref_breaker
+reference_type:object
+label:黄铜闸刀箱
+role:手动合闸以重启灯塔发电机的应急供电开关。
+description:锈铸铁黄铜闸刀箱
+appearance_or_design:固定在铁墙上的灰棕色铸铁配电箱，表面带有海盐锈迹，配有一根抛光厚实黄铜拉杆，在 0.0s 时处于上方断开位置。
+## reference_bank3
+reference_identifier:ref_lens
+reference_type:object
+label:菲涅尔透镜组
+role:投射出双道雪白探照强光柱的巨型旋转光学装置。
+description:黄铜玻璃菲涅尔透镜组
+appearance_or_design:两米高的圆柱形阶梯同心玻璃棱镜阵列，外嵌做旧黄铜骨架并架设于齿轮转盘上，在 0.0s 时于灯室中央熄灭静止。
+## reference_bank4
+reference_identifier:ref_lighthouse
+reference_type:setting
+label:海崖灯塔
+role:矗立于狂风黑浪之上的花岗岩高塔与玻璃灯室空间。
+description:海崖石砌风暴灯塔
+appearance_or_design:室外为黑湿花岗岩高塔立于白浪翻滚的锯齿海崖；室内为圆形灯室，四周镶满倾泻雨水的斜格钢框玻璃窗、潮湿涂漆铁墙、门旁急促闪烁的红色应急壁灯，窗外是漆黑暴风大海。
+# shot_timeline
+## shot_timeline1
+shot_identifier:shot_01_blackout_exterior
+time_range_seconds:0.0 | 3.5
+scene_reference_identifier:ref_lighthouse
+shot_caption:海崖石砌风暴灯塔矗立在漆黑风暴夜空下，顶端玻璃灯室微泛暖光；一道锯齿闪电劈亮拍岸白浪；在 1.4s 时灯室照明骤然熄灭陷入全黑，仅余玻璃窗内一抹微小红灯脉冲闪烁至切镜。
+camera_lighting_and_composition:左前方视角低角度仰拍全景，24mm 焦段深景深视角；固定机位牢牢仰锁崖边灯塔顶端；0.7s 处短暂冷蓝闪电劈亮随后归于黑云剪影，下方白浪翻涌；居中竖向构图。
+motion_and_physical_logic:在 0.4s 时，一道巨大白浪狠狠砸上海崖石砌风暴灯塔底端礁石。在 1.4s 时，顶层灯室照明在一帧内彻底断灭。密集的横向暴雨从左向右抽打过漆黑画面并持续至 3.5s。
+reference_identifiers:ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_power_cut
+## shot_timeline2
+shot_identifier:shot_02_red_room_brace
+time_range_seconds:3.5 | 6.8
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔昏暗内部，仅靠猩红壁灯闪烁照明；穿黄油布雨衣的守塔人用戴手套的手撑住震颤的铁墙稳住身形，转头锁定墙上的锈铸铁黄铜闸刀箱，随后大步迈向前就位直至切镜。
+camera_lighting_and_composition:右前方视角平视机位中景，35mm 焦段中等景深视角；轻微平稳的手持微晃随他侧向迈步跟拍一步；闪烁的猩红应急光扫过湿亮黄雨衣与身后流雨的玻璃窗；斜向纵深构图引向墙面闸刀箱。
+motion_and_physical_logic:在 3.8s 时，穿黄油布雨衣的守塔人抬起戴手套的左手离开湿冷铁栏，双靴在风暴震动中大步踩稳。在 4.9s 时，他转身面向锈铸铁黄铜闸刀箱稳健迈进两步，在 6.4s 时站定于箱前保持至 6.8s。
+reference_identifiers:ref_keeper | ref_breaker | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_red_pulse
+## shot_timeline3
+shot_identifier:shot_03_keeper_resolve
+time_range_seconds:6.8 | 8.5
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔内的面部大特写，穿黄油布雨衣的守塔人顶着猩红频闪灯光紧绷站定；雨水自他眉骨滑落，下颌线咬紧绷直，在发力前急促深吸一口气。
+camera_lighting_and_composition:左前方视角平视机位特写，85mm 焦段浅景深视角；固定机位牢牢锁死他的双眼与下颌；有节奏的猩红灯光打亮半张湿润面孔，身后挂满雨珠的灯室玻璃虚化；左三分之一紧致视线构图。
+motion_and_physical_logic:在 7.0s 时，冷冽雨水珠顺着穿黄油布雨衣的守塔人的脸颊干脆滑落。在 7.4s 时，他的咬肌骤然收紧、眉峰下压聚神；在 7.9s 时，他的胸口快速吸气抬升并稳稳憋住至 8.5s。
+reference_identifiers:ref_keeper | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_red_pulse
+## shot_timeline4
+shot_identifier:shot_04_throw_breaker
+time_range_seconds:8.5 | 12.2
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至装在海崖石砌风暴灯塔内墙上的锈铸铁黄铜闸刀箱近景特写；穿黄油布雨衣的守塔人用戴黑手套的右手紧握上方高举的黄铜拉杆并狠狠拉到底；箱槽爆出蓝白电火花，头顶白炽工作灯闪烁亮起直至切镜。
+camera_lighting_and_composition:右前方视角平视机位特写，65mm 焦段中等景深视角；随发力蓄势缓慢平滑向前推轨逼近黄铜拉杆；10.1s 前由红闪主导，合闸瞬间骤然爆出蓝白电弧强光并接通头顶暖白工作灯；紧凑前景构图。
+motion_and_physical_logic:在 8.8s 时，穿黄油布雨衣的守塔人戴黑手套的手稳稳包住锈铸铁黄铜闸刀箱上方的拉柄。在 9.4s 时，他的小臂绷紧肌肉并压上全身重量笔直向下狠拉；在 10.1s 时，拉杆卡入底槽并爆出一簇蓝白火花，手套紧握拉杆保持至 12.2s。
+reference_identifiers:ref_keeper | ref_breaker | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_breaker_slam
+## shot_timeline5
+shot_identifier:shot_05_lens_ignition
+time_range_seconds:12.2 | 15.8
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔内低角度仰拍中景，正对着黄铜玻璃菲涅尔透镜组，穿黄油布雨衣的守塔人退步仰望；中央电弧灯丝从暗橙迅速升腾至耀眼纯白，把明亮的旋转光带泼洒在湿润铁壁与雨衣上。
+camera_lighting_and_composition:左前方视角低角度仰拍中景，35mm 焦段中等景深视角；随透镜点亮平稳缓慢向左横移轨；强烈纯白中心眩光穿过同心玻璃棱镜环，在他的黄色油布雨衣上投下高速掠过的明亮光带；极具压迫感的仰角建筑构图。
+motion_and_physical_logic:在 12.5s 时，黄铜玻璃菲涅尔透镜组核心电弧灯从琥珀色急速飙亮为刺眼纯白，底座转盘同时顺时针启动旋转。在 13.8s 时，穿黄油布雨衣的守塔人抬起一只小臂微挡强光并向墙边退后一步，站定至 15.8s。
+reference_identifiers:ref_keeper | ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_turbine_spool
+## shot_timeline6
+shot_identifier:shot_06_gear_sweep
+time_range_seconds:15.8 | 17.5
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔内黄铜玻璃菲涅尔透镜组底座的黄铜驱动齿轮微距特写；涂油的黄铜齿牙匀速稳健咬合转动，一道耀眼白光柱直接横扫过摄影机正面带来干净的光学眩光过渡直至切镜。
+camera_lighting_and_composition:左侧面视角平视机位特写，85mm 焦段浅景深视角；固定机位牢牢锁定咬合的黄铜齿轮；细腻金属高光在油亮齿面上流转，直到 17.1s 一道炽白棱镜光束横扫画面；紧凑细节构图。
+motion_and_physical_logic:在 16.0s 时，黄铜玻璃菲涅尔透镜组下方厚重的黄铜伞齿轮匀速稳定咬合旋转，平稳带动上方环阵顺时针加速而不晃动。在 17.1s 时，一道明亮棱镜反光横扫漆黑画面直到 17.5s。
+reference_identifiers:ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_turbine_spool
+## shot_timeline7
+shot_identifier:shot_07_beam_pierces_gale
+time_range_seconds:17.5 | 21.5
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔玻璃灯室外侧的铁质走道外景，内部黄铜玻璃菲涅尔透镜组正高速旋转；一道凝实刺目的雪白探照强光柱猛然刺出玻璃窗射入暴风夜空，把狂暴斜飞的雨水照成无数银亮光丝。
+camera_lighting_and_composition:右前方视角平视机位全景，35mm 焦段深景深视角；沿着湿滑铁走道从发光灯室前平稳缓慢向后拉轨；炽烈冷白光柱斜切穿破画面，雨滴在光锥中剧烈闪烁飞溅；凌厉对角线构图。
+motion_and_physical_logic:在 17.7s 时，黄铜玻璃菲涅尔透镜组投出的双道雪白强光柱扫过海崖石砌风暴灯塔湿润外墙与夜空。密集暴雨斜劈穿过发光光锥，朝开阔大海闪耀倾泻直到 21.5s。
+reference_identifiers:ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm
+## shot_timeline8
+shot_identifier:shot_08_keeper_relief
+time_range_seconds:21.5 | 25.0
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔内部侧面中景，呈现穿黄油布雨衣的守塔人站在正在旋转的黄铜玻璃菲涅尔透镜组旁；纯净旋转光束掠过他挂满水珠的脸庞，他松手搭住护栏长舒一口气。
+camera_lighting_and_composition:右侧面视角平视机位中景，50mm 焦段中等景深视角；固定机位稳稳收入他的侧脸轮廓与身旁旋转玻璃棱镜边缘；明亮扫射的白光依次刷过湿黄雨衣与窗上镀银雨痕；干净的三分法侧面构图。
+motion_and_physical_logic:在 21.9s 时，穿黄油布雨衣的守塔人将戴手套的双手松弛搭在黄铜玻璃菲涅尔透镜组旁的铁护栏上。在 22.8s 时，他的双肩随呼气缓缓下沉，目送光柱扫向窗外，雨水从雨衣下摆不断滴落至 25.0s。
+reference_identifiers:ref_keeper | ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm
+## shot_timeline9
+shot_identifier:shot_09_cliff_finale
+time_range_seconds:25.0 | 30.0
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至高角度航拍大全景俯瞰狂暴风暴中的海崖石砌风暴灯塔，黄铜玻璃菲涅尔透镜组高踞黑礁之上；双道笔直耀眼的雪白探照强光柱平稳横扫沸腾白浪与漆黑海面，最后 1.0s 宏大对称构图保持平稳定格。
+camera_lighting_and_composition:左前方视角高角度俯拍全景，24mm 焦段深景深视角；平稳缓慢的空中向后拉远运镜，从崖顶灯塔逐渐拉向漆黑暴风夜空；炽烈双白光柱横扫翻涌白浪与湿黑悬崖岩石；宏大对称海岸构图并在最后 1.0s 保持稳定。
+motion_and_physical_logic:在 25.3s 时，汹涌白浪狠狠拍碎在海崖石砌风暴灯塔黑礁基座上，同时塔冠内由黄铜玻璃菲涅尔透镜组驱动的双道雪白光柱平稳扫过海面。在 28.8s 时，双光柱斜向稳稳掠过海浪白沫，构图平静收束至 30.0s。
+reference_identifiers:ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm
+# audio_event_timeline
+## audio_event_timeline1
+audio_event_identifier:audio_gale_storm
+event_type:ambient
+time_range_seconds:0.0 | 30.0
+source_reference_identifier:ref_lighthouse
+audio_caption:低沉怒吼的海洋狂风、拍碎悬崖的巨浪与狂暴抽打雨声，室外镜头中饱满开阔，进入厚铁框玻璃灯室的室内镜头后转为低闷隔音质感。
+synchronization_note:音量与高频明暗随 3.5s、17.5s、21.5s 与 25.0s 每次内外景硬切干脆切换。
+## audio_event_timeline2
+audio_event_identifier:audio_power_cut
+event_type:sound effect
+time_range_seconds:1.3 | 1.9
+source_reference_identifier:ref_lighthouse
+audio_caption:沉重的金属继电器「咔哒」跳闸声，紧接着电流低鸣急促下滑直至彻底静默。
+synchronization_note:跳闸声精准落在 1.4s 处，对应 shot_01_blackout_exterior 灯塔照明骤灭瞬间。
+## audio_event_timeline3
+audio_event_identifier:audio_red_pulse
+event_type:sound effect
+time_range_seconds:3.5 | 8.5
+source_reference_identifier:ref_lighthouse
+audio_caption:每 1.2s 响起一次的轻促电路继电器脉冲嘀嗒声，与猩红应急壁灯闪烁节奏严格同频。
+synchronization_note:每一次轻促嘀嗒声都对准 shot_02_red_room_brace 与 shot_03_keeper_resolve 中猩红应急灯闪亮瞬间。
+## audio_event_timeline4
+audio_event_identifier:audio_breaker_slam
+event_type:foley
+time_range_seconds:9.4 | 11.2
+source_reference_identifier:ref_breaker
+audio_caption:厚重金属拉杆沉闷滑落卡入底槽的工业重击声，伴随一记干脆刺耳的蓝白电弧噼啪炸响。
+synchronization_note:重击锁死声与电弧炸响在 10.1s 同时炸出，对应 shot_04_throw_breaker 闸刀到位瞬间。
+## audio_event_timeline5
+audio_event_identifier:audio_turbine_spool
+event_type:foley
+time_range_seconds:12.2 | 17.5
+source_reference_identifier:ref_lens
+audio_caption:低沉厚重的发电机启动轰鸣平滑攀升，化作转盘满速运转后均匀清脆的黄铜齿轮咬合轻响。
+synchronization_note:从 12.2s 开始在 shot_05_lens_ignition 内加速爬升，并在 shot_06_gear_sweep 中贴近呈现清脆金属齿响。
+generation_requirements:纯文生视频，守塔人、黄铜闸刀箱、菲涅尔透镜组与石砌灯塔全程高度一致 | 切镜次数：8 次，分别位于 3.5s、6.8s、8.5s、12.2s、15.8s、17.5s、21.5s 与 25.0s | 对白：0 句，无配乐，仅保留暴风海浪环境音与写实机械电弧拟音 | 风格：35mm 变形宽银幕电影画质，潮湿胶片颗粒 | 画面可见文字：0 处 | 画面无多余人物、无屏幕字幕、除第 2 镜外无手持晃动、无齿轮融化或光柱错位
+```
+
+</details>
+
+### Motorcycle journey through the Himalayan mountains
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2127994120962740224/img/pxPYpV_ptlLzBmR9.jpg" alt="Motorcycle journey through the Himalayan mountains" width="360" />
+
+来源：[freebeatfit/awesome-magi-2-prompts](https://github.com/freebeatfit/awesome-magi-2-prompts/blob/main/data/prompts.json) · [原帖](https://x.com/saniaspeaks_/status/2127994234057765198) · 作者：saniaspeaks_ · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create a 30-second ultra-realistic 4K live-action motorcycle adventure film that feels like genuine travel footage captured by a professional motorcycle filmmaker.
+
+The video follows one young woman on a red and black motorcycle during an unforgettable journey through the Himalayan mountains. Make the experience immersive, energetic, emotional, and visually breathtaking.
+
+The video must have a real story, natural human behavior, dynamic camera angles, realistic motorcycle physics, and beautiful unexpected moments. Avoid generic travel footage and repetitive riding shots.
+
+CHARACTER AND MOTORCYCLE
+
+A young adult woman with natural facial features, dark brown hair tied in a low ponytail, wearing a black motorcycle jacket, dark riding pants, black gloves, riding boots, and a matte black full-face helmet with a clear visor.
+
+She rides the same red and black adventure motorcycle throughout the entire video.
+
+Her movements must feel natural and confident. She must always maintain proper control of the motorcycle.
+
+LOCATION
+
+A breathtaking Himalayan mountain road with sharp bends, enormous green mountains, deep valleys, waterfalls, pine forests, rocky cliffs, and patches of drifting fog.
+
+The road is realistic, paved, and surrounded by natural mountain scenery. Soft morning sunlight breaks through the clouds.
+
+30-SECOND STORY
+
+SCENE 1 — THE HOOK (0–4 seconds)
+
+Start with an immersive first-person helmet camera shot.
+
+The motorcycle engine starts with a deep, realistic sound. The rider's gloved hands grip the handlebars. The road ahead disappears into thick mountain fog.
+
+She slowly rides forward.
+
+Suddenly, the fog opens to reveal an enormous valley far below the road.
+
+The camera captures this breathtaking reveal from the rider's perspective.
+
+SCENE 2 — THE MOUNTAIN CURVES (4–8 seconds)
+
+Cut to a low-angle camera positioned near the road as the motorcycle approaches.
+
+The motorcycle passes close to the camera, its engine sound growing louder and then fading naturally.
+
+Cut to a side-tracking shot showing the rider smoothly navigating a beautiful mountain bend.
+
+Her body leans naturally with the motorcycle. The tires remain firmly on the road.
+
+The background reveals a spectacular green valley.
+
+SCENE 3 — THE UNEXPECTED ENCOUNTER (8–13 seconds)
+
+The rider rounds a bend and notices a small herd of mountain goats crossing the road.
+
+She naturally slows down and stops at a safe distance.
+
+One curious young goat briefly approaches the stationary motorcycle and looks toward the rider.
+
+The rider turns her helmet toward the goat and gives a small amused nod.
+
+The goat returns to its herd.
+
+Capture this moment with a natural handheld camera from beside the road.
+
+SCENE 4 — THROUGH THE WATERFALL (13–18 seconds)
+
+The rider continues her journey.
+
+A spectacular waterfall cascades down a rocky cliff beside the road.
+
+The camera tracks alongside the moving motorcycle as fine water mist drifts across the road.
+
+Sunlight creates a subtle rainbow in the waterfall spray.
+
+Water droplets briefly catch the light on the motorcycle's fuel tank and helmet visor.
+
+The engine sound blends naturally with the sound of falling water.
+
+SCENE 5 — THE GOLDEN VALLEY (18–24 seconds)
+
+The motorcycle emerges from a short mountain tunnel into brilliant golden sunlight.
+
+A huge panoramic valley opens ahead, with clouds floating between distant mountain peaks.
+
+Show a dramatic aerial drone shot of the motorcycle following the winding road through the mountains.
+
+The drone gradually rises, revealing the immense scale of the landscape.
+
+The motorcycle remains a small but clearly visible moving subject.
+
+SCENE 6 — THE FINAL MOMENT (24–30 seconds)
+
+The rider reaches a designated mountain viewpoint and parks her motorcycle safely.
+
+She switches off the engine, removes her helmet, and lets the cool mountain breeze move her hair.
+
+She looks toward the valley and takes a deep breath…
+```
+
+</details>
+
+### Third-person open-world crime game comedy short
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2128085337746681857/img/vMEdF9Ekysz0FHIl.jpg" alt="Third-person open-world crime game comedy short" width="360" />
+
+来源：[freebeatfit/awesome-magi-2-prompts](https://github.com/freebeatfit/awesome-magi-2-prompts/blob/main/data/prompts.json) · [原帖](https://x.com/auqibhabib/status/2128088641042043112) · 作者：auqibhabib · 语言：en · 另见于：sandbase-lab/awesome-magi-2 (sandbase-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Photorealistic comedy short, 16:9. The full frame shows third-person open-world video game footage of a fictional sun-soaked coastal crime city at golden hour ("Neon Coast"), with high-end realistic game graphics, pastel art-deco buildings, hot-pink and cyan neon, palm-lined boulevards, glossy wet asphalt, natural game camera motion and a clean generic HUD (a small circular minimap and a health bar, no readable text). No real game names, logos, brands, plates or music. A small rounded-corner facecam window sits in the bottom-right corner, about 22% of the screen width, fixed in size and position for the whole video. > > GAME CHARACTER LOCK: the in-game crook is a lanky man in a mustard tracksuit, gold chain, mirrored sunglasses and a bright pink flamingo pool float worn like a belt. He drives a tiny cream three-wheeler delivery van with a giant cartoonish hot dog sculpture bolted to the roof. He stays identical in every game shot. Police are generic patrol cars with no insignia text. > > STREAMER LOCK (facecam): Mika is a moody woman in her early 20s with a blunt dark bob and heavy bangs, smudged black eyeliner, silver hoop earring, a black over-ear gaming headset with a boom mic and an oversized charcoal hoodie. She sits in a dim room with purple LED strips, a glowing monitor on her face and a stuffed black cat on the shelf behind her. Same face, hair, headset and hoodie in every facecam moment. The facecam is a static medium close-up with a slight webcam look. Her mood is flat, unimpressed, sarcastic. > > AUDIO: game sound (engine, horns, sirens, crashes) under Mika's dry English deadpan reactions, plus an original upbeat synth-trap score that cuts to silence for the final beat. No gore, no blood, no guns fired at anyone. No text overlay. No watermark. > > [0-2s] Game: hard cut, the crook's tiny van fishtails onto a palm-lined boulevard, hot dog sculpture wobbling on the roof, neon streaking past. Facecam: Mika slumps in her chair, chin on her fist, deadpan: "Great. Stealing a hot dog. My life's work." > [2-4s] Game: two patrol cars swing in behind him, sirens blazing. Facecam: she doesn't move: "Oh no. Police. How unexpected." > [4-6s] Game: he swerves through a beach market and the van's roof hot dog clips a fruit stand, sending oranges flying. Facecam: one eyebrow lifts: "Subtle." > [6-8s] Game: he slams through a row of beach umbrellas, one snagging on the van roof and spinning like a helicopter blade. Facecam: she leans in slightly: "Okay, that's kind of cool." > [8-10s] Game: a flock of seagulls bursts up around the van and he panics, the van drifting sideways. Facecam: she flatly reads the chat: "Chat says seagulls are the real boss. I agree." > [10-12s] Game: he cuts through a wedding on the boardwalk, guests diving aside, the bride's bouquet landing on the hot dog. Facecam: she rolls her eyes: "Every game has a wedding. Every wedding has a problem." > [12-14s] Game: a third patrol car appears ahead and he U-turns on two wheels, the flamingo float flapping off his belt. Facecam: she looks away from the screen at nothing, sighs: "I'm so tired." > [14-16s] Game: wide shot, a long drawbridge ahead starts rising and he floors it. Facecam: she sits up, eyes narrowing: "No. No, you're not going to..." > [16-18s] Game: the van launches off the raised bridge, the flamingo float inflating in mid-air like a parachute. Facecam: her mouth falls open: "WHAT?!" > [18-20s] Game: slow floating shot over the bay, hot dog sculpture silhouetted against the sunset, the van drifting like a balloon. Facecam: she covers her mouth, trying not to laugh: "That is so dumb." > [20-22s] Game: the van drops, landing hard on the far side, tires bouncing, and the patrol cars pile up behind the open bridge. Facecam: she shoots both hands in the air: "Yes!" then freezes, embarrassed, and quickly drops them. > [22-24s] Game: he parks on the pier, hops out and bows to the camera with the flam…
+```
+
+</details>
+
 ## fantasy (12)
 
 ### A city escape and a superhero reveal
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/poster-53cbde8cbffb8071.jpg" alt="A city escape and a superhero reveal" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13319,7 +16730,7 @@ No identity change, no face distortion, no extra protagonists, no duplicate char
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-galaxy-in-the-cranberry-sauce/poster-4969ee4a92936b74.jpg" alt="A galaxy in the cranberry sauce" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13344,7 +16755,7 @@ Photorealistic fruit texture, believable liquid viscosity, sophisticated studio 
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/poster-6e12cf0ac4fef097.jpg" alt="A schoolgirl's telekinetic outburst" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13359,7 +16770,7 @@ In a telekinetic action scene, a South Korean high school girl in a white short-
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-transformation-at-the-cliff-edge/poster-35c37a224bb23711.jpg" alt="A transformation at the cliff edge" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Refiner_Studio · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Refiner_Studio · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13424,7 +16835,7 @@ Throughout: smooth, steady camera motion; stable anatomy, face and hands; exactl
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/poster-9b9364a10fb4953f.jpg" alt="An encounter at the Colosseum" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@MinaminAiXX · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@MinaminAiXX · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13452,7 +16863,7 @@ Throughout: smooth, steady camera motion; stable anatomy, face and hands; exactl
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/poster-e94acce6fb8c4304.jpg" alt="Christmas beneath the ocean" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13477,7 +16888,7 @@ Maintain the octopus's eight tentacles and consistent anatomy. Convincing underw
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/poster-9f7a69e2726a7fcd.jpg" alt="One dinner table in eight settings" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13503,7 +16914,7 @@ Preserve exact character identity, table dimensions, tableware placement and uni
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/purple-thunder-on-the-battlefield/poster-ce54959ef6102ceb.jpg" alt="Purple thunder on the battlefield" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13627,7 +17038,7 @@ END EXACTLY AT 15 SECONDS, 16:9.
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/poster-43b1c8e533fe935a.jpg" alt="The dream after Thanksgiving dinner" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13652,7 +17063,7 @@ Maintain the protagonist's facial identity and clothing across the realistic and
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/poster-10431d91c77cec48.jpg" alt="The gears inside a countryside castle" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@deebeeeff · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@deebeeeff · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13684,7 +17095,7 @@ Use natural sound throughout. No dialogue or on-screen text.
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/poster-53f8013b7e0b4245.jpg" alt="The woodcutter and the breathing hillside" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13735,7 +17146,7 @@ LOCKS: chop, the hill shudders, ground splits, the giant rises, the eye opens, t
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/poster-fe72ce2159a2dc9c.jpg" alt="Two streaks of light in a bamboo forest" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13785,7 +17196,7 @@ POSITIVE LOCKS: same faces, costumes and weapons throughout; real operator weigh
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/midjourney-frame-seamless-loop.webp" alt="A 30-second seamless loop that opens on a Midjourney frame" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126392321587720222) · 作者：@minuitIA · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126392321587720222) · 作者：@minuitIA · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -13903,7 +17314,7 @@ SE：
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/silver-haired-runner.webp" alt="A silver-haired runner in hand-drawn animation" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126084218660827582) · 作者：@yachimat_manga · 语言：en+zh (mixed) · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126084218660827582) · 作者：@yachimat_manga · 语言：en+zh (mixed) · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14096,13 +17507,983 @@ Keep the product silhouette, proportions, and centered placement locked to the r
 
 </details>
 
+## Action & Chase (11)
+
+### Calico Cat Fight
+
+<img src="https://magivideo.me/collected-media/posters/calico-cat-fight.jpg" alt="Calico Cat Fight" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/calico-cat-fight/prompt.txt) · [原帖](https://x.com/PixelAigc/status/2126690918132850895) · 作者：PixelAigc
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+生成视频：电影般的动作片序列，残酷的韩国特技编排。
+一只三花布偶猫有着人类一般的动作。猫正在与5名身穿西装、手无寸铁的肌肉男保镖战斗。保持人物一致性。
+场景：夜晚豪华的大理石酒店大堂，水晶吊灯和温暖的环境光。
+镜头运动：连续360度环绕轨道拍摄，围绕大堂中央的她旋转。
+动作：猫使用高跃垂直斧踢和旋转钩踢，猫连续出拳和出踢，每一拳每一踢都击中目标，拳拳到肉，猫会用极快的速度瞬移到敌人的背后起跳发起连续踢腿击倒敌人。
+过程中对猫完美的起跳一击进行慢镜头低角度环绕展示2秒然后落地后恢复正常速度。
+中间要展示猫的脸部表情特写。
+猫尖尖的脚趾甲刺穿男人们的肩膀和下巴。男人们试图抓住猫，但猫利用尾巴旋转逃脱他们的抓握。
+最后以猫成功击败所有敌人后，英雄视角低角度环绕，优雅地走向镜头。
+美学：粗犷的、强烈的冲击感，剧烈的镜头抖动，猫毛和尾巴在每次旋转中飞扬，大理石地板反射，戏剧性的低角度拍摄，变形镜头，IMAX 70毫米胶片摄影，8K。
+无文字，无背景音乐，保留音效。
+```
+
+</details>
+
+### Drunken Teahouse
+
+<img src="https://magivideo.me/collected-media/posters/drunken-teahouse.jpg" alt="Drunken Teahouse" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/drunken-teahouse/prompt.txt) · [原帖](https://x.com/abulu8/status/2125909905882415605) · 作者：abulu8
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Three ruthless brothers. Four deadly axes. One hilariously drunk old master. 😂🔥
+
+A little love letter to the golden age of '70s kung fu cinema. 👊🎬
+
+Created with MAGI-2 on @higgsfield_ai @higgsfield
+
+Never been addicted to any AI video model like this, so fun!
+
+Prompt 👇
+
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。
+
+布景是那个年代的摄影棚质感：两层木结构茶楼内景，彩绘的木梁，油灯与灯笼的暖黄光，硬光、强轮廓光、人物脸上有明显的油彩妆感。空气中漂浮着茶水的热气与扬起的灰尘。
+
+所有特效都是实拍物理效果：吊威亚的腾跃、真实碎裂的木器与瓷器、斧刃撞击的火星、扬尘、泼溅的茶水与酒。全片绝对没有能量光效、气功光或数字特效。
+
+声音是那个年代的后期配音质感：拳脚声、器物碎裂声略微过响、过干净；每一次重击配一记鼓点或锣声；一段轻快俏皮的笛子与锣鼓配乐从第一帧贯穿到最后一帧。
+
+【醉仙翁·醉拳老头】
+
+成年东亚男性，约六十岁，身高 5 英尺 4 寸，身形精瘦干巴，看起来弱不禁风。乱糟糟的花白头发在头顶扎成一个歪斜的小髻，稀疏的山羊胡，红通通的酒糟鼻，两颊醉红，眯缝着一双醉眼，常常咧嘴傻笑露出缺了一颗的门牙。身穿洗得发白的灰褐色破旧长衫，衣襟敞着，袖子一长一短，腰上系一根草绳，草绳上挂着一只紫红色的大酒葫芦。脚上一双磨破的草鞋。
+
+他打的是醉拳：身体永远东倒西歪，脚步踉跄打晃，好像随时要摔倒——但每一次"摔"都恰好躲开攻击，每一次"晃"都恰好打中对方。他边打边喝酒，酒葫芦从不离手，既是酒壶也是兵器。他全程笑嘻嘻的，从不认真，从不生气。
+
+【斧头三兄弟】
+
+三兄弟穿同样的黑色短打，腰系红布带，手持同样的短柄宽刃板斧，但体型完全不同，必须一眼区分：
+
+老大·铁牛：身高 6 英尺 3 寸，最高最壮，方脸，满脸横肉，粗黑八字胡，头戴黑色布头巾。双手各持一把板斧。动作最重最猛。
+
+老二·瘦猴：身高 5 英尺 10 寸，又高又瘦，长脸尖下巴，光头，两颗龅牙。单手持一把板斧。动作最快最滑。
+
+老三·肥狗：身高 5 英尺 6 寸，又矮又胖，圆脸大肚子，脑后拖一根细长辫子。单手持一把板斧。动作最笨，总是被自己人撞到。
+
+三人全程是三个人，绝不增减，外貌绝不互换。
+
+【体型比例·必须严格遵守】
+
+醉仙翁 5 英尺 4 寸，全场最矮。铁牛 6 英尺 3 寸，比醉仙翁高出一个多头。瘦猴 5 英尺 10 寸。肥狗 5 英尺 6 寸，宽度是醉仙翁的两倍。全程严格保持。
+
+【场景：醉仙楼·两层茶楼】
+
+一座两层木结构的老茶楼内堂。一楼摆着十几张八仙桌与长条板凳，桌上有茶壶、茶碗、碟子、酒坛。一侧是一道宽木楼梯通往二楼，楼梯扶手是长长的光滑木栏。二楼是一圈环形回廊，木栏杆围着天井，可以俯瞰一楼。天井正上方从横梁上吊下一盏巨大的圆形红灯笼。墙上挂着字画与鸟笼。柜台后面是一排酒坛架子。窗户是木格纸窗。
+
+【可破坏结构】八仙桌、板凳、茶壶茶碗、酒坛、楼梯扶手、二楼栏杆、纸窗、鸟笼、字画、柜台、酒坛架子、吊灯笼——全部可以被砸碎、劈开、踢飞、撞穿。已损坏处永久保持。
+
+【刚性空间锚点】楼梯的位置、二楼回廊、天井上方的大灯笼、柜台与酒坛架，全片绝不漂移、消失或改变数量。
+
+【全片从第一帧到最后一帧都是恶斗·必须严格遵守】
+
+第 0 帧已经在打。没有开场对峙、没有亮相、没有介绍人物。
+
+第 0 秒到第 30 秒，攻防一刻不停，任何一秒都不允许出现没有攻防的画面。最后一帧依然处在高速运动中。
+
+绝对禁止：对峙、凝视、站着不动、单独的表情镜头、单独的反应镜头、僵持、蓄力、摆架势、慢动作、停顿、结尾的静止画面、定格。
+
+变焦急推只作为 0.3 秒的插入，插完立刻回到打斗。
+
+每一招都有起手、轨迹、目标、接触反馈与收势；每一次移动交代从哪里到哪里。
+
+【醉拳的物理·必须严格遵守】
+
+醉仙翁的每一个躲闪都必须看起来像是意外：脚下一滑、身子一歪、打个酒嗝、弯腰去捡掉下的东西——恰好让斧头擦身而过。他的每一次反击都必须看起来像是顺势：倒下时一脚踢出、晃过去时一肘撞上、举起葫芦喝酒时葫芦底正好砸中对方的下巴。
+
+他的身体软得像没有骨头，但每一次接触都结结实实，对手被打得真实地踉跄、倒飞、撞碎家具。
+
+【密度】全片每秒 6—8 次清晰的攻防状态变化，下方每段写明了交击次数，必须全部打出来。速度快至巅峰，但不是快进，不用模糊残影掩盖动作。
+
+【伤害等级 0】无血、无伤口。斧刃从不砍中身体，只砍中家具与器物。狼狈只体现为：被打得踉跄倒飞、撞翻桌子、被茶水泼一脸、摔个四脚朝天、衣服被撕破。
+
+【胜负】醉仙翁赢，三兄弟全部倒下。
+
+【对白规则】本片没有任何台词、对白、旁白或内心独白。所有文字都是画面说明，绝对不得念出、不得配音。醉仙翁的酒嗝与笑声是声音，不是台词。
+
+【运镜·七十年代武侠语法】
+
+不使用现代手持晃动与 FPV。使用：横移跟拍跟随追打；腾跃时低角度仰拍；固定广角交代走位；从二楼俯拍一楼的天井视角；0.3 秒的变焦急推插入作为节奏重音。
+
+近景与广角交替：每一段贴身快打之后立即切回广角让观众看清四个人的走位。
+
+━━━━━━━━━━━━━━━━━━
+
+【0.0—3.0 秒｜开打·十次交击】
+
+第 0 帧：固定低角度广角，一楼正中，铁牛的双斧正当头劈下——醉仙翁打了个酒嗝，身子往后一仰，双斧劈进他刚坐的八仙桌，桌子从中间裂成两半，茶碗飞起。
+
+紧接着：瘦猴从左边一斧横砍，醉仙翁脚下一滑弯腰捡起一只掉落的茶碗，斧头从他头顶掠过；他起身时茶碗里的热茶正好泼在瘦猴脸上；肥狗从右边扑来，醉仙翁一歪身，肥狗扑空撞在铁牛身上；铁牛推开肥狗再砍，醉仙翁像不倒翁一样往左一倒、往右一弹，两斧都落空；他顺势举起酒葫芦喝了一口，葫芦底正好砸在铁牛的下巴上，铁牛仰头后退两步。
+
+每一次碰撞配一记鼓点。
+
+【3.0—6.0 秒｜板凳·十一次交击】
+
+横移跟拍。醉仙翁用脚尖一挑，一条长板凳飞起落在他手里。
+
+三把斧子同时砍来——他把板凳横在身前一挡，三把斧子全剁进板凳里卡住；他把板凳一拧，三兄弟被带得东倒西歪；他抽身一转，板凳一头扫中瘦猴的膝弯，瘦猴跪下；另一头撞中肥狗的肚子，肥狗弹开；铁牛拔出斧头连劈两下，板凳被劈成三截；醉仙翁手里只剩一截短凳腿，他用凳腿连敲铁牛的手腕三下，铁牛一只斧头脱手飞出，钉进柜台。
+
+【6.0—9.0 秒｜上楼·十次交击】
+
+0.3 秒近景插入：醉仙翁打了个大大的酒嗝，眯眼笑。
+
+切回广角：他踉跄着往楼梯跑，一步三晃，三兄弟紧追。
+
+楼梯上的追打：瘦猴从下往上砍他的脚踝，他一抬脚斧头砍进台阶；肥狗抓他的衣角，他转身一屁股坐下把肥狗压了个趔趄；铁牛从后面一斧劈来，他往扶手上一趴，斧头劈断一截扶手；他从扶手上滚到另一侧，脚一勾把瘦猴勾得从楼梯上滚了下去；瘦猴撞翻楼梯口的两张桌子，碗碟碎了一地。
+
+【9.0—12.0 秒｜二楼回廊·十二次交击】
+
+醉仙翁晃上二楼回廊，铁牛和肥狗追上来，一前一后把他堵在中间。
+
+紧凑近景，贴身快打：铁牛单斧横扫，他后仰几乎躺倒在栏杆上，斧头砍进栏杆；肥狗从背后扑来，他向前一歪，肥狗扑空撞在铁牛怀里；两人分开同时出手，他蹲下，两人的手在他头顶撞在一起；他站起时脑袋顶中肥狗的下巴；铁牛一斧劈下，他用酒葫芦一挡，斧刃在葫芦上滑开迸出火星；他摘下墙上的鸟笼扣在肥狗头上；肥狗看不见，抡着斧头乱砍，砍碎了一扇纸窗和一幅字画；醉仙翁趁乱一脚把他踹得撞穿另一扇纸窗，半个身子卡在窗格里，两条短腿乱蹬。
+
+【12.0—15.0 秒｜天井·十次交击】
+
+从二楼俯拍天井的视角。
+
+瘦猴从一楼重新冲上楼梯。铁牛双手抡斧连劈三下，把醉仙翁逼到天井栏杆边——醉仙翁往后一仰，翻出栏杆，一把抓住了天井中央那盏巨大圆灯笼的吊绳。
+
+他吊在灯笼上荡了出去，从天井上空荡过整个二楼，两脚连踢——瘦猴刚冲上楼，被一脚踢中胸口，顺着楼梯又滚了下去；荡回来时又一脚踢中铁牛的肩膀，铁牛踉跄后退撞断了一段栏杆。
+
+【15.0—18.0 秒｜滑扶手·九次交击】
+
+醉仙翁松手落回二楼，跳上楼梯扶手，骑着扶手一路往下滑，酒葫芦还举在嘴边喝着。
+
+铁牛在楼梯上追着砍，每一斧都砍在他刚滑过的扶手上，扶手一截一截断开；他滑到底的瞬间一个后空翻落地，正好落在刚爬起来的瘦猴面前；瘦猴一斧横砍，他一歪身躲开，一指戳在瘦猴的腋下，瘦猴整条胳膊软了，斧头掉在地上；他一肘撞在瘦猴的后背，瘦猴扑倒在一张八仙桌上，桌子塌了。
+
+【18.0—21.0 秒｜酒坛·十二次交击】
+
+广角与近景交替，全片密度最高段。
+
+肥狗从窗格里挣脱出来，带着头上的鸟笼从二楼直接跳下，砸在一楼地上；铁牛从楼梯冲下来。两人一左一右夹击。
+
+醉仙翁退到柜台前，抓起酒坛就扔：一坛砸中肥狗的肚子炸开，酒水泼了他一身；一坛被铁牛一斧劈碎；一坛他自己举起来喝了一大口，转身把一口酒喷在铁牛脸上；铁牛眼前一花乱砍，三斧全砍在柜台上，柜台碎成几块；醉仙翁趁乱踩着肥狗的大肚子跳起来，在空中连踢铁牛的胸口两脚；落地时一把扯住肥狗脑后的辫子，抡起来转了半圈甩出去，肥狗撞在酒坛架上，整排酒坛哗啦倒下砸在他身上。
+
+【21.0—24.0 秒｜铁牛·十次交击】
+
+只剩铁牛。他从柜台残骸里拔出钉在那里的另一把斧头，双手持斧，暴怒地冲上来。
+
+双斧连环快砍：左、右、左、右、交叉劈、上撩——醉仙翁全程东倒西歪地躲，每一下都差一寸：仰身、侧倒、弯腰、扭腰、转圈、往后一坐坐在板凳上。他坐着的那条板凳被铁牛一斧劈开，他顺势往后一翻，两脚蹬在铁牛的肚子上，铁牛倒退三步撞在一根柱子上。
+
+【24.0—27.0 秒｜醉八仙·十一次交击】
+
+0.3 秒变焦急推插入：醉仙翁的醉眼猛地睁开了一瞬，又眯了回去。
+
+他仰头把酒葫芦里最后一口酒灌下去，然后整个人像一根柳条一样摇摇晃晃地扑向铁牛：
+
+一肘撞胸、一膝顶腹、一掌拍肩、转身一屁股撞腰、倒地一脚扫踝、起身一拳捣肚、歪头躲过一斧、葫芦砸手腕——铁牛一把斧头飞出去；再一葫芦砸另一只手腕——另一把斧头也飞出去；铁牛空手抡拳砸来，他一歪身，铁牛的拳头砸进柱子里卡住了；他踮起脚，用葫芦底在铁牛的光脑门上轻轻一敲。
+
+【27.0—30.0 秒｜收尾·仍在运动中】
+
+铁牛的眼睛转了两圈，直挺挺地往后倒下——正好砸在刚从酒坛堆里爬起来的肥狗身上，两人一起倒在地上；刚爬起来的瘦猴被倒下的铁牛一脚踢中，又摔了回去，三兄弟叠成一堆。
+
+两把飞出去的斧头还在空中翻转，"哆"、"哆"两声，一左一右钉在三兄弟脑袋两边的地板上。
+
+醉仙翁打了一个大大的酒嗝，晃晃悠悠地转身，脚下一滑——一个踉跄跳上一张还没碎的八仙桌，又从桌上一步跨上另一张，摇摇晃晃地往门口走，酒葫芦倒过来摇了摇，里面已经空了。
+
+最后一帧依然在运动中：醉仙翁正在八仙桌上东倒西歪地迈步，空葫芦举在头顶摇晃；身后三兄弟叠成一堆在地上蠕动，头上还扣着鸟笼；天井上方的大灯笼还在来回摆荡；碎瓷、木屑与茶水还在飞溅落地。横移跟拍随着他的脚步持续移动，画面在运动中结束。
+
+━━━━━━━━━━━━━━━━━━
+
+【全局约束】
+
+masterpiece, highest quality，1970 年代香港武侠片质感。
+
+醉仙翁始终是花白歪髻、灰褐破长衫、草绳腰带、紫红酒葫芦。酒葫芦全程不离手，直到 30 秒被喝空。
+
+三兄弟全程是三个人，体型与外貌绝不互换：铁牛最高最壮戴头巾持双斧；瘦猴高瘦光头龅牙；肥狗矮胖拖辫子，12 秒后头上一直扣着鸟笼。
+
+斧头只有四把：铁牛两把、瘦猴一把、肥狗一把。被打飞的斧头钉在哪里就留在哪里，除非被拔出。
+
+醉仙翁的醉拳躲闪必须全部看起来像意外，从不摆出正经的武术架势。
+
+破坏只能单向累积，必须由实际接触触发。所有人体型全程保持。
+
+全片 30 秒无任何静止时刻，最后一帧处于运动中。
+
+【负面提示词】
+
+开场对峙，亮相，对视，凝视，站着不动，单独的表情镜头，单独的反应镜头，长时间的面部特写，变焦急推超过 0.3 秒，僵持，蓄力，摆架势，停顿，节奏缓慢，打斗中断，一招一停，互相等待，轮流表演，全片慢动作，结尾静止，定格帧，冻结画面，最后一帧静止；
+
+醉仙翁摆出正经武术架势，醉仙翁站得笔直，醉仙翁表情严肃，醉仙翁生气，醉仙翁放下酒葫芦，酒葫芦消失；
+
+斧头砍中身体，流血，伤口，断肢，死亡，暴力血腥；
+
+能量光效，气功光，发光武器，数字特效，CGI 质感，粒子特效；
+
+现代数字摄影质感，饱和鲜艳的现代调色，手持晃动，FPV 运动，无人机镜头；
+
+快进感，跳帧加速，动作没有重量，模糊残影掩盖动作；
+
+台词，对白，旁白，字幕，人名字幕，Logo，水印；
+
+三兄弟人数变化，出现第四个敌人，三兄弟外貌互换，铁牛变矮，肥狗变瘦，瘦猴长出头发，出现第五把斧头，人物复制，分身，茶楼客人加入打斗；
+
+醉仙翁变高，体型差消失；
+
+茶楼消失，楼梯消失，二楼回廊消失，大灯笼消失，室外场景，现代建筑，破坏复原；
+
+硬切成黑屏，镜头瞬移，人物出画，低清晰度，卡顿，卡通渲染，动漫风格，3D 渲染。
+```
+
+</details>
+
+### Molten Saw-Chakrams vs. Abyssal Spiral Spear
+
+<img src="https://magivideo.me/collected-media/posters/molten-saw-chakrams.jpg" alt="Molten Saw-Chakrams vs. Abyssal Spiral Spear" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/molten-saw-chakrams/prompt.txt) · [原帖](https://x.com/iamzvai/status/2133766714542145720) · 作者：iamzvai
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+For @ Image1–@ Image7, extract ONLY the subject (no background); for @ Image8–@ Image10, extract ONLY the VFX and composition while strictly locking the environment to @ Image3; watermarks and text must NOT enter the frame; strictly FORBID firearms, blood-red liquid, and weapon swaps. @ Image1 Crimson-Ring War Sovereign: black-iron and deep crimson lacquered armor, dark-gold rib plates, and an eclipse visor with strictly NO horns, NO wings, and NO tail; dual-wielding @ Image4 (a pair of 1.2m black-iron crimson-gold toothed dual-ring chakram blades). Intrinsic body VFX: white-hot molten-gold kiln-crackle fractures crawling across wrists and chest, swirling dark-gold ember vortices, six levitating hexagonal shoulder plates orbiting continuously, struck frozen armor igniting into embers to dissolve and reconstruct within 0.2s, heat-wave refraction, and dense volcanic black smoke. @ Image2 Abyssal-Silver Spear Sovereign: platinum-silver streamlined plate armor, abyssal indigo-cyan pauldrons, and a streamlined visor with strictly NO horns, NO wings, and NO tail; wielding @ Image5 (a 2.6m abyssal-blue frost-silver tri-edged spiral heavy spear). Intrinsic body VFX: deep-indigo parallax starfields glowing through armor seams, deep ink-black high-pressure water film, rainbow-dispersion refractive barrier film, three cool-cyan 3D afterimage shells peeling off in place during high-speed blinks, living ice-cyan frost crystals creeping across enemy armor, and bright-blue caustic water ripples underfoot with every step. @ Image6 Armored War Bear: a 24m scorched-copper obsidian heavy-armored battle bear with massive claws and iron fangs. @ Image7 Armored Giant Whale: a 28m deep-blue mirror-silver armored giant whale with broad tail flukes. @ Image8 reference for dual-ring ricochet fire-grooves and Mach cones; @ Image9 reference for spiral hydro-drill steam blasts and frost-cracking; @ Image10 reference for the 50m ocean-crown detonation and shattering ring gallery finale.
+[Environment, Visual Quality & Strictly Zero Music] @ Image3 is the sole continuous live-action setting: a futuristic offshore circular tidal megadam beneath stormy cold-gold twilight, featuring a central pitch-black vortex shaft and wet black-basalt circular deck, ringed by massive titanium-steel turbine pillars and an arched frameless-glass control ring gallery, with a misty skyscraper metropolis in the distance—completely devoid of highways, cars, or suspension cables. Engineers inside the control ring gallery and behind seawall barriers take cover in real time; strictly NEVER cut away to standalone bystander shots. 16:9 24FPS Cinema 4D and UE5 path-traced semi-realistic 3D CG with Cooke creamy highlights and 1/4 Black Pro-Mist halation, over 60% deep-dark base paired with blinding self-luminous cores, full speed throughout with zero slow-motion or freezes. Strictly 100% FORBID any BGM, music, vocals, or subtitles throughout—preserve ONLY spatially shifting live physical combat SFX and roaring ocean-storm acoustics.
+[Act I: Circular Megadam Ricochet Saw-Chakrams & Living Frost Erosion (00.0–09.8s)]
+Shot 01 (00.0–01.4s) Dual-Ring First Clash: Rapid low push-in skimming the wet black circular deck beside the Abyssal-Silver Spear Sovereign. At Frame 0, molten-gold armor seams flare blindingly as the Crimson-Ring War Sovereign hurls its furiously spinning dual-ring chakram blades, ripping open triple transparent Mach cones straight in; raising its spear horizontally to hard-block, the Abyssal-Silver Spear Sovereign's rainbow-dispersion barrier bursts into RGB spiderweb crack-light while its high-pressure black water film flattens and splits across the scorching spinning rims in showers of gold-blue sparks, detonating a snow-white through-body shockwave ring behind it that blows out the outer glass railings as engineers inside the rear glass ring gallery dive flat clutching their heads. SFX: Resonant bell-like metallic clang of toothed rings striking spear → crystalline dispersion crack and shattering glass.
+Shot 02 (01.4–02.8s) Pillar Ricochet & Afterimage Shells: Mid-wide fast whip-pan chasing the deflected chakrams. Knocked off-line, the twin rings slam into two massive titanium-steel pillars exactly matching @ Image8, gouging molten-gold fire trenches and black-smoke rings as they curve back to slice the Abyssal-Silver Spear Sovereign's back while the Crimson-Ring War Sovereign charges in; detonating bright-blue caustic water ripples underfoot, the Spear Sovereign blinks abruptly sideways, peeling off three translucent cool-cyan glowing-edged 3D afterimage shells hovering in place that the converging twin chakrams instantly shred into a dazzling burst of stardust. SFX: Consecutive metallic shrieks of ricocheting chakrams gouging steel pillars → crystalline burst of shredded afterimage shells.
+Shot 03 (02.8–04.2s) Spiral Hydro-Drill & Living Frost Crystals: Tight close-up locked onto the spear-to-chakram contact point. Spinning into a fierce thrust, the Abyssal-Silver Spear Sovereign rotates its spiral heavy spear at blistering speed wrapped in a deep ink-black high-pressure hydro-drill, boring straight into the Crimson-Ring War Sovereign's chest-guarding right chakram—matching @ Image9, scorching dark gold hits black water exploding a scalding ash-white steam wall while living ice-cyan frost crystals surge rapidly off the spear tip up the War Sovereign's right arm and pauldron, flash-freezing white-hot molten seams segment by segment into brittle ice shells. SFX: High-frequency shriek of the spiral hydro-drill → explosive steam hiss and rapid brittle crackling of spreading living frost.
+Shot 04 (04.2–05.6s) Ember Reconstruction & Heavy-Fist Knockback: Lateral medium close-up locking onto right arm and breastplate. Blazing white-hot molten-gold rims ignite along the edges of the Crimson-Ring War Sovereign's frozen armor, dissolving the entire frozen plate into scorching dark-gold embers to shed the frost seal completely before reconstructing at light speed back into intact black armor within 0.2s! With zero pause, clamping both chakrams over its fists wreathed in volcanic black smoke and heat-wave refraction, it slams a crushing punch dead into the Abyssal-Silver Spear Sovereign's chest—platinum-silver armor visibly dents concave inward, starfield seams flicker wildly, and a snow-white through-body shockwave ring detonates out its back, flashing a single pitch-black gold-and-cyan crack impact frame (gone in a flash) as the Spear Sovereign blasts sideways fifteen meters. SFX: Roaring blaze of armor dissolving and reconstructing in embers → muffled iron thunder of denting chest plate and snapping through-body shockwave ring.
+Shot 05 (05.6–07.0s) Water-Plowing Brake & Plunge Into Vortex Shaft: Lateral tracking parallel to the backward-flying Spear Sovereign. Both silver war boots skim heavily across the flooded circular deck twice in succession, each touchdown plowing a multi-meter-high blue-silver water wall and rippling bright-blue caustics before the spear tip stabs deep into the wet basalt to brake abruptly; before pursuit arrives, the Abyssal-Silver Spear Sovereign vaults off the flexing spear shaft and dives straight into the central pitch-black ocean vortex shaft, throwing up a dark-blue curtain of spray. SFX: Consecutive booming water-plowing skims and stone-gouging scrape → deep muffled plunge into the dark ocean shaft.
+Shot 06 (07.0–08.4s) Locked Mega-Saw Triple Molten Arcs Into the Shaft: Low-angle downward shot along the shaft rim. Cracking basalt underfoot as it sprints to the rim, the Crimson-Ring War Sovereign locks both chakrams together into one giant spinning buzzsaw wheel, slashing three crescent molten-gold arc waves trailing black smoke and transparent Mach cones straight down into the shaft—slicing into the pitch-black raging waves to blast up 10-meter ash-white steam plumes as the soundscape drops abruptly into deep, hollow underwater pressure rumbles. SFX: Piercing air-ripping shriek of the giant buzzsaw wheel → muffled subterranean underwater steam explosions.
+Shot 07 (08.4–09.8s) 28m Armored Giant Whale Breaching the Shaft: Wide shot whipping rapidly upward to capture colossal scale. Deep underwater rumbles erupt as the central shaft blasts a 40-meter silver-black water pillar skyward—the 28m full-body @ Image7 deep-blue mirror-silver Armored Giant Whale breaches vertically out of the waves, its colossal hull smashing straight through all three molten-gold arc waves as a broad silver-blue pectoral fin shears through ten meters of titanium-steel rim railings bearing straight down onto the Crimson-Ring War Sovereign! SFX: Cataclysmic 40-meter ocean-column blast → deep resonant metallic whale cry and snapping steel railings.
+[Act II: 24m Armored War Bear Grappling 28m Armored Giant Whale (09.8–18.2s)]
+Shot 08 (09.8–11.2s) 24m Armored War Bear Lunging Through Smoke: Wide shot framing both the Crimson-Ring War Sovereign on the outer ring and the airborne Giant Whale. Vaulting backward onto the seawall parapet aided by its orbiting hexagonal shards, the War Sovereign slams both chakrams into the stone detonating volcanic black smoke and white-hot gold foil—the 24m full-body @ Image6 scorched-copper obsidian Armored War Bear roars into solid form on the same side; never pausing to pose, all four legs crack basalt as it charges at full speed like a mountain of dark bronze straight into the descending Giant Whale! SFX: Muffled ground-slam thunder of twin chakrams → earth-shaking roar of the Armored War Bear shattering concrete.
+Shot 09 (11.2–12.6s) Whale Tail Slam & Bear Hind-Legs Sinking Into Deck: Lateral wide shot locked tight on dual-behemoth contact. Twisting midair, the Armored Giant Whale whips its 10-meter metallic tail flukes downward wreathed in a high-pressure black tide; rearing upright on its hind legs, the Armored War Bear braces both colossal bronze claws wrapped in black smoke straight against the crushing tail—its massive arms shudder violently as mountainous weight presses both hind legs half a meter straight down into the concrete circular deck, detonating a 30-meter radial wave of sea spray and mist! SFX: Heavy thunderclap of 10-meter metallic tail flukes slicing air → crushing impact and concrete deck caving downward.
+Shot 10 (12.6–14.0s) Biting the Fin & Hurling Into the Giant Turbine Pillar: Dynamic mid-wide tracking following the throw. Clamping its iron fangs deep into the Armored Giant Whale's silver-blue dorsal fin in huge showers of sparks, the Armored War Bear heaves with its entire back, swinging the 28m Giant Whale sideways and slamming it brutally into a massive titanium-steel turbine pillar on the right! Waterfalls of white-hot sparks erupt on impact as the 10-meter-thick titanium-steel column visibly bends and warps, sending engineers inside the adjacent ring gallery diving flat in terror. SFX: Grinding metallic crunch of iron fangs biting silver scales → colossal muffled crash of a giant whale bending a turbine pillar.
+Shot 11 (14.0–15.4s) Point-Blank Hydro-Sonic Cannon Knocking Bear Skidding Back: Lateral wide shot capturing damage and braking. Pinned against the bent column, the Armored Giant Whale opens its heavy armored jaws and fires an 8-meter-wide abyssal ink-black high-pressure hydro-sonic cannon dead point-blank into the War Bear's chest! Vast chunks of bronze chest armor shatter outward in glowing copper shards as the 24m colossus bows sharply backward and skids over ten meters across the basalt circular deck, plowing two smoking deep trenches through the stone. SFX: Deep-sea thunderclap of the high-pressure hydro-sonic blast → harsh scraping screech of massive paws plowing basalt.
+Shot 12 (15.4–16.8s) Vaulting Off Behemoths · Hydro-Wings vs. Fire-Wheel Midair Charge: Tracking both protagonists ascending thirty meters above the vortex shaft. Springing off the Giant Whale's silver back, the Abyssal-Silver Spear Sovereign flares its starfield seams bright, unfurling 10-meter deep ink-black high-pressure water wings edged in cool silver; kicking off the War Bear's bronze fortress shoulder, the Crimson-Ring War Sovereign trails a 10-meter scorched-black white-hot saw-fire wake flanked by its six orbiting plates as both rocket head-on through the high-altitude downpour. SFX: Sharp metallic boot-kicks off heavy armor → howling gale of 10-meter water wings and spinning fire-chakrams tearing air.
+Shot 13 (16.8–18.2s) Triple High-Altitude Rapid Exchange & Landing on Gallery Roofs: Close lateral medium tracking following every strike. Amid pouring rain, both trade three blistering 0.4s-per-beat clashes: the spiral heavy spear stabs repeatedly dead into the chakram hubs, living ice crystals and swirling dark-gold embers detonating three transparent gold-and-blue sonic-boom rings; on the third clash both recoil sharply apart, touching down and cracking the roofs of the arched glass control ring galleries on opposite sides. SFX: Three blistering high-altitude metallic clangs and sonic booms → heavy boots cracking steel gallery roofs.
+[Act III: Midair Behemoth Collision, Core Detonation & 50-Meter Ocean Crown (18.2–30.0s)]
+Shot 14 (18.2–19.6s) 10-Meter Saw-Wheel Draining Energy & War Bear Leaping Skyward: Wide upward shot framing the Crimson-Ring War Sovereign atop the left gallery roof and the War Bear below. Jamming its locked giant buzzsaw wheel into a titanium roof slot, the War Sovereign violently funnels volcanic black smoke, swirling embers, and storm rain into a reverse spiral, erupting a furiously spinning 10-meter scorched-black white-hot eclipse wheel behind it that warps the air with heat haze; below, the Armored War Bear crushes stone steps underfoot and leaps straight skyward wrapped in dense smoke! SFX: Roaring vacuum vortex of the 10-meter spinning wheel → earth-shaking thunder of the giant bear launching off stone steps.
+Shot 15 (19.6–21.0s) Spiral Spear Hoisting Black Sea & Giant Whale Breaching Again: Wide cut to the Abyssal-Silver Spear Sovereign atop the right gallery roof and the central shaft. Spinning its spiral heavy spear into a roaring deep-blue hydro-drill, the Spear Sovereign siphons a 10-meter-thick swirling column of pitch-black seawater glowing with cool-cyan frost straight out of the vortex shaft to wrap around its blade; down in the shaft, the 28m Armored Giant Whale lets out a sky-shaking cry, riding the black surge vertically out of the water once more to intercept the leaping bear! SFX: Deafening oceanic roar of black seawater spiraling skyward → heavy bursting splash of the Armored Giant Whale breaching.
+Shot 16 (21.0–22.4s) War Bear & Giant Whale Point-Blank Midair Collision: Dynamic mid-wide tracking framing both colossi colliding midair. Thirty meters above the dam, the 24m Armored War Bear drives both scorched-copper claws wreathed in molten waves deep into the 28m Armored Giant Whale's silver-armored brow, ripping loose massive mirror-silver ice scales in bursts of icy-blue frost flakes; head-on, the Armored Giant Whale's steel jaws and high-pressure hydro-blast smash straight through the War Bear's thick left bronze pauldron, sending scorched copper plates and silver scales flying across the sky! SFX: Cataclysmic midair iron-and-scale collision thunder → screeching tear of thick bronze armor and silver scales ripping apart.
+Shot 17 (22.4–24.0s) Core-Breaching Deadlock & Vacuum Silence: Tight close-up locked onto the protagonists' ultimate impact point right between the clashing behemoths. The 10-meter scorched-black white-hot giant buzzsaw wheel locks dead head-on against the 10-meter ink-blue spiral hydro-frost spear—high-pressure black water flattens across the searing spinning wheel exploding sky-blotting white steam while molten-gold fractures and living ice crystals shred violently against each other, as all surrounding rain, whale cries, and thunder suck away abruptly for 0.15s into absolute vacuum silence! SFX: High-frequency shriek of locked buzzsaw and spiral spear → 0.15s absolute vacuum dead silence.
+Shot 18 (24.0–25.5s) Core Detonation & 50-Meter Ocean Crown: A single pitch-black impact frame of white-gold and icy-cyan radial fractures flashes past instantaneously! The very next instant the core detonates from dead center, blasting the camera backward via a 3D shockwave into an ultra-wide panorama of the entire megadam settling directly into the exact composition of @ Image10: a colossal 50-meter circular pitch-black silver-edged ocean crown erupts skyward from the central vortex shaft as a black-gold and dark-blue shockwave sweeps outward, blowing out the entire ring of arched frameless-glass gallery curtain walls simultaneously into a dazzling crystal waterfall! SFX: Sky-splitting core detonation ring → cataclysmic 50-meter ocean-crown water blast and cascading thunder of shattering glass.
+Shot 19 (25.5–27.0s) Dual Behemoth Disintegration & Turbine Pillar Collapse: Seamless ultra-wide continuation tracking the chain collapse. Rolling outward from near to far, the shockwave breaks both colossi apart: the 24m Armored War Bear fractures and dissolves into volcanic black smoke and glowing copper embers while the 28m Armored Giant Whale shatters into silver-blue frost feathers and dark oceanic rain; on the right, the bent 10-meter-thick titanium-steel turbine pillar snaps cleanly at its root and plunges into the vortex shaft heaving up dozens of meters of white spray while engineers behind gallery concrete walls crouch shielding their heads. SFX: Cascading disintegration bursts of both behemoths → thunderous metallic snap and massive ocean splash of the collapsing turbine pillar.
+Shot 20 (27.0–28.5s) Recoil Braking Through Glass Rain: Threading smoothly through pouring shattered glass, scalding steam, and falling curtains of seawater to track both combatants. On the left, the Crimson-Ring War Sovereign smashes through a low concrete barrier, jamming its dual-ring chakrams deep into the wet black-basalt deck to plow two smoking molten-gold scorch trenches to a hard stop as its six armor shards snap back onto its shoulders; on the right, the Abyssal-Silver Spear Sovereign skips both silver boots across the flooded deck spraying blue-silver arcs before stabbing its spiral heavy spear diagonally into cracked stone to halt solidly. SFX: Harsh screeching scrape of chakrams gouging basalt → heavy water-skimming impacts and steel stabbing stone.
+Shot 21 (28.5–30.0s) Stormy Megadam Staggered Standoff: Wide framing spanning the churning, steaming central vortex shaft settling smoothly. On the lower foreground cracked deck edge, the Crimson-Ring War Sovereign holds steady on one knee gripping its lightly smoking dual-ring chakrams as molten-gold armor seams dim gradually; high across the shaft atop the twisted titanium window frame of the shattered ring gallery, the Abyssal-Silver Spear Sovereign plants both boots firmly on the steel girder with its dripping spiral spear angled down as faint crackles of residual frost quiet across its armor. Staggered across distinct heights and facing squarely toward each other weapons ready, storm rain drums across the tidal megadam—concluding precisely at 30.00s. SFX: Echoing live ambience of torrential rain and raging tides resonating inside the vortex shaft (100% ZERO BGM or subtitles).
+Strictly NO subtitles generated on screen.
+```
+
+</details>
+
+### Rain on the Ridge
+
+<img src="https://magivideo.me/collected-media/posters/rain-on-the-ridge.jpg" alt="Rain on the Ridge" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/rain-on-the-ridge/prompt.txt) · [原帖](https://x.com/abulu8/status/2125950604694667400) · 作者：abulu8
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+That old-school Hong Kong kung fu vibe hits differently! 🥋🔥
+
+Created with MAGI-2 on @higgsfield_ai @higgsfield
+
+Seriously, MAGI-2 is addictive, it listens what we write, almost no iterations. 
+
+Prompt 👇
+
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。
+
+夜景是那个年代的摄影棚做法：深蓝色滤光的夜色，雨塔浇下的人造大雨，雨丝在逆光中呈亮白色的斜线；巷子里的灯笼与面摊的炉火提供暖橙色的点光源，与冷蓝的夜色形成强烈对比。硬光、强轮廓光，人物脸上有明显的油彩妆感，被雨水打湿后泛着光。
+
+所有特效都是实拍物理效果：吊威亚的腾跃与跨屋顶飞跃、真实碎裂飞溅的瓦片、兵器撞击的火星、溅起的水花。全片绝对没有能量光效、气功光或数字特效。
+
+声音是那个年代的后期配音质感：兵器碰撞声、瓦片碎裂声略微过响、过干净；每一次重击配一记鼓点；哗哗的雨声、巷子里面锅的咕嘟声与紧张急促的古筝配乐从第一帧贯穿到最后一帧。
+
+【沈孤鸿·铁扇书生】
+
+成年东亚男性，约二十八岁，身高 5 英尺 11 寸，身形修长匀称，肩背挺直，比例正常的成年男性体型。黑色长发在脑后束成一束，额前两缕湿发贴着脸颊；剑眉星目，神情沉静。淡青色书生长衫，外罩深灰色薄披风，黑色细腰带，被雨淋透后贴在身上。黑色布靴。
+
+兵器是一把铁骨折扇：十二根乌黑精铁扇骨，扇面白底黑字书法，展开时扇沿锋利。合拢时是一根短棍，展开时是一面扇形的盾。
+
+他冷静、优雅、干净利落。
+
+【鬼面·夜行刺客】
+
+成年东亚男性，身高 6 英尺 1 寸，身形精瘦修长，四肢细长，比例正常的成年男性体型。全身黑色紧身夜行衣，束袖，黑腰带。脸上戴一张白色鬼脸面具：惨白底色，两道上挑的黑色眉眼描线，嘴部一道咧开的红色裂口。面具后露出几缕凌乱的黑发。
+
+兵器是一对钢制双钩：每把钩长约三尺，钩头弯曲如月牙，护手处一片月牙形的刃。
+
+他快、诡、阴，专从刁钻角度勾、拉、劈。
+
+【体型比例·必须严格遵守】
+
+沈孤鸿 5 英尺 11 寸，鬼面 6 英尺 1 寸。鬼面略高、更瘦长。全程严格保持。
+
+【人体与兵器完整性·防变形·必须严格遵守】
+
+画面中每个人始终是两条手臂、两条腿、一个头，每只手五根手指，关节只在正常的方向弯曲。
+
+所有人的面孔在任何速度、任何角度下都保持稳定，五官不得拉伸、融化、错位或互换。鬼面的面具始终是一张完整的硬质面具，形状与图案不得变形，直到 27 秒被劈开。
+
+兵器是刚性的：折扇的十二根扇骨始终笔直、数量不变；双钩始终是两把，钩身不得弯曲、拉长、融化或变成别的形状。兵器始终握在手里，不得与手掌融合、不得穿过身体。
+
+两名打斗者的肢体不得缠绕在一起。每一次接触都是清晰的一击——出手、接触、分开，两个身体的轮廓在每一帧都清楚可辨。
+
+每个动作是一道干净的单一弧线，有明确的起点与终点。快，但每一帧都是一个完整、清晰、结构正确的身体。
+
+【场景：雨夜古镇屋顶】
+
+一座古镇的屋顶群，夜晚，大雨。
+
+层层叠叠的深灰色瓦片屋顶，坡度陡峭，雨水顺着瓦槽流下，屋檐边缘挂着水帘。屋脊上有翘起的檐角与陶制脊兽。屋顶之间有窄窄的巷子间隙。几处屋顶上立着砖砌烟囱。两座屋顶之间横拉着一根粗麻绳，挂着一排被雨淋湿的布幡。屋顶下方是狭窄的石板巷子，挂着红色纸灯笼，灯光从下方照上来，在湿瓦上反出一片片橙光。屋顶群的尽头是一座三层木结构钟楼，顶层挂着一口巨大的铜钟。
+
+【可破坏结构】瓦片、脊兽、檐角、烟囱、麻绳与布幡、钟楼木栏——全部可以被踩碎、劈飞、割断、撞穿。被踩碎的瓦片会滑落掉进巷子里。已损坏处永久保持。
+
+【刚性空间锚点】屋顶群的排列、两屋之间的麻绳、钟楼的位置、巷子里的灯笼与面摊，全片绝不漂移、消失或改变数量。
+
+【环境中的人·背景层·必须严格遵守】
+
+屋顶下方的巷子与周围的窗户里有几个过夜生活的镇上百姓，他们只存在于背景与中景，是环境的一部分：
+
+巷子里，一个面摊撑着油布雨棚，矮胖的老板系着白围裙在热气腾腾的锅前用长筷子捞面，两个穿粗布短衫的客人坐在矮凳上端碗吃面；一个瘦小的打更人戴斗笠、披蓑衣，提着灯笼、敲着竹梆子在巷子里走着；对面二楼一扇木格窗里亮着灯，一个白发老妇人坐在窗边纳鞋底。
+
+他们一开始各做各的事。随着瓦片从屋顶滑落砸进巷子、打斗声越来越响，他们陆续抬头往上看，反应写在下方的时间段里。
+
+人数固定：面摊老板一人、吃面客人两人、打更人一人、窗边老妇人一人，共五人，全片绝不增减。
+
+他们全程待在巷子里与窗户后，绝不上屋顶、绝不靠近两名打斗者、绝不加入打斗、绝不被兵器碰到。他们在画面中始终比打斗者小、离镜头更远，只在广角与俯拍镜头中出现，不给单独的特写。
+
+【全片从第一帧到最后一帧都是恶斗·必须严格遵守】
+
+第 0 帧已经在打。没有开场对峙、没有亮相。
+
+第 0 秒到第 30 秒，攻防与追逐一刻不停，任何一秒都不允许出现没有攻防或没有高速移动的画面。背景百姓的反应只在打斗的同一画面中发生，绝不打断打斗。最后一帧依然处在高速运动中。
+
+绝对禁止：对峙、凝视、站着不动、单独的表情镜头、僵持、蓄力、摆架势、慢动作、停顿、结尾的静止画面、定格。
+
+变焦急推只作为 0.3 秒的插入，插完立刻回到打斗。
+
+【屋顶的物理】湿瓦是滑的：急停与落脚时脚下有真实的打滑、瓦片碎裂、碎瓦顺坡滑落、水花溅起。每次跨越屋顶间隙都是一次真实的腾空飞跃，有起跳、滞空与落地冲击。扇子展开时扇开一片雨幕；双钩挥过时甩出一道水线；兵器相撞的火星在雨中溅开即灭。
+
+【密度】全片每秒 4—6 次清晰的攻防或追逐状态变化，下方每段写明了交击次数，必须全部打出来。速度快，但不是快进，不用模糊残影掩盖动作。
+
+【伤害等级 0】无血、无伤口。凶狠体现为：衣衫被钩破、兵器撞出火星、瓦片被踩碎、被震退滑行、险些滑下屋顶。
+
+【胜负】沈孤鸿赢：鬼面的双钩被打落，面具被劈成两半。
+
+【对白规则】本片没有任何台词、对白、旁白或内心独白。所有文字都是画面说明，绝对不得念出、不得配音。
+
+【运镜·七十年代武侠语法】
+
+不使用现代手持晃动与 FPV。使用：沿屋脊方向的横移跟拍；跨越间隙时的低角度仰拍；从高处俯拍屋顶群与巷子，交代位置与间隙；0.3 秒变焦急推插入。
+
+近景与广角交替：每一段贴身快打之后立即切回广角，让观众看清两人在哪个屋顶、离边缘多远、下方巷子里的百姓在做什么。
+
+━━━━━━━━━━━━━━━━━━
+
+【0.0—3.0 秒｜开打·八次交击】
+
+第 0 帧：固定低角度广角，雨夜屋顶，鬼面的双钩正从左右两侧勾向沈孤鸿的脖子——沈孤鸿"啪"地展开铁扇一挡，两只钩头同时撞在扇骨上，火星在雨中溅开即灭。
+
+紧接着：沈孤鸿合扇点向鬼面手腕，鬼面撤钩；鬼面左钩低扫脚踝，沈孤鸿抬脚，钩子刮碎一片瓦；右钩上撩，沈孤鸿仰身，钩尖擦过他的下巴前方；沈孤鸿合扇横砸鬼面的肩头，鬼面侧身卸开；鬼面双钩剪向他的腰，沈孤鸿展扇下压，压住双钩，借力后翻，落在屋脊上。
+
+画面下方的巷子里，面摊老板正在捞面，打更人敲着梆子慢慢走过，谁都没有抬头。
+
+每一次碰撞配一记鼓点。
+
+【3.0—6.0 秒｜屋脊·九次交击】
+
+横移跟拍，沿屋脊方向。
+
+两人在窄窄的屋脊上快打：鬼面左钩劈、右钩勾、左钩拉，沈孤鸿扇子开合连挡三下；鬼面一钩勾住扇沿往外拉，沈孤鸿顺势转身把钩带偏，两人分开；鬼面一脚踹来，沈孤鸿侧身让过，鬼面的脚踩碎一只陶脊兽，碎片滚下屋坡；沈孤鸿合扇连点鬼面胸口两下，鬼面连退两步，脚下打滑往屋坡下滑去——他把一只钩子勾在屋脊上稳住，翻身冲回屋脊。
+
+俯拍可见：脊兽的碎片掉进巷子，砸在面摊的油布雨棚上弹开。面摊老板举着长筷子抬头往上看，两个吃面的客人端着碗跟着抬头。
+
+【6.0—9.0 秒｜飞越巷子·七次交击】
+
+鬼面一钩横扫，沈孤鸿向后一跃——腾空跳过一条巷子的间隙，落在对面的屋顶上，脚下一滑，瓦片碎了一片。
+
+低角度仰拍，背景是雨夜天空：鬼面紧跟着腾空飞越巷子，双钩高举在空中劈下——沈孤鸿展扇上挡，钩刃撞在扇骨上，一串火星；鬼面落地即连攻：左钩、右钩、扫腿——沈孤鸿连格两下，跳起躲过扫腿；在空中一扇拍在鬼面的面具上，"当"的一声，鬼面的头被拍得偏向一侧，面具完好。
+
+两人在空中飞越巷子时，下方的打更人停下脚步，仰起斗笠，手里的梆子停在半空。
+
+【9.0—12.0 秒｜麻绳·七次交击】
+
+两人追打到横在两屋之间的麻绳旁。
+
+沈孤鸿跳上麻绳，在摇晃的绳子上向前奔跑，脚下布幡乱甩；鬼面追到绳边挥钩连砍两下，沈孤鸿在绳上左右跳躲；鬼面一钩割断一条布幡，布幡在雨中飘落，落向对面的木格窗；鬼面第四钩割断了麻绳——
+
+绳子断开的瞬间，沈孤鸿抓住断绳的一头荡了出去，在空中划过一道弧，双脚蹬中鬼面的胸口，鬼面倒飞出去，背部撞上一根砖砌烟囱，烟囱顶端的砖块崩落了几块。
+
+背景中，飘落的布幡擦过对面那扇亮灯的窗户，窗边的老妇人放下鞋底，推开窗探出头来。
+
+【12.0—15.0 秒｜连钩·九次交击】
+
+切回广角交代位置，再进入近景。
+
+鬼面从烟囱前弹起，把双钩的钩尾"咔"地扣在一起，连成一把两头带钩的长兵器，在身前抡成一个圆。
+
+近景快打：长钩左头横扫，沈孤鸿展扇挡；右头回扫，合扇格；长钩当头劈下，沈孤鸿侧身让过，长钩劈碎一大片瓦；鬼面抡钩扫下盘，沈孤鸿跳起；落地时一扇横削，鬼面竖钩挡住；两人分开半步，鬼面长钩直捅，沈孤鸿侧身，扇骨顺着钩杆滑下去，敲在鬼面的手指上，鬼面手一松，长钩脱手又被他另一只手抓回。
+
+【15.0—18.0 秒｜险境·八次交击】
+
+固定广角：鬼面抡着长钩连扫，把沈孤鸿一步步逼向屋檐边缘，正好在面摊的正上方。
+
+沈孤鸿退一步挡一下：挡、挡、挡——第四步，他的脚后跟已经踩在屋檐最边上，碎瓦从他脚边滑落，掉进下面的巷子，砸在面摊旁的灯笼上，灯笼剧烈晃荡。两个吃面的客人吓得同时从矮凳上站起来往后缩，面摊老板护着锅往后退。
+
+鬼面长钩全力横扫——沈孤鸿向后一仰，整个上半身探出屋檐之外，长钩从他胸口上方掠过；他借这一仰的势，单脚勾住屋檐翻转一圈，翻回屋顶上，落在鬼面身侧，一扇拍在鬼面的手肘上，鬼面的长钩扫了个空。
+
+【18.0—21.0 秒｜拆钩·八次交击】
+
+近景：沈孤鸿展开铁扇，扇骨卡进双钩相扣的连接处，用力一拧——"咔"的一声，扣子松开，长钩重新分成两把双钩。
+
+鬼面左右手各抓一把，从两侧同时攻来：左钩劈——沈孤鸿合扇格；右钩勾——他展扇挡；双钩同时剪——他后跃；鬼面追上来又是三钩连环，沈孤鸿连闪三下，最后一闪时他已经跳上了通往钟楼的屋顶。
+
+【21.0—24.0 秒｜钟楼·七次交击】
+
+横移跟拍。两人沿着屋顶一路追打到钟楼。
+
+沈孤鸿踩着屋檐纵身一跃，抓住钟楼二层的木栏翻了上去；鬼面紧随其后翻上来。两人在钟楼顶层的木栏边快打：鬼面右钩劈下，沈孤鸿侧身，钩子劈断一截木栏，木头掉进雨里；鬼面左钩横扫，沈孤鸿弯腰，钩子"当"地一声刮在大铜钟上，铜钟嗡嗡长鸣；沈孤鸿合扇连点鬼面左手腕两下，左钩脱手，旋转着飞出钟楼。
+
+俯拍可见：左钩翻转着坠进下方的巷子，"哆"地钉在打更人脚前一步远的石板缝里。打更人吓得一屁股坐在地上，梆子和灯笼都掉了。
+
+【24.0—27.0 秒｜破面·七次交击】
+
+鬼面只剩一把右钩，嘶吼着全力劈下。
+
+沈孤鸿展扇向上一托，接住钩刃，顺势一转扇面把钩子绞开；鬼面空出右手，转身一脚踹来，沈孤鸿侧身，那一脚踹在铜钟上，铜钟又是一声巨响；沈孤鸿合扇敲在鬼面的右手腕上，右钩也脱手，钉进钟楼的木柱里；鬼面空手扑来，沈孤鸿展扇——
+
+扇沿从鬼面的面具正中竖着划过。
+
+【27.0—30.0 秒｜收尾·仍在运动中】
+
+0.3 秒变焦急推插入：白色鬼脸面具沿着正中一道细线裂开。
+
+面具分成左右两半，从鬼面脸上滑落，翻转着飘向下方的巷子——露出面具后一张惊愕的、被雨水打湿的普通男人的脸。他捂着脸踉跄后退，脚下一滑，从钟楼的栏杆缺口处摔了出去，落在下方一座屋顶上，顺着湿瓦一路滑下去，跌进面摊旁边的一堆竹筐里，竹筐四散滚开。
+
+面摊的两个客人跳起来端着碗闪到一边；面摊老板举着长筷子目瞪口呆；对面窗边的老妇人捂住了嘴；坐在地上的打更人张大嘴仰头看着。
+
+沈孤鸿已经从钟楼上纵身跃下，在雨中飞越屋顶，一边飞跃一边"啪"地合上铁扇。
+
+最后一帧依然在运动中：沈孤鸿在大雨中凌空跃过面摊上方的巷子，披风在身后展开；两半白色面具在雨中翻转下坠；铜钟还在摇晃长鸣；下方巷子里的竹筐还在滚动，面摊的蒸汽还在升腾，几个百姓仰着头看着他飞过。横移跟拍随着他的飞跃持续移动，画面在运动中结束。
+
+━━━━━━━━━━━━━━━━━━
+
+【全局约束】
+
+masterpiece, highest quality，1970 年代香港武侠片质感。
+
+两名打斗者：沈孤鸿始终是淡青长衫深灰披风束发；鬼面始终是黑色夜行衣，白色鬼脸面具在 27 秒前全程戴着。
+
+背景百姓始终是五人：面摊老板、两名吃面客人、打更人、窗边老妇人。他们全程只在巷子与窗户里，绝不上屋顶、绝不靠近打斗者。
+
+兵器只有一把铁扇与一对双钩。双钩在 12—18 秒相扣为长兵器，18 秒被拆开；左钩在 23 秒飞落巷子钉在石板上，右钩在 26 秒钉入木柱。
+
+所有人物的面孔、肢体与兵器全程结构稳定，绝不变形。
+
+破坏只能单向累积，必须由实际接触触发。体型差全程保持。
+
+全片 30 秒无任何静止时刻，最后一帧处于运动中。
+
+【负面提示词】
+
+面部变形，面部融化，五官错位，五官拉伸，换脸，脸部抖动，表情扭曲失真，面具变形，面具图案改变，面具提前破裂，面具消失；
+
+肢体变形，肢体扭曲，多手，多腿，多指，少指，关节反向弯曲，肢体缠绕在一起，两个身体融合，身体穿模，手臂穿过身体，人体比例异常，身体拉长，躯干扭曲；
+
+兵器变形，扇骨弯曲，扇骨数量变化，双钩弯曲，双钩拉长，双钩融化，兵器与手掌融合，兵器穿过身体，兵器凭空出现或消失，兵器复制，出现第三把钩；
+
+背景人物数量变化，背景人物复制，路人上屋顶，路人靠近打斗者，路人加入打斗，路人被打到，路人被钩子击中，路人特写，路人面部变形，路人与环境融合，人群拥挤，出现第六个百姓；
+
+画面闪烁，帧间抖动，形体在帧间漂移，人物在帧间变换形状，模糊残影掩盖动作，快进感，跳帧加速；
+
+开场对峙，亮相，对视，凝视，站着不动，单独的表情镜头，变焦急推超过 0.3 秒，僵持，蓄力，摆架势，停顿，节奏缓慢，打斗中断，一招一停，互相等待，全片慢动作，结尾静止，定格帧，最后一帧静止；
+
+能量光效，气功光，发光武器，数字特效，CGI 质感，粒子特效；
+
+现代数字摄影质感，饱和鲜艳的现代调色，手持晃动，FPV 运动，无人机镜头；
+
+流血，伤口，死亡；
+
+台词，对白，旁白，字幕，人名字幕，Logo，水印；
+
+体型差消失，沈孤鸿比鬼面高；
+
+雨停，白天，晴天，屋顶消失，钟楼消失，面摊消失，现代建筑，室内场景，破坏复原；
+
+硬切成黑屏，镜头瞬移，人物出画，低清晰度，卡顿，卡通渲染，动漫风格，3D 渲染。
+```
+
+</details>
+
+### Robot Boxing
+
+<img src="https://magivideo.me/collected-media/posters/robot-boxing.jpg" alt="Robot Boxing" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/robot-boxing/prompt.txt) · [原帖](https://x.com/antonyaigc/status/2127139196637000136) · 作者：antonyaigc
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+电影级1080p，16:9，一场高端未来感机器人拳击赛，在一座巨大的工业竞技场内举行。两台健壮的人形机器人在一个发光的圆形拳台内对峙。一台机器人呈白色与镀铬色，另一台则是哑光黑色，配有橙色发光细节。它们以极快却真实可信的节奏交替出拳，打出组合拳：刺拳、格挡、闪避、身体移动、反击拳和旋转打击。它们的双脚始终与地面保持真实的接触，每个动作都有令人信服的机械重量感。镜头以富有动感的体育电影摄影手法环绕拳台移动，交替呈现全景、机械拳头的特写、慢动作撞击瞬间和跟拍镜头。观众仅以抽象剪影的形式出现。没有可见的损伤或血腥场面。超高清，色彩鲜明，逼真的金属质感，富有戏剧性的竞技场灯光。
+```
+
+</details>
+
+### School Hallway Zombie Escape
+
+<img src="https://magivideo.me/collected-media/posters/school-hallway-zombie.jpg" alt="School Hallway Zombie Escape" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/school-hallway-zombie/prompt.txt) · [原帖](https://x.com/chandrapie/status/2126314962343833949) · 作者：chandrapie
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+한국 좀비 아포칼립스 — 11초 탈출 장면
+
+영상 형식: 11초, 16:9 와이드스크린, 극사실적인 한국 실사 좀비 스릴러.
+
+연출 스타일: 빠르고 긴박하며 공포감 넘치는 시네마틱 액션. 모든 움직임은 자연스럽고 물리적으로 현실적이어야 한다.
+
+등장인물 및 연속성
+
+한국 고등학생 생존자 5명: 여학생 2명과 남학생 3명.
+
+다섯 명 모두 동일한 한국 고등학교 교복을 착용한다. 얼굴, 헤어스타일, 체형, 교복과 가방은 모든 장면에서 일관되게 유지한다.
+
+배경에는 수백 명의 감염된 학생들이 등장하며 학교 복도를 가득 메우고 있다. 추가적인 건강한 학생은 등장하지 않는다.
+
+장소
+
+현대적인 한국 고등학교의 긴 복도. 양쪽에는 교실 문과 큰 유리창이 있고, 복도 끝에는 문이 열린 교실이 있다.
+
+장면별 타임라인
+
+0–3초 — 좀비들의 추격
+
+카메라는 복도에서 뒤로 이동하는 와이드 트래킹 숏으로 시작한다.
+
+다섯 명의 생존자가 카메라를 향해 전력으로 달려온다.
+
+그들의 뒤로 수백 명의 감염된 학생들이 복도 전체를 가득 채우며 무섭게 추격한다.
+
+한 여학생이 달리면서 뒤를 돌아보고, 엄청난 수의 좀비를 발견하자 극도의 공포에 빠진다. 다른 친구들은 멈추지 말라고 외치며 계속 달린다.
+
+3–7초 — 한 명의 친구가 붙잡히다
+
+카메라는 옆으로 이동하며 달리는 다섯 명을 따라간다.
+
+네 명의 학생이 열린 교실 안으로 급히 뛰어 들어간다.
+
+마지막에 남은 남학생 한 명이 뒤처진다.
+
+갑자기 좀비 한 명이 그의 가방을 붙잡고 뒤로 잡아당긴다. 남학생은 필사적으로 친구들에게 손을 뻗는다.
+
+여학생 한 명이 돌아서서 그를 구하려 하지만, 여러 좀비가 남학생을 둘러싼다.
+
+다른 남학생이 여학생을 붙잡고 교실 안으로 끌어당긴다.
+
+교실 문이 세게 닫힌다.
+
+7–11초 — 탈출구는 없다
+
+교실 안에 남은 네 명의 생존자가 문에서 천천히 뒷걸음질 친다.
+
+좀비들이 교실 문을 거칠게 두드리며 밀어붙인다. 문이 심하게 흔들리기 시작한다.
+
+그 순간, 생존자들 뒤쪽 창문 너머로 또 다른 감염자들이 다가오는 모습이 보인다.
+
+카메라는 네 명의 공포에 질린 얼굴을 향해 천천히 다가간다.
+
+정확히 11초에 화면이 검게 전환된다.
+
+카메라 및 영상 연출
+
+- 인물들의 이동 방향과 위치를 모든 장면에서 일관되게 유지한다.
+- 와이드 트래킹 숏, 절제된 측면 트래킹 숏, 천천히 다가가는 클로즈업을 사용한다.
+- 다섯 명의 생존자를 명확하게 구분할 수 있어야 한다.
+- 달리기, 넘어짐, 붙잡기, 끌려가는 동작은 현실적인 물리 법칙을 따른다.
+- 좀비들은 공격적이고 빠르게 움직이지만 실제 인간의 움직임을 기반으로 한다.
+- 여러 주요 동작을 동시에 겹치지 않는다.
+- 자연스러운 한국인의 얼굴과 사실적인 인체 비율.
+- 한국 고등학교 특유의 형광등 조명, 현실적인 그림자와 깊이감.
+
+사운드 디자인
+
+수많은 발소리, 가까워지는 좀비들의 발걸음, 거친 좀비 신음, 숨 가쁜 호흡, 여학생의 비명, 찢어지는 가방 소리, 교실 문을 강하게 두드리는 소리.
+
+한국어로 짧고 자연스러운 대사를 사용한다. 대사는 긴박한 주변 소리에 자연스럽게 묻히도록 한다.
+
+엄격한 생성 제한 사항
+
+- 염력이나 초능력 없음.
+- 초자연적인 능력 없음.
+- 로맨스 장면 없음.
+- 불필요한 슬로모션 없음.
+- 무작위 카메라 회전 없음.
+- 순간이동이나 갑작스러운 장소 변경 없음.
+- 주인공 복제 없음.
+- 얼굴과 교복 변경 없음.
+- 추가적인 건강한 학생 없음.
+- 왜곡된 팔다리나 비현실적인 신체 움직임 없음.
+- 공중에 떠다니는 인물 없음.
+- 물리적으로 불가능한 동작 없음.
+
+최종 결과: 다섯 명의 친구가 좀비들에게 쫓기며 교실로 도망치고, 그중 한 명의 남학생이 붙잡힌다. 남은 네 명은 교실 안에 갇히고, 수백 명의 감염자들이 점점 가까워진다. 11초 동안 긴장감과 공포가 끊이지 않는 극사실적인 한국 좀비 생존 장면.
+```
+
+</details>
+
+### Shinobi vs Giant Samurai
+
+<img src="https://magivideo.me/collected-media/posters/sucker-punch-shinobi.jpg" alt="Shinobi vs Giant Samurai" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/sucker-punch-shinobi/prompt.txt) · [原帖](https://x.com/neuralshockwave/status/2127076675955327176) · 作者：neuralshockwave
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create a 30-second, 1080p ultra-photorealistic live-action Japanese supernatural martial arts battle featuring Hollywood-level action choreography, breathtaking cinematography, realistic physics, and spectacular practical-feeling VFX.
+
+OPENING SCENE: Use the blonde female as main reference. Rain falls heavily as she faces a gigantic masked samurai warrior wearing dark ancient armor and carrying an enormous katana. Both prepare to attack.
+
+SCENE 1 – THE FIRST ATTACK: The masked samurai suddenly charges at incredible speed, swinging his massive katana toward her. She narrowly dodges, sliding beneath the blade as it smashes into the stone ground, sending fragments flying everywhere. She immediately launches a spinning kick toward his helmet, followed by a rapid combination of punches and elbow strikes. The camera follows every movement with dynamic tracking shots and brief cinematic slow motion.
+
+SCENE 2 – SWORD VS SHINOBI: The samurai unleashes a relentless series of powerful sword attacks. She dodges, blocks, and deflects each strike using her short black ninja blade. Sparks explode whenever their weapons collide. They exchange lightning-fast attacks, jumping across broken temple pillars and fighting through clouds of dust and rain. Every strike carries believable weight and physical impact.
+
+SCENE 3 – SUPERNATURAL POWER: The samurai raises his sword, releasing a gigantic wave of dark supernatural energy. She crosses her arms to defend herself, but the impact launches her backward through an ancient wooden structure. She lands on one knee, slowly rises, wipes the rain from her face, and forms precise ninja hand seals. Her eyes become intensely focused as powerful winds surround her.
+
+SCENE 4 – EPIC COUNTERATTACK: She suddenly disappears in a burst of black smoke. Multiple shadow clones emerge from different directions, attacking the samurai simultaneously. He desperately blocks their attacks, spinning his sword in every direction. The real woman appears above him, performing an incredible aerial spinning kick that sends him crashing through a massive stone gate.
+
+FINAL SCENE – THE FINISHING BLOW: As the samurai struggles to stand, she appears directly in front of him with unbelievable speed. She performs a powerful combination of three rapid strikes before delivering a devastating final kick to his chest. A massive shockwave erupts, sending rain, dust, broken stones, and leaves flying outward. The samurai's sword falls from his hand as he collapses onto the wet battlefield.
+
+ENDING SHOT: The female shinobi calmly turns away from her defeated opponent. Her long black hair moves naturally in the wind as she walks through the ruined temple courtyard. The camera slowly pulls backward, revealing the destroyed battlefield beneath the moonlight.
+
+VISUAL STYLE: AAA Hollywood live-action action movie, ultra-photorealistic Japanese dark fantasy, realistic human anatomy, authentic martial arts choreography, physically accurate weapon movements, detailed facial expressions, realistic skin textures, natural hair and clothing physics, cinematic rain simulation, dramatic moonlight, volumetric smoke, explosive debris, realistic sword sparks, dynamic camera tracking, carefully timed slow motion, seamless scene transitions, consistent character identity throughout.
+
+AUDIO: No background music, narration, subtitles, or unnecessary dialogue. Only realistic sword clashes, punches, kicks, footsteps, heavy breathing, rain, thunder, debris impacts, and powerful supernatural sound effects.@material:826497 @material:826499 @material:826501
+```
+
+</details>
+
+### The Last Escape: Seoul
+
+<img src="https://magivideo.me/collected-media/posters/seoul-last-escape.jpg" alt="The Last Escape: Seoul" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/seoul-last-escape/prompt.txt) · [原帖](https://x.com/chandrapie/status/2126752375281164494) · 作者：chandrapie
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+THE LAST ESCAPE: SEOUL
+
+FORMAT: 30-second ultra-realistic Korean zombie-apocalypse action sequence. High-budget Hollywood disaster-thriller cinematography, 4K, 24fps, 16:9 widescreen. Extremely fast-paced, physically demanding survival action with continuous character and environmental continuity.
+
+MAIN CHARACTER
+
+A young adult Korean woman with a consistent recognisable face, athletic build and long black hair tied in a high ponytail. She wears a fitted charcoal-grey jacket, black cargo trousers and black combat boots.
+
+Her clothing becomes progressively torn, dusty and stained throughout the sequence. Her hair becomes increasingly dishevelled. Her facial expressions must show genuine terror, exhaustion, desperation and determination.
+
+THE ZOMBIE HORDE
+
+A massive swarm of infected people wearing ordinary office clothing, torn business suits, shirts and everyday urban outfits.
+
+Hundreds of zombies flood the corridors, staircases and surrounding floors. They sprint, stumble, climb over obstacles, smash through glass and desperately reach for the woman.
+
+Their movement is aggressive, chaotic and unpredictable. They must actively pursue her rather than stand motionless in the background.
+
+No cartoon zombies. No excessive gore.
+
+ENVIRONMENT
+
+A massive modern skyscraper in Seoul, South Korea, during a catastrophic zombie outbreak.
+
+The building is burning and structurally collapsing. Multiple floors are engulfed in flames. Glass facades shatter, concrete ceilings collapse, steel beams twist, thick black smoke fills the corridors and burning debris rains down.
+
+The destruction must be visible throughout the entire sequence.
+
+RESCUE HELICOPTER
+
+A dark olive-green military rescue helicopter with realistic proportions, spinning rotors and an open side door.
+
+A professional pilot wearing a flight helmet actively controls the helicopter. A rescue crew member wearing a safety harness is positioned at the open doorway, ready to physically pull the woman inside.
+
+---
+
+TIMESTAMPED ACTION SEQUENCE
+
+0–4 SECONDS | THE HORDE
+
+Wide establishing shot of a burning Seoul skyscraper.
+
+Inside the building, the Korean woman sprints through a smoke-filled office corridor. Behind her, an enormous horde of infected office workers floods through the entrance, knocking over desks and smashing glass partitions.
+
+She looks over her shoulder and sees hundreds of infected people approaching. Her eyes widen in terror. She accelerates as flames spread across the ceiling.
+
+4–8 SECONDS | THE COLLAPSE
+
+She reaches a corridor where the floor suddenly breaks apart. She jumps over a massive collapsing section, barely catching the opposite ledge with both hands.
+
+Her legs swing over the open shaft. Zombies crowd the broken edge behind her, reaching down toward her.
+
+She struggles, kicks against the wall and pulls herself up just as concrete crashes into the shaft below.
+
+8–12 SECONDS | SURROUNDED
+
+She runs into an unfinished office floor and finds zombies emerging from two different doorways.
+
+She changes direction, jumps onto a desk, climbs across a row of overturned furniture and dives through a shattered glass partition.
+
+A zombie catches her jacket. She twists violently, tears free and falls hard onto the floor.
+
+She scrambles back up as the horde crashes through the partition behind her.
+
+12–16 SECONDS | THE STAIRCASE
+
+Handheld tracking shot from behind.
+
+She races down a concrete staircase while dozens of zombies pour down the steps above her.
+
+One grabs her ankle. She falls forward, slides several steps and desperately kicks free.
+
+A burning ceiling section collapses onto the staircase, temporarily separating her from the horde.
+
+She struggles to her feet, limps briefly and pushes through an emergency exit onto an exposed upper construction floor.
+
+16–19 SECONDS | THE DEAD END
+
+She reaches an exterior maintenance platform.
+
+Suddenly, a group of zombies bursts through the window behind her. More infected emerge from an adjacent doorway, cutting off her escape.
+
+She backs toward the platform edge, breathing heavily, visibly terrified.
+
+A section of the building collapses below her.
+
+In the distant sky, a dark olive-green military rescue helicopter is already approaching the burning skyscraper.
+
+19–22 SECONDS | THE RESCUE ARRIVES
+
+Cut to cockpit close-up.
+
+The pilot spots the woman trapped on the exterior platform. He turns the helicopter toward her and carefully approaches the building.
+
+Wide aerial shot: the helicopter flies through smoke and drifting debris. Its rotors spin powerfully.
+
+The rescue crew member opens the side door, secures their safety harness and leans out, searching for the woman.
+
+22–25 SECONDS | ONE LAST OBSTACLE
+
+The helicopter moves alongside the platform and remains clearly visible.
+
+The rescue crew member reaches out toward her.
+
+But the zombies have reached the platform. Several grab her trousers and jacket as she tries to escape.
+
+She falls to her knees, kicks one infected person away and desperately pulls herself toward the helicopter.
+
+The pilot struggles to maintain position as smoke and strong wind buffet the aircraft.
+
+25–28 SECONDS | THE IMPOSSIBLE JUMP
+
+She finally breaks free and runs at full speed toward the helicopter.
+
+The platform begins collapsing beneath her feet.
+
+She jumps across the dangerous gap toward the open helicopter doorway.
+
+For a brief moment, she hangs in the air above the burning building.
+
+The rescue crew member stretches out with both arms, catches her forearm and pulls with all their strength.
+
+Her body swings against the doorway before she is dragged completely inside.
+
+Show the entire rescue physically and continuously.
+
+28–30 SECONDS | SHE MAKES IT
+
+Interior cabin shot.
+
+She collapses onto the helicopter floor, gasping for air. The rescue crew member pulls her away from the open door.
+
+The pilot immediately banks away from the skyscraper.
+
+Exterior aerial shot: the helicopter escapes as the upper floors of the burning building collapse behind it.
+
+The woman looks through the open doorway at the enormous zombie horde below.
+
+Cut to black.
+
+---
+
+CAMERA DIRECTION
+
+- Shaky handheld pursuit shots to create panic.
+- Low-angle shots showing the enormous zombie horde.
+- Top-down shots showing her surrounded by infected people.
+- Tight close-ups of terrified facial expressions.
+- Fast tracking shots during running and climbing.
+- Slow-motion only for the most dangerous jumps.
+- Wide aerial shots showing the burning skyscraper and helicopter.
+- Cockpit shots showing the pilot actively manoeuvring.
+- Exterior shots showing the rescue crew physically pulling her inside.
+
+SOUND DESIGN
+
+Continuous zombie growling, screaming, running footsteps, heavy breathing, collapsing concrete, glass breaking, explosions, roaring flames, helicopter rotors and intense orchestral action music.
+
+The soundtrack should build continuously, reaching its highest intensity during the final jump.
+
+STRICT PRODUCTION RULES
+
+1. Zombies, not masked men or armed pursuers.
+2. The horde must be large, aggressive and continuously pursuing her.
+3. The woman must face multiple obstacles and near-failures.
+4. She must visibly struggle, fall, get grabbed and fight to escape.
+5. The audience must feel that she could be caught at any moment.
+6. The skyscraper must visibly burn and collapse throughout.
+7. The helicopter must appear at 16–19 seconds and remain visible during the rescue.
+8. The pilot must actively position the aircraft and help the rescue crew.
+9. The rescue crew must physically catch and pull her into the helicopter.
+10. The woman must be completely inside before the aircraft departs.
+11. Preserve the same face, hairstyle, clothing, zombies and helicopter throughout.
+12. Realistic gravity, stunt choreography, fire, debris and aircraft physics.
+13. No sudden teleportation, unexplained transitions, cartoon effects, text or watermark.
+
+FINAL MOOD: Terrifying, desperate, relentless survival action. She is pushed to her absolute physical limits, repeatedly comes close to being caught, but finally makes it to the rescue helicopter.
+```
+
+</details>
+
+### Time to Fight: Nobody's Getting Out of Here
+
+<img src="https://magivideo.me/collected-media/posters/time-to-fight-ink-god.jpg" alt="Time to Fight: Nobody's Getting Out of Here" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/time-to-fight-ink-god/prompt.txt) · [原帖](https://x.com/iamzvai/status/2133744059114045727) · 作者：iamzvai
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Use @ Image1 as the sole appearance reference for the Tolling-Bell Ink God (character only, no background): heavy brutalist volcanic dark-gray rock-steel plate armor, hammered antique-bronze sonic resonance vents, deep ink-jade waist plaque, and an antique-bronze obsidian vertical-slit visored helmet with strictly NO horns, NO wings, and NO tail; wielding @ Image4 (a 2.4-meter black-iron and antique-bronze hexagonal resonant great-bell heavy warhammer, pure cold weapon, strictly NO firearms). Intrinsic body VFX: clear visible transparent air sonic-wave ripple tremors pulse at high frequency from the warhammer and shoulder resonance vents upon exerting force; white-hot molten-copper kiln-crackle fractures crawl in real time from both wrists across the breastplate; six small antique-bronze resonance plates detach to hover and vibrate at high frequency around the shoulders; dense deep-charcoal volcanic black smoke billows continuously from the shoulder vents.
+Use @ Image2 as the sole appearance reference for the Mirror-Abyss Shadow-Weaver (character only, no background): ultra-slender, razor-sharp liquid-silver obsidian folding-mirror armor, deep midnight-violet mechanical ribs, an asymmetrical liquid-silver obsidian half-cracked visored helmet, and strictly NO horns, NO wings, and NO tail; dual-wielding @ Image5 (a pair of 1.5-meter liquid-silver obsidian folding-mirror twin straight long blades, pure cold weapons, strictly NO firearms). Intrinsic body VFX: a highly reflective liquid-mercury mirror film flows in real time across the entire obsidian armor surface clearly reflecting the rainy skyscrapers; every high-speed blink peels off two to three 3D shattered-mirror afterimage silhouettes with RGB-dispersed edges in place; upon impact or passing through mirrors, armor edges erupt with cool-silver electric-violet Fresnel rim glow and dark-violet mirror shards.
+Use @ Image6 as the sole summon appearance reference for the Clockwork Shadow-Owl (appearance only, no background): a 20-meter-tall full-body obsidian and antique-bronze mechanical giant horned owl featuring a raptor iron beak, hammered antique-bronze mechanical wings, and colossal bronze talons—strictly NOT a dragon.
+Use @ Image7 as the sole summon appearance reference for the Mirror-Abyss Puppet (appearance only, no background): a 22-meter-tall full-body liquid-silver obsidian polyhedral six-armed puppet colossus featuring six complete, independent folding-mirror armored long arms and a half-cracked mirrored helmet—strictly ZERO strings and ZERO chains.
+Throughout the entire film, strictly FORBID outfit changes, weapon swaps, dragons, tails, firearms, suspension chains/cables, or blood-red liquid; any watermarks or text on reference images must NOT enter the frame.
+[Sole Futuristic Skyscraper Canyon Environment, Elevator Citizens & Strict No-Music Rule] The environment of @ Image3 is the sole continuous 3D live-action setting for the entire film: a futuristic vertical skyscraper abyss canyon atrium beneath stormy twilight—completely devoid of highways, cars, spanning bridges, or traditional suspension cables. Flanking left and right are rain-soaked dark glass curtain-wall skyscrapers plunging hundreds of meters straight down, with sleek panoramic sightseeing maglev glass elevator cabins gliding along rigid vertical brushed titanium-steel guide rails mounted tight against the facades; staggered along the mid-to-lower levels are cantilevered frameless glass viewing terraces; at the very bottom lies a bottomless pitch-black rainwater reservoir. Futuristic urban commuters in minimalist dark trench coats react in real time inside the sightseeing glass elevator cabins and behind the viewing terrace glass doors, crouching low in terror—strictly NEVER cut away to standalone bystander shots. Overall visual aesthetic is a 16:9 theatrical-grade 24FPS high-end realistic 3D CG film rendered with Cinema 4D and Unreal Engine 5 path tracing, Cooke lens creamy highlights and natural 1/4 Black Pro-Mist halation, razor-sharp visual contrast between coarse black-gray antique bronze and sleek liquid-silver dark violet, and rock-steady color grading with zero hue shifts. [Audio Ironclad Rule]: From 00.00s to 30.00s, strictly 100% FORBID any BGM, orchestral music, strings, percussion, vocal choir, dialogue, or subtitles! The soundscape shifts dynamically strictly with spatial physics (howling high-altitude freefall wind → deep muffled metallic impact on the glass elevator roof → low-frequency great-bell sonic hum → 0.15 seconds of absolute vacuum silence → cascading waterfall shatter across fifteen floors of curtain-wall glass → deep hollow underwater thunder upon plunging into the reservoir)—preserving 100% high-penetration live physical combat SFX and stormy crowd ambience!
+[Act I: Skyscraper Canyon High-Altitude Freefall Mirror Ambush & Recoil Elevator Drop (00.0–09.8s | 7 Precise Micro-Shots)]
+Shot 01 (00.0–01.4s | High-Altitude Vertical Freefall Opening · Mirror-Rift Blind-Spot Ambush): Plunging vertically tight rear-side of the freefalling Tolling-Bell Ink God as hundreds of meters of flanking skyscraper glass curtain walls streak furiously upward. On Frame 0, both are already plummeting at terminal speed a hundred meters up inside the skyscraper canyon—half a meter behind the Tolling-Bell Ink God, empty air tears abruptly open into an angled suspended shattered obsidian liquid-silver mirror rift gate exactly matching @ Image8, from which the Mirror-Abyss Shadow-Weaver's 1.5-meter liquid-silver straight long blade thrusts out without warning straight for the back of the Ink God's neck! Shoulder resonance vents erupting dense char-black volcanic smoke, the Tolling-Bell Ink God whips both wrists back to hard-parry the blade tip as cool-silver mirror shards and white-hot copper sparks explode outward, flashing a single pitch-black gold-and-violet impact frame (gone in a flash). SFX: Howling high-altitude freefall wind → crisp glass burst of a tearing mirror rift and resonant steel clang.
+Shot 02 (01.4–02.8s | Backhand Great-Bell Warhammer Smash · Shattered-Mirror Afterimage Blasting Through Glass Terrace): Lateral medium close-up hugging the midair counterattack chain. Molten-copper kiln-crackle fractures flaring bright along its right arm, the Tolling-Bell Ink God whips its 2.4-meter great-bell heavy warhammer in a full backhand arc—the hammer face wrapped in transparent air tremor ripples slams dead into the crossed twin blades of the Mirror-Abyss Shadow-Weaver emerging from the mirror gate; both liquid-silver armored arms flex visibly under crushing load as a snow-white through-body sonic ring explodes out its back, blasting it sideways straight through the frameless glass railings of a cantilevered viewing terrace on the right! Inside the terrace's rear glass door, futuristic citizens in minimalist trench coats cry out and crouch clutching their heads. SFX: Deep low-frequency bell toll of the warhammer cleaving air → explosive snap of a through-body shockwave ring and shattering terrace glass railings.
+Shot 03 (02.8–04.2s | Consecutive Shattered-Glass Braking · Liquid-Mercury Dive Into Curtain Wall): Tracking laterally tight alongside the Mirror-Abyss Shadow-Weaver skidding across the shattered glass terrace. Both chrome-heeled combat boots scrape heavily across broken glass twice in succession to kill momentum, instantaneously peeling off three 3D shattered-mirror afterimage silhouettes with RGB-dispersed edges in place; flaring its liquid-mercury mirror film to maximum sheen across its entire body, the true form dives headfirst without a split-second pause straight into the rain-wet black glass skyscraper curtain wall beside it, melting seamlessly like mercury into the building's glass reflection and vanishing! SFX: Harsh screeching scrape of boots grinding shattered glass → high-frequency liquid crystalline hum of a body sinking into glass.
+Shot 04 (04.2–05.6s | Triangular Folding-Mirror Cage · Synchronized Three-Way Blind-Spot Piercing): Wide upward shot framing the plummeting Tolling-Bell Ink God as a mirror trap snaps shut. Icy-violet prismatic ripples suddenly shimmer in the air all around the falling Ink God as three massive, jagged obsidian liquid-silver mirror rift gates snap shut in a tight triangle sealing off every escape angle exactly matching @ Image8! Blinding liquid-silver twin blades burst simultaneously out of all three dark mirrors from left, right, and dead ahead, raking hard across the Tolling-Bell Ink God's volcanic rock-steel pauldrons in three blinding showers of dark-gold sparks and RGB-dispersed mirror shards! SFX: Crisp high-frequency resonance of three spatial mirrors locking shut → rapid cascading metallic shrieks of triple blades scraping heavy black armor.
+Shot 05 (05.6–07.0s | Redirected Force · Mirror-Reflected Warhammer Blasting Ink God's Own Back): Lateral close-up locked tight on the exact instant the warhammer hits the mirror face, delivering the full spatial rebound cause-and-effect! Roaring under the triple ambush, the Tolling-Bell Ink God swings its 2.4-meter great-bell heavy warhammer straight into the front black mirror—the hammerhead sinks straight through the mirror and vanishes, and 0.1 seconds later that exact same warhammer shockwave packed with white-hot molten-copper force erupts out of the black mirror directly behind the Tolling-Bell Ink God, slamming square into the center of its own back armor! The heavy dorsal plate dents visibly inward as a colossal dark-gold through-body shockwave ring detonates behind it, flashing a single pitch-black white-gold crack impact frame (gone in a flash), blasting the Ink God downward like a cannonball straight toward the canyon depths! SFX: Eerie vacuum gulp as the warhammer sinks into the mirror → crushing muffled thunder and ringing bell tremor as the redirected strike dents its own back armor.
+Shot 06 (07.0–08.4s | Crashing Onto High-Speed Maglev Sightseeing Glass Elevator Roof · Passengers Taking Cover in Same Frame): Diving fast alongside the plummeting Tolling-Bell Ink God, jolting violently on impact. Like a black meteorite, the Tolling-Bell Ink God slams dead center onto the roof of a panoramic sightseeing maglev glass elevator cabin descending rapidly down vertical titanium-steel guide rails on the left! The heavy metal elevator roof dents severely concave inward as vertical maglev guide rollers erupt waterfalls of blinding white-hot sparks; visible in the exact same frame inside the transparent panoramic glass cabin directly beneath, several futuristic commuters in minimalist trench coats tumble onto the floor clamping both hands over their heads against falling dust (strictly NEVER cutting away from the exterior battlefield)! SFX: Earth-shattering iron crash of heavy armor denting the elevator roof → shrieking friction of maglev rails and deep muffled interior cabin tremors.
+Shot 07 (08.4–09.8s | Liquid-Silver Vertical Dive Slash · Great-Bell Kiln-Crackle Full-Charge Counter): Low-angle upward shot hugging the rapidly descending, shuddering elevator roof looking straight up the vertical canyon. Bursting out of a high-altitude mirror rift, the Mirror-Abyss Shadow-Weaver plunges straight down like a bolt of liquid-silver lightning, driving its crossed 1.5-meter folding-mirror twin straight blades trailing blinding cool-silver violet-electric chromatic streaks dead toward the Ink God's visored crown; kneeling on one knee atop the dented elevator roof, the Tolling-Bell Ink God locks both boots dead against the roof's titanium ribs as six orbiting antique-bronze resonance plates vibrate furiously around its shoulders, hoisting its 2.4-meter great-bell heavy warhammer overhead as white-hot molten-copper fractures race instantaneously across both arms and its faceless bronze helm! SFX: Shrill high-frequency shriek of liquid-silver straight blades diving vertically → deep low-frequency metallic resonance thrumming as the warhammer charges to peak.
+[Act II: Sonic Mirror-Shatter Counter, Giant Owl Tearing Girder & Six-Armed Mirror Puppet Folding Space (09.8–18.2s | 6 Precise Micro-Shots)]
+Shot 08 (09.8–11.2s | Great-Bell Standing-Wave Sonic Dome · One Strike Shattering Every Sky Mirror): Mid-wide shot locked dead onto the elevator roof detonation point. A tenth of a second before the twin blades reach its helm, the Tolling-Bell Ink God slams its 2.4-meter great-bell warhammer straight into the elevator roof's titanium beam—a tangible, razor-visible colossal [Deep Charcoal-Black & White-Hot Molten-Copper 3D Sonic Standing-Wave Dome] expands spherically outward from the Ink God! The sonic dome instantaneously shatters both the diving Mirror-Abyss Shadow-Weaver's momentum and over a dozen surviving dark obsidian folding mirrors across the canyon into a glittering storm of glowing black-violet mirror shards, vibrating the Shadow-Weaver's chest plate and blasting it twenty meters backward into midair! SFX: Chest-rattling low-frequency bronze bell boom slamming titanium → cascading waterfall-like crystalline explosions of over a dozen spatial mirrors shattering in unison.
+Shot 09 (11.2–12.6s | 20m Mechanical Giant Horned Owl Diving Through Clouds · Talons Ripping Loose Skyscraper Main Titanium Beam): Wide shot whipping rapidly upward toward the storm clouds above the canyon and the right skyscraper facade. From the elevator roof, the Tolling-Bell Ink God points its warhammer skyward pulsing char-black sonic waves—lead-black thunderclouds tear violently open as the 20-meter-tall full-body @ Image6 obsidian and antique-bronze mechanical Clockwork Shadow-Owl spreads 30-meter hammered bronze mechanical wings and plunges silently out of the storm deck! Never wasting a single loop, its iron wings skim tight down the right skyscraper facade as colossal bronze raptor talons sink deep into a 15-meter vertical exterior main titanium-steel guide beam, ripping it clean off the facade along with showers of concrete anchors and cascading sparks! SFX: Heavy metallic wind-whoosh of a mechanical giant owl diving from clouds → horrifying metallic screech of a 15-meter titanium-steel beam torn bodily off a skyscraper.
+Shot 10 (12.6–14.0s | Clockwork Giant Owl Hurling the 15-Meter Titanium Siege Beam): Dynamic mid-wide tracking locked onto the giant owl's diving hurl trajectory. Gripping the torn 15-meter titanium-steel beam cleanly, the Clockwork Shadow-Owl twists midair beating its giant mechanical wings, hurling the multi-ton girder wreathed in char-black volcanic smoke like a supersonic siege spear horizontally from right to left across the skyscraper canyon straight at the Mirror-Abyss Shadow-Weaver just steadying itself midair! Along its path, the giant beam rips open two crisp transparent sonic-boom air rings, punching a clean vacuum tunnel straight through the oncoming rain curtain. SFX: Thunderous wind-pressure thunderclap of giant mechanical wings beating full power → terrifying supersonic boom of a 15-meter titanium-steel beam screaming across the canyon.
+Shot 11 (14.0–15.4s | 22m Six-Armed Mirror-Abyss Puppet Emerging Through Glass Wall · Four Hands Catching the Giant Titanium Beam): Lateral wide shot locked onto the left skyscraper glass curtain wall and the incoming giant titanium beam. Hovering midair, the Mirror-Abyss Shadow-Weaver crosses both blades against the towering black mirrored facade on the left—a ten-story expanse of mirrored curtain wall ripples suddenly like liquid mercury as the 22-meter-tall full-body @ Image7 liquid-silver obsidian six-armed Mirror-Abyss Puppet surges half-body straight out of the skyscraper wall! Facing the incoming 15-meter titanium beam head-on, four razor-sharp liquid-silver long arms shoot forward, four colossal mirrored iron palms clamping dead onto the end of the titanium girder—under the crushing grip of four giant hands, the beam's front end crumples and bends instantaneously in a sky-blotting eruption of white-hot sparks as a 100-meter spiderweb of cracks blasts across the skyscraper's entire glass facade! SFX: Eerie muffled crystalline hum of the six-armed colossus emerging from glass → earth-shattering metallic thunderclap of four giant palms catching a multi-ton titanium beam dead cold.
+Shot 12 (15.4–16.8s | Four Arms Snapping the Titanium Beam · Upper Two Arms Tearing Open a Canyon-Spanning 90° Spatial Fault): Wide upward shot capturing the 22-meter six-armed Mirror Puppet's complete full-body power chain. Securing the girder, the Mirror-Abyss Puppet twists all four lower armored arms violently inward, snapping the thick 15-meter titanium-steel beam cleanly in half at the middle and flinging both smoking halves outward; on the exact same beat, its two uppermost free liquid-silver giant arms plunge deep into empty midair canyon space and rip violently left and right—tearing open a 50-meter-tall vertical black-mirror spatial fault crackling along its edges with blinding cool-silver violet light and extreme spatial refraction exactly matching @ Image9! SFX: Ear-splitting metallic snap of a 15-meter titanium beam snapped cleanly in half → eerie low-frequency spatial glass-tearing shriek as giant palms rip open a canyon-wide dimensional fault.
+```
+
+</details>
+
+### Tokyo Rain Chase
+
+<img src="https://magivideo.me/collected-media/posters/tokyo-rain-chase.jpg?v=20261201" alt="Tokyo Rain Chase" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/tokyo-rain-chase/prompt.txt) · [原帖](https://x.com/PixelAigc/status/2126169825525526963) · 作者：PixelAigc
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+年轻特工 · 雨夜东京飙车追逐
+ 
+总时长：20 秒｜一共 8 镜｜16:9
+ 全局统一设定
+整体风格：好莱坞动作电影质感，雨夜东京都市，深邃冷蓝霓虹色调，路面大面积水光反光，弥漫雨雾，细腻胶片颗粒，轻微纪实手持抖动，光影连贯；主角：东亚年轻特工，利落黑色长风衣，冷峻面孔，全程五官发型服饰高度保持一致，动态自然，节奏紧张刺激，无字幕无水印。
+全局正向：电影级运镜，动态强烈，雨丝清晰，车灯霓虹光斑，湿滑路面飞溅水花，高速追车氛围感，色彩低饱和，景深丰富
+全局负面：脸部崩坏，五官扭曲，肢体变形，换脸，卡通，二次元，油画，过度曝光，刺眼艳色，文字水印，畸形，夸张特效
+分镜逐镜提示词
+ 
+①【00:00–00:02｜特工近景】
+提示词：近景特写，东亚年轻特工，黑色长风衣，冷峻锐利眼神，坐在跑车驾驶位，快速系紧安全带，目光紧盯前方，车内微弱霓虹光影扫过面部，窗外大雨滂沱，冷蓝电影光影，浅景深，缓慢推镜，紧张氛围感，胶片颗粒。
+ 
+②【00:02–00:04｜低机位车跟拍】
+提示词：低机位动态跟拍，跑车猛地冲出，驶入雨夜东京繁华街道，明亮车头灯划破雨雾，轮胎碾过积水路面，水花向两侧炸开，两旁高楼霓虹飞速向后掠过，高速动感，强烈动态模糊，冷蓝雨夜色调，运镜迅猛。
+ 
+③【00:04–00:06｜车内 POV + 后视镜特写】
+提示词：第一视角车内 POV，视线向前疾驰穿梭街巷，后视镜特写，清晰看见后方追兵车灯正在快速逼近，雨水顺着车窗流淌，雨刮快速摆动，紧张压迫感，晃动纪实镜头，霓虹光影晃动。
+ 
+④【00:06–00:08｜手部特写】
+提示词：手部特写，特工有力的双手猛地猛打方向盘，车身急剧侧滑，指节紧绷，方向盘轻微震颤，前景虚化飞溅雨水，车灯光斑闪烁，动感强烈，细腻皮肤质感，冷调光影。
+ 
+⑤【00:08–00:10｜侧面横移镜头】
+提示词：侧面高速横移镜头，跑车贴着出租车惊险擦过，巨大水花向四周炸开，雨夜东京十字路口，霓虹灯火朦胧，雨雾弥漫，速度感拉满，轻微手持抖动，电影质感。
+ 
+⑥【00:10–00:13｜航拍俯瞰】
+提示词：低空航拍俯瞰视角，雨夜东京城市街道，车流穿梭，特工跑车在车流缝隙急速突围，后方追兵死死咬住，整片城市笼罩一层冷蓝雨雾，车灯拖出长长的光轨，宏大紧张的俯视运镜。
+ 
+⑦【00:13–00:16｜隧道内镜头】
+提示词：隧道内部镜头，明暗交错，红蓝尾灯来回交错晃动，特工跑车快速变道冲刺冲向隧道出口，隧道回声氛围感，光影快速扫过车身，雨丝在隧道口飞舞，高潮紧张节奏，动态模糊。
+ 
+⑧【00:16–00:20｜远景收尾】
+提示词：远景镜头，特工跑车迎着隧道出口强光疾驰冲出，后方追兵被突发路障阻拦停下，特工车辆一路向前，渐渐消失在雨夜东京霓虹人海之中，镜头缓缓拉远，忧郁又刺激的收尾，冷蓝雨雾，胶片颗粒。
+H3 整合精简版（可以直接复制灌入）
+ 
+好莱坞动作电影，20 秒，八段连贯镜头，16:9，东亚年轻特工，黑色长风衣，全程人物样貌服饰统一，雨夜东京街头飙车追逐，冷蓝霓虹色调，湿滑反光路面，漫天雨雾，胶片颗粒，轻微手持纪实抖动，节奏紧张。镜头依次：①近景特工车内系紧安全带，眼神冷峻；②低机位跟拍跑车冲出，水花飞溅；③车内 POV，后视镜看见追兵逼近；④手部特写猛打方向盘，车身侧滑；⑤横移镜头跑车惊险擦过出租车，水花炸开；⑥低空航拍俯瞰，跑车车流突围，追兵紧咬；⑦隧道内冲刺，光影交错冲向出口；⑧远景，特工跑车冲出隧道甩开追兵，消失在雨夜都市。动态自然，运镜流畅，光影连贯，无字幕无水印。负面：脸部崩坏，五官扭曲，肢体变形，换脸，卡通，二次元，油画，过度曝光，刺眼艳色，文字水印，畸形。
+```
+
+</details>
+
+### Zero-Percent Turbo Start
+
+<img src="https://magivideo.me/collected-media/posters/zero-percent-turbo-start.jpg" alt="Zero-Percent Turbo Start" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/zero-percent-turbo-start/prompt.txt) · [原帖](https://x.com/su_nagomi/status/2126812370760851657) · 作者：su_nagomi
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+15秒・全6カットのポップアート風短尺アニメ。白くて丸みのあるミニマルなキャラクター、太い黒の輪郭線、ハーフトーンドット、鮮やかなイエロー・シアン・コーラルレッド・クリームホワイト・ブラックの配色で構成する。キャラクターの白い丸い頭・体・シンプルな目と口、および赤いTURBOレバーとゲージのデザインは全カットで一貫させる。画面内にCUT番号・秒数・ブランドロゴ・透かし・意味不明な文字は一切描かない。指定した短い英語と数字（TIRED / 0% / TURBO / BOOM! / 100% / MAX! / DONE!）のみを太字のポップ体でキャラクターの動きや衝撃と連動させてアニメーション表示する。セリフや口パクはなし。
+
+【CUT別プロンプト（空白行なし）】CUT01=00:00-00:02.5/Visuals:縦9:16のポップな背景で、巨大な重いブロック文字TIREDの下敷きになって床にペシャンコにめり込む白くて丸いミニマルキャラクター。画面上部に赤い空っぽのゲージと0%の文字が力なく点滅している/Camera:ややローアングルの正面ミディアムショットで、重苦しく押し潰される様子を強調する/Motion:00:00-00:01.2でTIREDの文字がドスンと重みを増してキャラがさらに沈み込み、00:01.2-00:02.5で0%のゲージがチカチカと点滅する/Lighting:少し彩度を抑えたクリームとグレー寄りのポップ配色で、だるさと重さを表現/VFX:重い圧力を示す短い縦線と控えめなハーフトーンドット/SFX:気が抜けるような低いブザー音と、電池切れの小さな警告音/Emotion:完全にやる気ゼロのぐったり感/Transition:床に寝転んだままのキャラの足元へ切り替わる CUT02=00:02.5-00:05.0/Visuals:床にだらんと寝転んだままの白いミニマルキャラクターが、目の前に立つ鮮やかな赤い機械レバー（TURBOの文字入り）へ片足を無造作に伸ばして引っ掛ける瞬間/Camera:足先と赤いTURBOレバー、やる気のないキャラの顔が収まる斜めクローズアップ/Motion:00:02.5-00:03.8で片足がゆっくり伸びてレバーに触れ、00:03.8-00:05.0でレバーを倒す直前に一瞬だけ溜めを作る/Lighting:赤いTURBOレバーに強いハイライトが当たり、次の展開を予感させるコントラスト/VFX:レバーの周囲に走る細い期待ラインとハーフトーンドット/SFX:足を乗せる軽い音と、一瞬の無音の間/Emotion:めんどくさそうなのに何かやらかしそうなニヤリ感/Transition:レバーを思い切り蹴り倒す動きへつながる CUT03=00:05.0-00:07.5/Visuals:レバーがガチャンと倒れた瞬間、巨大なコミック風の爆発スターバーストと太字のBOOM!の文字が画面いっぱいに弾け、重たかったTIREDの文字が粉々に吹き飛ぶ爽快なカット/Camera:レバーから一気に引くダイナミックなカメラワークと強い画面振動/Motion:00:05.0-00:06.0でレバーが倒れ込んで衝撃が炸裂し、00:06.0-00:07.5でBOOM!の文字が拡大しながらTIREDの破片を画面外へ吹き飛ばす/Lighting:イエローとコーラルレッドが一気に弾ける高彩度なフラッシュ照明/VFX:鋭い放射状の集中線、飛び散る文字の破片、ポップな火花とハーフトーン/SFX:重い機械レバーの「ガチャン！」と、スカッとする爆発音・破裂音/Emotion:一気に鬱憤が吹き飛ぶ強烈な解放感/Transition:爆風の上昇エネルギーのままロケット発射へつながる CUT04=00:07.5-00:10.0/Visuals:白いミニマルキャラクターがキリッとしたやる気満々の顔で、コーラルとイエローのジェット炎を噴射しながら画面の下から上へロケットのように超高速発射する。横に光るゲージが急上昇し100%を突き破る/Camera:上昇するキャラクターを下から見上げながら追うハイスピードなチルトアップ/Motion:00:07.5-00:08.8で炎とともに急発進し、00:08.8-00:10.0で100%のゲージが一気に満タンを振り切って画面上部へ駆け上がる/Lighting:鮮やかなイエロー・コーラル・シアンの高コントラストなポップ照明/VFX:勢いのある縦のスピード線、炎の帯、カラフルな残像とドット/SFX:ジェットエンジンの急上昇音と、ゲージが振り切る爽快な電子上昇音/Emotion:止められない爆速の爽快感と高揚感/Transition:スピード線を保ったまま空のカットへつながる CUT05=00:10.0-00:12.5/Visuals:ポップアート調の白い雲を突き抜け、超音速で空高く急上昇する白いミニマルキャラクター。背景いっぱいに激しい放射状の集中線と斜めに飛び出すMAX!の文字が広がる/Camera:キャラクターの正面斜め上から捉える迫力ある広角アングル、画面にスピード感のある微振動/Motion:00:10.0-00:11.3で雲を勢いよく切り裂いて飛び出し、00:11.3-00:12.5でMAX!の文字が弾けるようにズームインする/Lighting:抜けるような明るいシアンとホワイトの爽やかな光/VFX:突き抜ける雲のリング、極太のスピード線、煌めく小さな星とドット/SFX:風を切り裂く高速通過音（シュバッ！）と軽快なシンバル/Emotion:最高潮の突き抜け感と気持ちよさ/Transition:雲を突き抜けた勢いで晴れやかな青空の締めカットへつながる CUT06=00:12.5-00:15.0/Visuals:抜けるようなシアンの青空とカラフルな紙吹雪の中、白いミニマルキャラクターが自信満々の明るい笑顔でビシッとキメポーズをとり、上部余白に太字のポップ体でDONE!の文字が弾んで着地する/Camera:キャラクター全体と空の広がりが気持ちよく収まる正面ミディアムショット/Motion:00:12.5-00:13.8でキャラクターがピタッとキメポーズを決め、00:13.8-00:15.0でDONE!の文字がバウンドして着地し紙吹雪が舞う/Lighting:全体で最も明るく爽快なポップカラーと澄んだ青空の光/VFX:軽やかに舞う紙吹雪、キラッと光る星マーク、すっきりとした余白/SFX:ビシッと決まる明るいファンファーレ風の短いチャイムと紙吹雪のパチパチ音/Emotion:やり切った爽快感とクスッと笑える痛快さ/Transition:爽やかな余韻を残して終了する
+```
+
+</details>
+
 ## animation (11)
 
 ### A breakfast table becomes a skatepark
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/poster-3415203805f4fc45.jpg" alt="A breakfast table becomes a skatepark" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14147,7 +18528,7 @@ Tiny skateboard wheel rolling, wooden tabletop rattles, blueberry impact, sharp 
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/poster-6eaee9023eba6730.jpg" alt="A cartoon frog's chain reaction" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AskChief_Leo · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AskChief_Leo · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14164,7 +18545,7 @@ High on a mossy cliff edge above a wide wetland valley, a twig nest with big spe
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/poster-e428f1f2549faf5d.jpg" alt="A chameleon chase at the floating market" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@sebatheepan · 语言：en
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@sebatheepan · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14364,7 +18745,7 @@ generation_requirements:Image 1锁定ref_chameleon，Image 2锁定ref_hedgehog�
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-the-life-of-two-cartoon-pets/poster-72c808a240d8fc8f.jpg" alt="A day in the life of two cartoon pets" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Dheepanratnam · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Dheepanratnam · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14409,7 +18790,7 @@ NEGATIVE: no text or subtitles, no extra people or animals, no human speech from
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/poster-1a7106db9f02197c.jpg" alt="A miniature Thanksgiving pie factory" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14436,7 +18817,7 @@ Maintain logical assembly-line progression, consistent mechanical construction, 
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/poster-bad06fb1fb0cc14b.jpg" alt="A pink basketball rolls through Hong Kong" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@samiphere · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@samiphere · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14487,7 +18868,7 @@ No music, spoken dialogue, narration, subtitles, text overlays, logos or waterma
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/poster-544038005a43ba22.jpg" alt="A yak becomes a clock hand" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@sebatheepan · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@sebatheepan · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14687,7 +19068,7 @@ generation_requirements:Image 1锁定ref_chameleon，Image 2锁定ref_hedgehog�
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/poster-2a3a59fa95645f74.jpg" alt="Almost missing the flight" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@mehvishs25 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@mehvishs25 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14742,7 +19123,7 @@ Consistent mechanical construction, believable moving components, warm festive f
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/poster-e8c57f4ddd898a68.jpg" alt="The miniature lighthouse keeper" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14779,7 +19160,7 @@ Cartoon, anime, illustration, obvious CGI, plastic toy appearance, unrealistic m
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/poster-8b4ec5eb8799ce45.jpg" alt="The unlikely hero of a seaside city" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithkhan · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithkhan · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14818,7 +19199,7 @@ Visual style: High-end Pixar-inspired 3D animation, expressive facial expression
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/room-walk-locked-outfit.webp" alt="A confident room walk with a locked reference outfit" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127737483223826496) · 作者：@johnAGI168 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2127737483223826496) · 作者：@johnAGI168 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -14891,7 +19272,7 @@ Negative:
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/doll-to-human-red-hair.webp" alt="A doll-to-human transformation with a locked red-haired character" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128129144789594215) · 作者：@johnAGI168 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2128129144789594215) · 作者：@johnAGI168 · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15088,7 +19469,7 @@ POSITIVE LOCKS: one continuous take; the path goes straight ahead without turnin
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/feet-on-the-ground.webp" alt="Feet on the Ground" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125811634476306885) · 作者：@magiai_hq · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125811634476306885) · 作者：@magiai_hq · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15167,7 +19548,7 @@ Forests, live-action photographic style, floating people, airborne feet, lost co
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/race-car-and-driver-match.webp" alt="Matching a race car and driver across shots" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125811630210777235) · 作者：@magiai_hq · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125811630210777235) · 作者：@magiai_hq · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15313,7 +19694,7 @@ Take the routine, its timing and the full-body framing from Video 1. The person 
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-disaster-movie-on-a-dinner-plate/poster-6cf7077bf13f1fde.jpg" alt="A disaster movie on a dinner plate" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15338,7 +19719,7 @@ Maintain consistent miniature scale, believable gravy viscosity, detailed food t
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-french-chef-in-a-cramped-kitchen/poster-fe6093a7e64a174a.jpg" alt="A French chef in a cramped kitchen" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@maxescu · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@maxescu · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15416,7 +19797,7 @@ Do not introduce lettering, logos, subtitles or captions, or shouting from Horte
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/poster-9bca2a3eda120529.jpg" alt="A Thanksgiving host races between rooms" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15441,7 +19822,7 @@ Maintain consistent facial identity, costume, plate contents and connected kitch
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/poster-473b2556eec80e3f.jpg" alt="A waiter serves dinner in zero gravity" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15463,7 +19844,7 @@ Maintain consistent characters, restaurant layout, costumes and object identitie
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/grandma-guards-her-secret-recipe/poster-4f5be63119d78e99.jpg" alt="Grandma guards her secret recipe" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15488,7 +19869,7 @@ Maintain consistent characters, recipe-card appearance and kitchen layout. Drama
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/poster-631f9b28c7b2f5c9.jpg" alt="Thanksgiving cleanup runs backwards" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15514,7 +19895,7 @@ Maintain exact table geometry, consistent serving dishes and visually coherent o
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/poster-58f8b5aaa942010d.jpg" alt="Thanksgiving dinner with sports commentary" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15539,7 +19920,7 @@ Maintain consistent family members, table geography, dish trajectories and natur
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-thanksgiving-interrogation/poster-8494bc0cd70950ed.jpg" alt="The Thanksgiving interrogation" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15565,7 +19946,7 @@ Maintain distinct caricature faces, clothing, seating arrangements and organic s
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/poster-74b8420f99c7df0f.jpg" alt="The turkey negotiates at Thanksgiving" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -15586,678 +19967,1226 @@ Maintain realistic turkey anatomy, consistent human identity, coherent kitchen g
 
 </details>
 
-## short-film (9)
+## showcase (9)
 
-### A daughter's last goodbye
+### A handmade paper material animation
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/daughters-last-goodbye.webp" alt="A daughter's last goodbye" width="360" />
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125813044618154186/poster.jpg" alt="A handmade paper material animation" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2126002009656766654) · 作者：@AIwithSynthia · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/VirgowatiShema/status/2125813044618154186) · 作者：Shemakookie
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-Create a 30-second, 1080p ultra-realistic live-action emotional drama about a little girl saying goodbye to her father at a railway station as he prepares to leave for another country to work. Focus entirely on authentic human emotions, realistic facial expressions, natural tears, subtle gestures and heartbreaking silence. Make the scene feel like a real moment captured by a professional film crew. No melodrama or exaggerated acting.
+Magi-2 just dropped in Higgsfield 🔥
 
-MAIN CHARACTERS
+I wanted to see how far MAGI-2 could take a handmade material into a completely impossible world.  
+Paper, motion, transformations and rapid cuts.  
 
-A little girl, approximately 6 years old, with expressive brown eyes, naturally curly dark hair, wearing a yellow sweater, blue jeans and small white sneakers.
+Prompt in the comment below.
 
-Her father, approximately 35 years old, with short black hair, a neatly trimmed beard, wearing a dark winter jacket, jeans and carrying a travel suitcase.
-
-Maintain exact facial identity, clothing, hairstyle, body proportions and appearance throughout the entire video.
-
-LOCATION
-
-A realistic railway station on a cold winter morning. Light rain outside, mist surrounding the railway tracks, passengers waiting with luggage, station announcements echoing softly, a train standing on the platform.
-
-SCENE
-
-The father kneels down in front of his little daughter, holding both her tiny hands.
-
-He gently tells her:
-"Be a good girl, okay? Daddy will come back soon."
-
-The little girl looks at him without saying anything.
-
-She suddenly wraps both arms tightly around his neck.
-
-Her father smiles gently, trying to hide his emotions.
-
-The little girl whispers:
-"Please don't go, Daddy."
-
-His smile slowly disappears.
-
-He closes his eyes and hugs her tighter.
-
-Show a realistic close-up of his eyes becoming watery.
-
-The train gives a departure announcement.
-
-He slowly releases the hug and stands up.
-
-The little girl grabs his jacket again.
-
-"Daddy..."
-
-Her voice breaks.
-
-He turns back, kneels down once more and kisses her forehead.
-
-He whispers:
-"I love you more than anything."
-
-She starts crying quietly.
-
-He picks up his suitcase and walks toward the train.
-
-The little girl remains standing, watching him.
-
-Just before entering the train, he turns around one last time.
-
-She raises her tiny hand and waves.
-
-He waves back, struggling to smile through his tears.
-
-The train slowly begins moving.
-
-The little girl runs alongside the platform for a few steps, waving and crying.
-
-Her mother gently holds her shoulders.
-
-The final shot shows the little girl standing still as the train disappears into the mist.
-
-CAMERA / VISUAL STYLE
-
-Ultra-realistic cinematic live-action photography.
-
-Natural handheld camera movements.
-Emotional close-ups of facial expressions.
-Realistic skin texture and imperfections.
-Physically accurate tears and subtle trembling lips.
-Natural winter lighting.
-Shallow depth of field.
-Authentic railway station atmosphere.
-Smooth cinematic tracking shots.
-24fps, 1080p.
-
-AUDIO
-
-Authentic railway station ambience.
-Soft train engine sounds.
-Distant station announcements.
-Footsteps and suitcase wheels.
-Natural breathing and quiet sobbing.
-Realistic dialogue with emotional pauses.
-
-No background music.
-No narration.
-
-EMOTIONAL DIRECTION
-
-Build the emotion gradually:
-
-Warmth → Affection → Separation → Fear → Tears → Heartbreak → Final goodbye.
-
-Make the audience feel the separation without relying on dramatic music or exaggerated performances.
-
-CONTINUITY / REALISM
-
-Preserve exact character identity throughout.
-Maintain consistent clothing and hairstyles.
-Realistic interaction between father and daughter.
-Natural body movements and physical contact.
-Consistent tears and facial expressions.
-No sudden scene transitions.
-No duplicated characters.
-No unnatural animation.
+Created with MAGI-2 at Higgsfield
 ```
 
 </details>
 
-### A missing shoe at the bottom of the well
+### A puppy playing in the first snow
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/missing-shoe-in-well.webp" alt="A missing shoe at the bottom of the well" width="360" />
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127589292276895886/poster.jpg" alt="A puppy playing in the first snow" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125760471340839051) · 作者：@john87445528 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/Kiber_Alla/status/2127589292276895886) · 作者：Kiber Alla
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-【成片】《她的一只鞋，在底下等她》｜陷空山无底洞。30秒，9:16竖屏，唐三藏双眼位置的第一人称，一镜到底。师徒四人进洞避风。一位女子坐在井边，请我扶她起身。我以为她站不稳，是因为掉了一只鞋。直到那只鞋穿在一只脚上，从井里走回来。
+Still testing MAGI-2 ❄️ This time: first snow and a puppy 🐶
 
-【参考图】
-
-@图1@3c698b39-7c86-468b-8c6a-7d02f34cac25锁定女子的面容、眉眼和栗黑色高盘发。她约28岁，鬓边有两缕碎发，戴短铜坠耳环。
-
-本次上传的服装图@3b12acd3-8eab-4e6e-9212-9ea460dd7c73锁定黑金豹纹挂颈短裙。古铜金底、黑色斑纹、细碎亮片、挂颈深V、前襟窄横带、收腰，裙摆落在大腿上段。油灯移动时，转到光里的几片亮片依次亮起来。
-
-@图3@@7a831d83-2028-49b7-9804-ac0d89e6f27c锁定淡藕粉色薄丝袜，细密袜面有柔和珠光，大腿处可见浅粉花纹袜口。@图6锁定女子在正片中的完整造型和比例，鞋为黑漆皮尖头细高跟，鞋底朱红。右鞋前掌外缘磨掉一弯红漆，露出浅色月牙，左鞋底完整。
-
-@图4@c5333246-e095-45e6-a8d9-e7f467768b4d仅供唐三藏、孙悟空、猪八戒、沙僧的面容、体格、衣物与道具参考。@图5锁定洞内地形。女子开场时左脚穿鞋，空的右鞋斜搁在井沿。定装照里的双脚着鞋状态只在右脚归位后出现。
-
-【摄影、布景与站位】
-
-1974年意大利电影的35毫米Techniscope胶片质感，按竖幅构图。褪色Eastmancolor、粗颗粒、柔和老镜头、零星尘点与细划痕。唐代志怪电影的实体洞窟布景，湿石暗灰偏青。左后方洞口漏进一线阴天散光。沙僧右手提油灯，暖光只照到近处人脸、井沿和井口以下约一米。沙僧一收手，照在井壁上的光就跟着退回来。
-
-我站在石台中央，左侧是悟空、八戒，沙僧紧跟在我左后肩。女子侧坐在我右前方的矮石上，左脚着地，右膝在坐石背面，右小腿被石头和井沿挡住。她右手撑在石沿上，空鞋就在她手边。开场同一眼能看清她的脸、落地的左鞋、井沿上空着的右鞋。实拍视野约28毫米。风吹动我的袈裟，只有我挪脚、低头、失去平衡时，视线才跟着晃。
-
-【00—06秒｜她手边有一只空鞋】
-
-我进洞停步。女子坐在矮石上，左脚往回收了一点，细鞋跟在石上轻轻一响。沙僧的灯从我肩后送过来。我顺着声音看过去，先看见黑鞋口里淡粉色的袜踝，再看见旁边那只斜躺的右鞋。鞋口朝我，里面空着。鞋底翘起的一边露出朱红色，前掌那弯磨白的月牙正好迎光。
-
-女子向我伸出左手。等我从鞋上移开目光，她才轻声说：“长老，扶我一下。”
-
-【06—11秒｜她刚站起来，鞋就掉了】
-
-我递出右手。她握住我的手腕，左脚踩实，右手撑石起身。石面潮湿，她撑着的手掌往外滑了一寸，手背碰上空鞋的细跟。鞋在井沿上晃了半圈。
-
-我怕她跟着跌下去，赶紧托住她腰侧。她的重量落进我掌心，左手顺势覆在我的手背上。她抬脸看我，右耳的铜坠轻碰我胸前的袈裟搭扣。就在这声轻响后面，空鞋终于翻下去。红底朝上闪了一下，消失。 她仍靠着我，目光却已经落在井口，像在等人上来。
-
-【11—18秒｜等来的是一个人的脚步】
-
-八戒弯腰想捞。悟空横过金箍棒，轻轻拦住他胸口。几个人一起听。先留半拍风声和滴水。
-
-井下响起一声清脆的“嗒”。我以为是鞋跟撞了石头。紧接着，黑暗里传来前掌把水压开的湿响。隔一拍，又是鞋跟落下、前掌踩实，这一步离我们近多了。
-
-沙僧把灯往井口探。我低头，一只黑色尖头鞋正沿竖壁向上迈步。它抬脚时，朱红鞋底翻进灯光，外缘是刚才那道浅色月牙。脚再落下，这次我看清了鞋口：刚才看得见鞋垫的地方，现在紧紧裹着一只淡粉袜脚。 石壁上的水还在往下淌。它踩住水痕，一步一步往上走。
-
-【18—24秒｜她终于把重量从我手上移开】
-
-我沿着井沿俯低一点。左边，女子的左鞋还在原处，那只细跟牢牢抵着石面；右边，井里的右鞋已经翻过井唇。两只鞋第一次同时出现在我眼前。
-
-右鞋落在她身边，本该穿鞋的人却还没站到它上面。灯光擦过它后方：连着脚踝的淡粉袜腿仍有长长一截垂在井壁外，越过石唇，在坐石背后连回她屈着的右膝。她把右膝慢慢伸直。那一截过长的小腿贴着湿石往回收，水珠被袜面一路带上井沿。最后，膝盖、脚踝、鞋跟落到同一条承重线上。右鞋跟轻响一下。
-
-我掌心里忽然轻了。 她已经能用双脚站稳，我便想把手抽回来。她却在这一刻收拢手指，扣住了我的右腕。
-
-【24—30秒｜原来她要我扶她下去】
-
-“长老，扶稳。”她靠近我耳边，语气和刚才一样，“底下的路长着呢。”
-
-话说到一半，她已经侧过身。右脚踩上竖直的内壁，细跟先点石，前掌随后压实。左脚离开石台，跟着走下去。她与我错身时，铜坠第二次碰响袈裟搭扣，这次声音由胸前往下掠过。我的布鞋尖擦到井沿，视线被她牵得向黑处一沉。
-
-背后袈裟猛地绷紧。沙僧用空着的左手攥住我，提灯的右手也随身体后撤。暖光滑回石台。女子的手指这才从我腕上松开。
-
-最后一眼，我的僧袖悬在井沿外。人已经走出灯光，下面却听得清清楚楚：右跟一声，左跟一声，她穿齐了那双鞋，正从容地往下走。 第二声的回音刚起，画面截断。
-
-【声音】 全片只用洞风、滴水、衣料、两次铜坠碰扣、细鞋跟点石与湿鞋底受力的声音。女子只说两句。第一次井下鞋跟响起时，把它拍成空鞋撞石也能发出的寻常动静；直到紧随其后的前掌踩实声，观众才意识到底下有一只脚。无旁白、无字幕、无配乐。
+#OpenArt #madewithOpenArt @openart_ai
+Prompt below 👇
 ```
 
 </details>
 
-### A reunion in the mansion hall
+### Camera flying through eight Three.js worlds
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/mansion-hall-reunion.webp" alt="A reunion in the mansion hall" width="360" />
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127357072467710285/poster.jpg" alt="Camera flying through eight Three.js worlds" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125640284830835088) · 作者：@AIwithkhan · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/MengTo/status/2127357072467710285) · 作者：Meng To
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-Create an ultra-realistic, emotional, cinematic multi-shot sequence with hard cuts between shots. Maintain perfect character consistency throughout. No background music or score — only natural diegetic sound.
+"One unbroken camera move, 5 seconds, no cuts. Start in [world A] on the first frame. Fly into [a screen, fire, the sun, water]. It fills the frame and becomes [world B] on the last frame. Fast dolly, motion blur, cinematic."
 
-SHOT 1
+Try it from @VivixLabs_HQ: https://platform.vivix.ai/r/RZfJmE3L
 
-A young woman in her mid-20s, with messy dark brown hair, warm brown eyes, a dusty beige jacket, dark trousers and worn boots, stands inside an abandoned ornate mansion. She holds a traditional wooden bow with an arrow drawn, aiming toward someone standing in the shadows. Her face is exhausted, covered in dirt and tears. Her hands tremble. Just as she prepares to release the arrow, she notices something and slowly lowers her bow, visibly shocked and heartbroken.
-
-SHOT 2
-
-Over her shoulder, a wounded young man in his late 20s sits against a broken marble pillar on the debris-covered floor. His clothes are torn, his face is bruised, and blood stains his shirt. He looks weak and barely conscious. Their eyes meet. He tries to smile despite his injuries.
-
-SHOT 3
-
-She slowly approaches him, places the bow and arrow on the floor, kneels beside him and gently touches his face. Tears roll down her cheeks. He raises his trembling hand and wipes one of her tears. She smiles through her sadness and embraces him tightly.
-
-SHOT 4
-
-Extreme close-up of their hands holding each other on the dusty marble floor. A single tear falls onto their joined hands. Hold for a moment before a hard cut.
-
-HARD CUT / TRANSFORMATION
-
-SHOT 5
-
-Same camera angle and composition, but now inside a beautiful sunlit garden surrounded by flowering trees. The man's hand is now healthy, clean and gently holding hers. Both are wearing elegant, clean casual outfits. Warm afternoon sunlight illuminates their hands.
-
-SHOT 6
-
-Wide shot of the peaceful garden. The same couple walks slowly along a flower-lined pathway, smiling and looking into each other's eyes. The woman gently rests her head against his shoulder. He wraps his arm around her.
-
-SHOT 7
-
-Close-up of their faces. They stop walking, look into each other's eyes, smile emotionally and slowly lean toward each other.
-
-SHOT 8 — FINAL KISS
-
-A beautiful cinematic medium close-up as the couple gently kisses. She places both hands on his cheeks while he wraps his arms around her waist. Their kiss feels intimate, emotional and genuine. The camera slowly moves around them as sunlight filters through the trees. End with them embracing, smiling and resting their foreheads together.
-
-CHARACTER CONSISTENCY
-
-Same woman throughout: dark brown messy hair in the mansion, warm brown eyes, beige jacket, dark trousers and brown boots. Same facial features and body proportions after transformation.
-
-Same man throughout: late 20s, short dark hair, light stubble, warm brown eyes and identical facial features. Injured and exhausted in the mansion, completely healthy after transformation.
-
-MANSION ENVIRONMENT
-
-Abandoned ornate mansion, tall arched windows, torn dark-red curtains, peeling wallpaper, shattered mirrors, broken furniture, marble pillars, dust particles and dramatic sunlight beams.
-
-GARDEN ENVIRONMENT
-
-Beautiful romantic garden, flowering trees, lush green grass, stone pathway, soft golden sunlight, gentle breeze and warm late-afternoon atmosphere.
-
-VISUAL STYLE
-
-Ultra-realistic, photorealistic, natural human movement, realistic facial expressions, emotional storytelling, handheld camera, shallow depth of field, ARRI Alexa 35 cinematic look, warm cinematic colour grading, subtle film grain.
-
-AUDIO
-
-ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and subtle environmental sounds. Include realistic kissing and embrace sounds. ABSOLUTELY NO BACKGROUND MUSIC OR MUSICAL SCORE.
+https://x.com/vivixlabs_hq/status/2126380451220926918
 ```
 
 </details>
 
-### A vintage Hong Kong wuxia scene
+### Capability testing of MAGI-2 video generation
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/vintage-hong-kong-wuxia.webp" alt="A vintage Hong Kong wuxia scene" width="360" />
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125596457604444568/poster.jpg" alt="Capability testing of MAGI-2 video generation" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125761364677529817) · 作者：@abulu8 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/Kiber_Alla/status/2125596457604444568) · 作者：Kiber Alla
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
+MAGI-2 just dropped and everyone's already talking about it — so I'm continuing my tests ⚡️
+
+Prompt below 👇
+
+Made with MAGI-2 on @Higgsfield #HiggsfieldPartner @higgsfield_ai
+```
+
+</details>
+
+### Realistic character generation test
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2130242307811361211/poster.jpg" alt="Realistic character generation test" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/msjiaozhu/status/2130242307811361211) · 作者：MapleShaw
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+你是真的可以相信 MAGI-2！😍这个人物真实感，不比 Seedance 2.5 差啊～
+
+提示词放评论区了，可以用自己的参考图感受一波👇
+```
+
+</details>
+
+### Steampunk daily challenge video creation
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126392321587720222/poster.jpg" alt="Steampunk daily challenge video creation" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/minuitIA/status/2126392321587720222) · 作者：Minuit
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Toshi's @ToshiArte Daily Challenge: Steampunk
+
+I’ll leave the prompt for you in the comments 👇
+
+Made with Midjourney + Magi-2 + Suno + Capcut
+https://x.com/ToshiArte/status/2126345307214475774?a=tNHcaYRGXQvuV2tcjzI&s=20
+```
+
+</details>
+
+### Testing video generation with MAGI-2
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125623155960017230/poster.jpg" alt="Testing video generation with MAGI-2" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/maxescu/status/2125623155960017230) · 作者：Alex Patrascu
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+I've been playing all day with MAGI-2 in Higgsfield
+
+It's so good! 
+I even forgot to post today, as I got lost in it... 😆
+
+More coming up, stay tuned.
+
+Prompt below 👇
+```
+
+</details>
+
+### Video generated using GPT image and MAGI-2
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2128415711907418494/poster.jpg" alt="Video generated using GPT image and MAGI-2" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/wquguru/status/2128415711907418494) · 作者：WquGuru
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+GPT Image + MAGI-2（prompt）
+```
+
+</details>
+
+### Woman relaxing in a cozy bedroom at night
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125961035328921722/poster.jpg" alt="Woman relaxing in a cozy bedroom at night" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/ai_japan_muse/status/2125961035328921722) · 作者：AI.japan.muse（ﾐｭｰｽﾞ） · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+もこもこルームウェアの彼女と、夜のおうち時間🌙
+
+Created with MAGI-2 at Higgsfield
+
+最後の距離、近すぎませんか？😳
+
+手を振る仕草やコロコロ変わる表情まで、まるで自分だけに話しかけてくれているような距離感が、自然で良い感じですよね💕
+
+皆さんは、こんなふうに話しかけられたら、何て返しますか？💭
+
+参照画像を使用しての動画生成プロンプトを載せてみますので、良かったら試してみて下さい🥰
+
+Create an exactly 30-second, vertical 9:16, ultra-photorealistic smartphone video. Use the provided reference image as the primary visual reference for the woman's facial identity, hairstyle, fluffy pink-and-white pajamas, and bedroom environment. Maintain exactly the same woman and consistent facial features throughout the entire video.
+
+SCENE:
+A cute Japanese woman in her early 20s is relaxing on a soft light-pink cushion in her cozy bedroom late at night. She wears adorable, fluffy, warm-looking pajamas. Her bedroom is filled with charming pastel-pink decorations, soft plush toys, cute cushions, warm bedside lighting, and cozy details. The atmosphere is intimate, peaceful, and comforting.
+
+CAMERA:
+A natural handheld smartphone camera positioned at her eye level, as if a close friend is talking with her before bedtime. Slight natural handheld movement, realistic autofocus, authentic smartphone video quality. One continuous take with no cuts.
+
+TIMELINE:
+
+0-5 seconds:
+She looks directly into the camera with a bright, refreshing smile. She slightly tilts her head and gently waves one hand.
+She says in natural, cheerful Japanese:
+「こんばんは！今日も一日お疲れさま！」
+
+5-11 seconds:
+She relaxes her shoulders, gently hugs a soft cushion, and looks into the camera with a friendly expression.
+She says:
+「今日はどんな一日だった？楽しいことあった？」
+
+11-17 seconds:
+She gives a small playful smile, tilts her head slightly, and briefly looks upward as if thinking.
+She then looks back at the camera and says:
+「私はね、こうしてみんなとお話しできるのが楽しみなんだ♪」
+
+17-23 seconds:
+She gently adjusts her fluffy pajama sleeves, leans comfortably toward the camera, and smiles warmly.
+She says in a softer, affectionate voice:
+「そろそろ寝る時間かな？あんまり夜更かししちゃダメだよ？」
+
+23-27 seconds:
+She moves a little closer to the camera, maintaining warm eye contact. Her expression becomes tender and slightly bashful. She gives a small, gentle smile and says:
+「明日もまた会おうね。」
+
+27-30 seconds:
+She slowly brings her face close to the smartphone camera until her face fills most of the frame. She looks directly into the lens with a lovely, intimate smile, gives a tiny goodnight wave, and softly whispers:
+「おやすみなさい♡」
+
+At the final moment, she gently closes her eyes and smiles.
+
+AUDIO:
+Natural, clear Japanese female voice, youthful and sweet, with authentic conversational intonation. Accurate Japanese lip synchronization for every spoken line. Soft, gentle bedtime background music with delicate piano and music-box tones, kept quiet beneath the dialogue. No narration, no additional voices.
+
+VISUAL QUALITY:
+Extremely realistic human appearance, natural skin texture, realistic eye movements, subtle facial expressions, believable body movements, soft nighttime lighting, warm pastel color grading.
+
+IMPORTANT:
+Preserve the exact same facial identity throughout. No face morphing, no character changes, no anime, no illustrations, no CGI appearance, no artificial beauty filters, no sudden scene transitions, no subtitles, no captions, no logos, no watermarks. The final close-up must feel natural and emotionally intimate.
+```
+
+</details>
+
+## Cinema & Drama (8)
+
+### Buy the Radish
+
+<img src="https://magivideo.me/collected-media/posters/buy-the-radish.jpg" alt="Buy the Radish" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/buy-the-radish/prompt.txt) · [原帖](https://x.com/abulu8/status/2125929153639936164) · 作者：abulu8
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+He wanted to set a wedding date. She wanted to finish her shopping first. 😂🥬
+
+And when she mentioned five kids… bro didn't even hesitate. He was ALL IN! ❤️😂
+
+Created with MAGI-2 on @higgsfield_ai @higgsfield
+
+Prompt 👇
+
 【全局前置设定：画质与质感】
 
-1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。
+1970 年代香港武侠电影中的生活喜剧段落质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与边缘暗角。
 
-布景是那个年代的摄影棚质感：手绘的远山与晚霞背景板、夯实的黄土地面、木结构客栈、纸灯笼。暖色钨丝灯模拟黄昏，硬光、强轮廓光、人物脸上有明显的油彩妆感。
+那个年代的外景拍法：明亮的清晨阳光，饱满的暖黄色调，人物脸上有油彩妆感与清晰的轮廓光。摄影棚搭建的古镇街市布景，色彩鲜亮热闹。
 
-所有特效都是实拍物理效果：吊威亚的腾跃、真实碎裂的木器、铁器撞击的火星、黄土扬尘。全片绝对没有能量光效、气功光、彩色剑气或数字特效。
+全片没有任何打斗、没有兵器出鞘、没有特效。
 
-声音是那个年代的后期配音质感：兵器碰撞声、拳脚声略微过响、过干净；每一次重击配一记鼓点或锣声；急促的鼓点从第一帧贯穿到最后一帧，一刻不停。
+声音：轻快俏皮的笛子与锣鼓配乐，市集里此起彼伏的吆喝声与讨价还价声（听不清具体内容）、鸡鸭叫声、扁担吱呀声、车轮声。对白是那个年代的国语配音质感，清晰、略带回响。
 
-【柳寒霜·白衣女侠】
+【韩子墨·书生剑客】
 
-成年东亚女性，身高 5 英尺 6 寸，身形修长挺拔，体态轻盈。黑色长发在头顶束成高髻，细长眉眼，那个年代的油彩妆容。白色交领长袍，蓝色宽腰带，袖口收紧，下摆宽大，腾跃时如花瓣展开。白色布鞋。手持细长直剑，深褐色木剑鞘，蓝色剑穗。
+成年东亚男性，约二十六岁，身高 5 英尺 10 寸，身形修长匀称，比例正常的成年男性体型。黑色头发在头顶束成发髻，用一根青色发带系住；一双认真的眼睛，眉毛一急就皱起来，脸上有那个年代的油彩妆感。身穿浅青色长衫，腰系白色腰带，黑色布鞋。手里提着一只空的竹编菜篮。
 
-她快、准、狠。出手幅度小，速度极快，以巧破力。全程神情冷静、专注。
+他稳重、老实、心急。他已经求过亲，她也答应了，现在他只想快点把日子定下来。被她逗的时候，他会皱眉、撇嘴、耳朵发红。
 
-【熊霸天·黑衣山贼头目】
+【柳莺莺·俏姑娘】
 
-成年东亚男性，身高 6 英尺 2 寸，体型魁梧厚重，肩宽背阔。光头，浓密的黑色络腮胡垂到胸口，粗眉，一颗金牙。黑色短打长袍镶金色滚边，敞胸，粗布腰带，黑色布靴。手持粗重铁棍，棍身黝黑，两端包铁。
+成年东亚女性，约二十二岁，身高 5 英尺 3 寸，身形娇小轻快，比例正常的成年女性体型。黑色长发编成一条长辫垂在肩前，辫梢系着一条红头绳，额前留着齐眉的刘海；一双灵动的大眼睛，笑起来两个酒窝，脸上有那个年代的油彩妆感与淡淡的胭脂。身穿桃红色的碎花短袄，配一条靛蓝色长裤，腰系一条白色围裙，黑色布鞋。
 
-他凶、猛、重。每一棍都用尽全力，攻势一浪接一浪，砸到哪里哪里碎。
+她心里比谁都想嫁他，但她就是喜欢看他着急。她逗他的时候总是在挑菜——眼睛盯着菜，嘴角却在偷笑，时不时用眼角瞟他一眼。
 
 【体型比例·必须严格遵守】
 
-柳寒霜 5 英尺 6 寸，熊霸天 6 英尺 2 寸。同框时柳寒霜的头顶只到熊霸天的下巴，熊霸天体宽是她的两倍。全程严格保持。
+韩子墨 5 英尺 10 寸，柳莺莺 5 英尺 3 寸。两人并肩走时，她的头顶到他的肩膀。全程严格保持。
 
-【场景：黄昏客栈后院】
+【人体完整性·防变形·必须严格遵守】
 
-荒野客栈的夯土后院。压实的黄土地面，散落干草与枯叶。一侧是两层木结构客栈，二楼有木栏杆回廊，深褐色木廊柱。院中有长木凳、木桌、木酒桶，墙角堆着一摞土陶酒坛。屋檐下一排红色纸灯笼。背景是手绘远山晚霞背景板。
+韩子墨与柳莺莺每人始终是两条手臂、两条腿、一个头，每只手五根手指。两人的面孔在任何角度下都保持稳定，五官不得拉伸、融化或互换。
 
-【可破坏结构】长木凳、木桌、酒桶、酒坛、回廊栏杆与栏柱、纸灯笼、木柱——全部可以被砸碎、踢飞、劈断、点燃。已损坏处永久保持。
+所有蔬菜保持原本的形状与颜色，不得变形、融化、变成别的东西。菜篮里的菜只会越来越多，不会凭空消失。
 
-【刚性空间锚点】客栈、二楼回廊、木柱、墙角酒坛、远山背景板，全片绝不漂移、消失或改变数量。
+【场景：清晨的古镇菜市】
 
-【全片从第一帧到最后一帧都是恶斗·必须严格遵守】
+一条热闹的古镇街市，清晨。
 
-第 0 帧两人已经在交手，兵器正在相撞。没有开场对峙、没有亮相、没有出鞘的仪式。
+青石板路两旁挤满了菜摊：竹筐里堆着翠绿的白菜、红艳艳的番茄、白胖的萝卜、一串串红辣椒、一捆捆青葱、紫亮的茄子、金黄的玉米。头顶撑着一顶顶灰白色的布棚，棚下挂着成串的干辣椒与大蒜。
 
-第 0 秒到第 30 秒，两人的兵器始终在交击，任何一秒都不允许出现没有攻防的画面。最后一帧依然处在高速运动中。
+一个卖鸡鸭的摊子上，几只鸡在竹笼里咕咕叫。一个卖豆腐的担子冒着热气。路边有一辆装满南瓜的木板车。
 
-绝对禁止：对峙、凝视、慢慢走近、站着不动、单独的表情镜头、单独的反应镜头、僵持、蓄力、摆架势、慢动作、停顿、收剑、转身离开、结尾的静止画面、定格。
+街两侧是白墙黑瓦的店铺，招牌旗子在晨风中飘。阳光从街口斜射进来，穿过布棚的缝隙，在石板路上投下一道道明暗交错的光斑。
 
-变焦急推（crash zoom）只作为 0.3 秒的插入，插在两次交击之间，插完立刻回到打斗。
+【市集里的人·背景层·必须严格遵守】
 
-每一招都有起手、轨迹、目标、接触反馈与收势；每一次移动都交代从哪里到哪里；每一次格挡都有火星、木屑、扬尘或身体后滑的真实反馈。
+街市里有来来往往的赶集百姓与守着摊子的菜贩，他们是热闹的背景：挑着担子走过的、提着篮子讨价还价的、坐在小凳上剥豆子的。
 
-【密度】全片每秒 6—8 次清晰的攻防状态变化，下方每段都写明了交击次数，必须全部打出来。速度快至巅峰，但不是快进，不用模糊残影掩盖动作。
+他们始终在背景与中景，比两名主角更远、更小，绝不进入两人的近景，绝不挡住两人的脸，不给单独的特写，不说可听清的台词。菜贩始终站在自己的摊子后面。
 
-【伤害等级 0】无血、无伤口。凶狠体现为：衣袍被划破、兵器撞出火星、器物被砸碎、扬尘、被震退滑行。
+只有一个例外：26 秒番茄滚落时，旁边番茄摊的胖大婶会出现在中景，捂着嘴笑。
 
-【胜负】柳寒霜赢。
+所有背景人物的面孔与身体同样保持稳定，不得变形、融合、复制。
 
-【对白规则】本片没有任何台词、对白、旁白或内心独白。所有文字都是画面说明，绝对不得念出、不得配音。
+【刚性空间锚点】青石板街的走向、两侧菜摊的排列、装满南瓜的木板车、街口的阳光方向，全片绝不漂移。
 
-【运镜·七十年代武侠语法】
+【对白规则·必须严格遵守】
 
-不使用现代手持晃动与 FPV。使用：横移跟拍跟随追打；腾跃时低角度仰拍；固定广角交代走位；0.3 秒的变焦急推插入作为节奏重音。
+本片共有九句台词，全部在下方时间码中以「」标出。只有「」内的中文是被说出来的。其余所有文字——动作描述、表情描述、运镜说明——全部是画面说明，绝对不得念出、不得配音、不得作为旁白。
 
-近景与广角交替：每一段贴身快打之后立即切回广角让观众看清走位，绝不长时间停留在近景里。
+全片主角台词不得超过九句。背景人群只有听不清的嘈杂声，不得出现清晰的台词。不得出现旁白、内心独白。
+
+韩子墨为年轻男声，认真、心急、越说越委屈。柳莺莺为年轻女声，清脆、俏皮、漫不经心，最后一句压低了声音，又软又甜。唇形自然同步。
+
+【运镜·七十年代生活段落语法】
+
+以两人并肩行走时的横移跟拍为主，镜头始终与他们同速，保持两人在画面中央；两人之间的过肩正反打；每一次她拿起一样菜时，一次快速的变焦推近到那样菜。镜头稳定，绝不晃动。
+
+【表演的铁律】
+
+两人一直在走、在挑菜、在把菜往篮子里放。每一句台词之前与之后都有一个具体的动作。不得出现两个人站着不动念台词的画面。
 
 ━━━━━━━━━━━━━━━━━━
 
-【0.0—3.0 秒｜开打·十次交击】
+【0.0—4.0 秒｜赶集】
 
-第 0 帧：固定低角度广角，黄昏客栈后院正中央，熊霸天的铁棍正当头砸下，柳寒霜已经侧身让过——木凳被砸成两截，木屑飞溅。
+缓慢横移的广角：清晨热闹的街市，阳光穿过布棚洒在青石板上，菜摊上的蔬菜颜色鲜亮，赶集的人来来往往，鸡在笼子里咕咕叫。
 
-紧接着：她连刺三剑取胸口，他横棍连挡三下，三串火星；他回棍横扫腰际，她竖剑硬架，被震退半步；他扫堂棍扫脚踝，她翻身跃起越过铁棍；落地即反手一削，他仰身让过；他借仰身之势一棍上挑，她剑压棍头卸开。
+镜头穿过人群，找到并肩走着的两人：柳莺莺走在前面半步，一边走一边东张西望地看菜；韩子墨跟在旁边，提着空菜篮，眼睛一直看着她。
 
-每一次碰撞配一记鼓点。
+韩子墨清了清嗓子，凑近她一点。
 
-【3.0—5.5 秒｜追打上廊·八次交击】
+韩子墨：「莺莺，我们早点成亲吧。」
 
-横移跟拍。柳寒霜踩上酒桶借力，吊威亚跃上二楼回廊栏杆，白袍展开。
+运镜：横移跟拍，与两人同速，他开口时稳定在两人的中景。
 
-熊霸天追到廊下向上连抡，她在栏杆顶上边跑边挡：一棍——她剑格开，栏柱断；二棍——她跳过，栏柱断；三棍——她踩住棍头借力，再断一根；四棍——她俯身反刺他肩头，他缩肩避开。灯笼被震落，在地上燃起小火。
+【4.0—8.0 秒｜挑白菜】
 
-每断一根栏柱配一记锣声。
+柳莺莺在一个菜摊前停下，拿起一棵大白菜，翻来覆去地看，捏捏菜帮子，又凑近闻了闻。
 
-【5.5—8.0 秒｜翻越反击·九次交击】
+运镜：快速变焦推近白菜，再拉回。
 
-0.3 秒近景插入：她的脚在最后一根栏柱上一蹬。
+柳莺莺：「急什么？我还没挑好呢。」
 
-切回广角：她从他头顶翻过，空中就已出剑——反手一剑划开他后背的黑袍，金滚边耷拉下来。落地瞬间他头也不回反手横扫，她矮身让过；他转身连砸三棍，她左、右、左连闪，三棍砸在地上黄土炸开；她趁他收棍连刺两剑取手腕，他转棍格开两下。
+她眼睛盯着白菜，嘴角却偷偷往上翘，用眼角瞟了他一眼。说完，她把白菜往他的菜篮里一放。
 
-【8.0—11.0 秒｜贴身快打·十二次交击】
+反打近景：韩子墨低头看看篮子里的白菜，又抬头看她，眉头皱了起来——他不确定她说的是白菜还是他。
 
-紧凑双人近景，全片最快的节奏之一：
+【8.0—12.0 秒｜考虑考虑】
 
-棍尾捣腹——剑脊格开；剑削手腕——转棍挡住；棍头砸肩——她沉肩让过；剑刺肋下——他扭身避开；肘撞——她掌推卸开；膝顶——她提膝封住；她剑挑下巴——他后仰；他回棍压剑——她旋腕脱开；她剑劈膝——他竖棍挡下；他棍尾撞胸——她侧身；她剑扫——他低头；他铁棍勾住她的剑身一绞——
+两人继续往前走。韩子墨快走两步追上她，跟她并肩。
 
-剑从她手中脱飞，旋转着钉进院中的木柱。
+韩子墨：「你都已经答应我了。」
 
-【11.0—14.0 秒｜空手·十次交击】
+柳莺莺走到番茄摊前，拿起一个红番茄对着阳光照了照，又放下，换了一个更红的。
 
-立刻切回广角，一拍都不停。柳寒霜空手迎着铁棍冲上去：
+柳莺莺：「我答应的是，考虑考虑。」
 
-他当头砸下，她侧滑躲过，一掌拍在棍身上把棍路拍偏；他横扫，她跃起踩住棍身借力，一脚踢在他胸口，他后退两步；他怒吼连砸四棍，她连闪四步，每一棍都砸碎一样东西——木桌、酒桶、长凳、一只酒坛；她已经被逼到墙角那摞酒坛前，转身就抬脚。
+她把番茄放进他的篮子，自己背着手往前走了，辫梢的红头绳一甩一甩。
 
-【14.0—16.5 秒｜酒坛·八次交击】
+反打近景：韩子墨站在原地张着嘴，愣了一秒，赶紧提着篮子追上去。
 
-她连踢三只酒坛砸向他——他抡棍连挡三下，三只酒坛在棍上接连炸开，酒水喷了他满头满脸。
+【12.0—16.5 秒｜初八】
 
-他眼前一片模糊，胡乱横扫，她从棍下滑过冲向木柱，三步蹬上柱身，下落时拔出剑，落地的同时连劈两剑——他凭感觉举棍连挡两下，火星四溅，被震退一步。
+横移跟拍，两人走过挂满干辣椒的布棚下。
 
-【16.5—20.0 秒｜旋风·十四次交击】
+韩子墨从袖子里掏出一张折好的红纸，展开给她看，上面写着一个日子。他指着那个日子，满脸认真。
 
-广角与近景交替，全片密度最高段。
+韩子墨：「我算过了，下个月初八，是好日子。」
 
-熊霸天一边抹眼睛一边把铁棍抡成旋风直冲过来，卷起一圈黄尘，剩下的灯笼一盏接一盏被风吹灭。
+柳莺莺看都没看那张红纸，从旁边摊子上抓起一根又白又胖的大萝卜，举到他面前晃了晃。
 
-柳寒霜正面迎上，剑与旋转的铁棍连续交击：上、下、左、右、上、上、下、左、下、右——每一下都迸出火星，每一下都配一记鼓点。两人在院子里边打边转圈，踩过碎木与酒水，脚下黄土不断扬起，又撞翻了一条长凳。
+运镜：快速变焦推近萝卜，再拉回到她一本正经的脸。
 
-【20.0—23.0 秒｜回廊下·十次交击】
+柳莺莺：「下个月初八，我要来买萝卜。」
 
-两人边打边移到回廊底下的木柱之间。
+她把萝卜塞进他的篮子里。篮子已经满了一半，沉甸甸地往下坠。
 
-他一棍横扫，她绕柱闪过，木柱被砸出一道裂口；她从柱后刺出，他侧身；他一棍从柱旁捅来，她踩住廊下的木栏借力翻上半空；空中连劈三剑，他举棍连挡三下；她落在他身侧，他回身就砸，她滚地躲开，铁棍砸进地面半尺深，黄土炸开。
+【16.5—21.0 秒｜他生气了】
 
-【23.0—26.0 秒｜破棍·九次交击】
+韩子墨停住了脚步。
 
-他从地里拔出铁棍，双手高举全力劈下——这是他最重的一击。
+他把红纸攥回手里，嘴唇抿成一条线，耳朵根红了。他低头看看那一篮子菜，又看看她，眉头紧锁，把脸扭到一边，像个赌气的孩子。
 
-柳寒霜不退反进，迎着铁棍冲上去，剑刃贴着铁棍向下一滑——铁棍沿长度方向被劈成两半，左右两截飞了出去。
+韩子墨：「那你就跟萝卜过日子吧。」
 
-他手里只剩两截短棍，左右开弓疯狂乱砸：左、右、左、右——她连格四下，火星连成一线；第五下她旋身贴到他胸前，剑刃从他下巴前一掠而过。
+他把菜篮往她手里一塞，转身就要往回走。
 
-【26.0—28.5 秒｜胡子·八次交击】
+运镜：近景跟着他转身，他的背影在热闹的人群前显得有点委屈。
 
-0.3 秒变焦急推插入：熊霸天的眼睛瞪圆。
+柳莺莺抱着沉甸甸的菜篮，看着他的背影，愣了一下——然后忍不住"噗"地笑出声来，两个酒窝都露了出来。
 
-他那把浓密的络腮胡被齐齐削断，正在空中飘散——他还不肯停，双手各持半截短棍又扑上来：左砸、右砸、双棍交叉合击——她连闪三下，一脚踹在他胸口，他倒飞出去撞上酒坛堆，酒坛哗啦倒了一片，又一脚踢飞他左手的短棍，一剑挑飞他右手的短棍。
+【21.0—26.0 秒｜几个孩子】
 
-两截短棍在空中翻转。
+柳莺莺把菜篮往旁边的南瓜车上一搁，小跑两步追上他，一把挽住他的胳膊，把他拉住。
 
-【28.5—30.0 秒｜收尾·仍在运动中】
+他别着脸不看她。她踮起脚，凑到他的耳边，声音压得很低、很软，眼睛亮晶晶地看着他的侧脸。
 
-熊霸天从酒坛堆里挣扎着要爬起来，柳寒霜已经凌空扑到——她的剑尖在他光秃秃的下巴前一寸处急停，同一瞬间她借冲势在他头顶上方翻身而过，白袍在空中展开，落向他身后。
+柳莺莺：「那你说……想要几个孩子？」
 
-两截被挑飞的短棍正从空中落下，砸在他身边的地上弹起。
+运镜：缓慢推近两人的侧脸，她贴着他耳边说话，他的耳朵在阳光里红透了。
 
-最后一帧依然在高速运动中：柳寒霜正在空中翻身，白袍飞扬；熊霸天跌坐在碎坛与酒水之中，惊恐地抬头；短棍还在弹跳；碎木与黄尘还在飞。横移跟拍随着她的翻身持续移动，画面在运动中结束。
+韩子墨整个人僵住了。他慢慢转过头来看着她，眼睛越睁越大，嘴巴半张着，脸从耳根一路红到脖子。他的嘴角一点一点地咧开，抬起一只手，手指张开又合上，好像在数数。
+
+韩子墨：「三……不，五个！」
+
+【26.0—30.0 秒｜回家】
+
+柳莺莺笑得弯下了腰，两个酒窝深深的。她直起身，拉起他的手。
+
+柳莺莺：「那还不快回家准备彩礼！」
+
+她拉着他就往街口跑。韩子墨被拉得一个踉跄，回头一把抓起南瓜车上的菜篮——篮子一歪，几个红番茄骨碌碌滚了出来，滚过青石板路，一路滚到番茄摊前。番茄摊后面的胖大婶捂着嘴笑。
+
+两人手拉着手，在热闹的街市里一路小跑，韩子墨一只手被她拉着，另一只手抱着菜篮，篮子里的白菜叶子一颠一颠；柳莺莺的长辫子在身后甩着，红头绳在阳光里一闪一闪。
+
+最后一帧：阳光洒满的街市，两人手拉着手跑向明亮的街口，背影越来越小，身后是滚了一地的红番茄、笑着的胖大婶与热闹的人群。运镜：横移跟拍随两人奔跑，随后缓慢升起拉远，把整条街市与两人的背影一同纳入画面，画面在运动中自然收束。
 
 ━━━━━━━━━━━━━━━━━━
 
 【全局约束】
 
-masterpiece, highest quality，1970 年代香港武侠片质感。
+masterpiece, highest quality，1970 年代香港武侠片生活段落质感。
 
-柳寒霜始终白袍蓝腰带高发髻，熊霸天始终光头黑袍金滚边。熊霸天的胡子只在 26 秒被削掉。
+韩子墨始终是浅青长衫白腰带青发带；柳莺莺始终是桃红碎花短袄靛蓝长裤白围裙、单辫红头绳。
 
-全场只有两件兵器。剑在 11—16.5 秒钉在木柱上，由柳寒霜亲手拔回。铁棍在 23 秒被劈成两半，此后熊霸天手持两截短棍，28 秒被全部打飞。
+全片共九句主角台词，绝不增减。柳莺莺每一次逗他时，她的眼睛或嘴角必须泄露她在笑。
 
-破坏只能单向累积，必须由实际接触触发。两人体型差全程保持。
+菜篮里的菜依次增加：白菜、番茄、萝卜，只增不减，直到 26 秒几个番茄滚出。
 
-全片 30 秒无任何静止时刻，最后一帧处于运动中。
+两名主角的面孔与肢体全程结构稳定，绝不变形。背景人群始终在远处，绝不进入两人的近景。
 
 【负面提示词】
 
-开场对峙，亮相，拔剑仪式，对视，凝视，慢慢走近，站着不动，单独的表情镜头，单独的反应镜头，长时间的面部特写，变焦急推超过 0.3 秒，僵持，蓄力，摆架势，停顿，节奏缓慢，打斗中断，一招一停，互相等待，轮流表演，全片慢动作，收剑入鞘，转身离开，走出画面，结尾静止，定格帧，冻结画面，最后一帧静止；
+主角台词超过九句，背景人物说出清晰台词，旁白，内心独白，念出动作描述文字，念出运镜说明，字幕，人名字幕，Logo，水印，英文对白；
 
-能量光效，气功光，彩色剑气，发光武器，数字特效，CGI 质感，粒子特效；
+柳莺莺真的冷淡，柳莺莺真的拒绝，柳莺莺逗他时面无表情，柳莺莺生气，韩子墨发怒吼叫，争吵，悲伤，哭泣；
 
-现代数字摄影质感，饱和鲜艳的现代调色，手持晃动，FPV 运动，无人机镜头；
+两人站着不动念台词，表情僵硬，蜡像脸，空洞的凝视；
 
-快进感，跳帧加速，动作没有重量，模糊残影掩盖动作；
+面部变形，五官错位，换脸，肢体变形，多手，多指，身体融合，手臂穿过身体；
 
-流血，伤口，死亡；
+背景人物进入近景，背景人物挡住主角的脸，背景人物特写，背景人物面部变形，背景人物融合，背景人物复制，人群拥挤遮挡主角，菜贩离开摊子，路人加入对话；
 
-台词，对白，旁白，字幕，人名字幕，Logo，水印；
+蔬菜变形，蔬菜变色，蔬菜变成别的东西，菜篮里的菜凭空消失，菜篮消失；
 
-换脸，换装，柳寒霜头发散开，熊霸天胡子提前消失，兵器复制，出现第三件兵器，出现第三个人；
+打斗，兵器，亲吻，过度亲密；
 
-体型差消失，柳寒霜比熊霸天高；
+体型差消失，柳莺莺比韩子墨高；
 
-客栈消失，回廊消失，夜景，白天正午，现代建筑，背景板变成真实山景，破坏复原；
+夜景，雨天，冬天，现代市场，超市，现代建筑，街市消失，光照突变；
 
-硬切成黑屏，镜头瞬移，人物出画，低清晰度，卡顿，卡通渲染，动漫风格，3D 渲染。
+能量光效，数字特效，CGI 质感，现代数字摄影质感，饱和鲜艳的现代调色，手持晃动，快速剪辑，定格帧，结尾静止，低清晰度，卡顿，卡通渲染，动漫风格，3D 渲染。
 ```
 
 </details>
 
-### After dark at an American railway station
+### Doorway Shoulder Dance
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/american-railway-station-night.webp" alt="After dark at an American railway station" width="360" />
+<img src="https://magivideo.me/collected-media/posters/doorway-shoulder-dance.jpg" alt="Doorway Shoulder Dance" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125795305920880995) · 作者：@john_my07 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/doorway-shoulder-dance/prompt.txt) · [原帖](https://x.com/msjiaozhu/status/2131602086265823556) · 作者：msjiaozhu
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-A young American woman wearing a black leather jacket, a denim skirt, and black boots waits alone on a nearly empty New York City subway platform late at night. The station has a gritty American urban atmosphere, with old tiled walls, metal benches, flickering fluorescent lights, and a few American commuters scattered across the platform.
+主体：@图片1 的虚构成年女生，约 20 岁，保持同一张脸、栗棕色空气刘海长发、雾粉色米白滚边低 U 领短款细肩带背心和胸前米白系带、麻灰色白边低腰超短运动短裤；保持参考图中丰满上围、纤细腰腹和圆润胯腿的沙漏身材比例，运动中不变瘦、不变形、不换脸。从参考图的门口姿态开始，三段中身份、服装、发型和妆容始终一致。
 
-Suddenly, her eyes turn completely milky white, dark veins spread across her face, and she begins laughing uncontrollably. Her expression becomes increasingly disturbing. As a subway train approaches, she suddenly drops to all fours and crawls unnaturally toward terrified American passengers. People scream and desperately run away. One male commuter escapes into a narrow maintenance corridor, but she suddenly appears directly behind him, moving unnaturally while dragging her fingers along the walls. He turns around in terror as the station lights begin flickering violently. The lights completely go out as the last train pulls away. In the darkness, her two pale white eyes slowly appear inside the train's final rear window, staring directly into the camera.
+场景：@图片1 的住宅门口，暖灰肌理墙在右侧，深色开放门洞和浅色门套在左后方，深棕木地板在底部，左前方暖色自然光，9:16 竖屏。
 
-STYLE: Photorealistic American zombie horror, authentic New York City subway environment, cinematic 4K, realistic American-looking characters and passengers, handheld documentary-style camera, natural human movements, terrifying facial expressions, creepy uncontrollable laughter, flickering fluorescent lights, atmospheric shadows, realistic film grain, intense suspense and immersive horror sound design.
+音乐：原创欢快跳跃的 bounce dance-pop，约 130 BPM，四拍底鼓清楚有力，反拍拍手，弹跳的贝斯和俏皮的合成器拨弦小旋律，听起来像在逗人玩。抖肩、甩头和两次硬切都落在重拍上；只叠加很轻的落地脚步、衣料摩擦和室内底噪，没有对白，不要卡通搞笑音效。
 
-NEGATIVE: Cartoon, anime, obvious CGI, excessive gore, unrealistic movements, inconsistent character appearances, changing outfits, distorted faces, subtitles, text, logos, or watermark. No background music, no narration.
+摄影与剪辑：普通手机手持随手拍，镜头在人物胸口高度，带轻微自然晃动，构图保持原片的半身到中景；不推拉，不变焦。整段由三个同场景 Shot 组成，Shot 之间是明确硬跳剪，不要用叠化、闪白、擦拭或推拉代替。Shot 01、Shot 03 头顶到大腿中段入画，门洞和灰墙位置一致；Shot 02 只把人物拉近到半身。
+
+镜头段落：
+Shot 01：音乐一起，她从参考图姿态踮脚小跳，落在重拍上，膝盖弹着左右换脚，进入调皮的抖肩甩胸舞：双肩快速左右交替抖动，上身跟着左右甩，双手握小拳在胸前一上一下打拍，胸部随动作自然晃动。她歪头冲镜头坏笑，眨一下眼。
+Shot 02：重拍硬切到同一方向的半身近景，她吐一下舌头，猛地甩头让长发整片扬开，紧接一串更快的抖肩，张嘴大笑，脸和上半身完整同框。
+Shot 03：重拍硬切回较宽的门口构图，原地两下弹跳步，接左右侧并步，每次落地上身反向甩一下，再来一段最快的抖肩甩胸；最后一记重拍她单手叉腰、歪头挑眉坏笑定住，头发和衣角还带着余动。
+
+动作与画质：跳跃有真实重量，落地时膝盖缓冲，肩膀、手臂、头发和衣料的惯性不同步，整体欢快、调皮、像在捣蛋。上衣全程贴身稳定，肩带和领口不滑落。画质全程稳定一致，首帧即清晰，不出现噪点游动、模糊渐变、对焦呼吸或画面闪烁；只有甩头和快速抖肩时，发梢和手臂边缘允许有很短的自然动态模糊。真实手机色彩，门口暖光，皮肤自然不精修。实时速度，不慢放。
+
+禁止：把硬跳剪改成推拉、变焦或连续走近；三段中途换人、换衣服、换墙面或改变画幅；噪点游动、颗粒蒙层、整体模糊、模糊渐变、对焦呼吸、画面闪烁；影棚光、HDR、AI 精修皮肤；动作僵硬、机械或慢吞吞；身体部位局部特写、走光、衣服滑落；文字、LOGO、水印；扭曲夸张的鬼脸。
 ```
 
 </details>
 
-### From a night schoolyard to a sunset wedding
+### Kabukicho Night Group Walk
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/schoolyard-to-sunset-wedding.webp" alt="From a night schoolyard to a sunset wedding" width="360" />
+<img src="https://magivideo.me/collected-media/posters/kabukicho-group-walk.jpg" alt="Kabukicho Night Group Walk" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125431625991524398) · 作者：@TanLuAI · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/kabukicho-group-walk/prompt.txt) · [原帖](https://x.com/K01357405/status/2130982527196373262) · 作者：K01357405
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-【影像风格——全片最高优先级】 极度写实的电影质感，观感如同真实拍摄的电影片段，不能有CG感、AI光滑感、偶像剧滤镜或广告片的精致感。35毫米胶片质感，有自然细腻的颗粒和真实的镜头景深，24帧电影运动质感，自然的运动模糊。结尾必须低角度构图！！！
-
-只使用场景中真实存在的光源，没有美化打光。夜晚操场的光来自远处教学楼一排排亮着的窗户，以及场边一盏昏黄的路灯，画面偏暗，至少一半处于阴影中，暗部保留细节和胶片噪点。婚礼段的光来自真实的黄昏阳光，低斜、温暖，不过曝。色彩克制，不使用浓重滤镜。
-
-人物是真实的人：皮肤有毛孔、细小的绒毛和自然的血色变化，奔跑后脸颊泛红，额角有细汗，碎发被汗粘在脸边，不磨皮、不美颜。运动服是真实的涤纶面料，有褶皱和起球；婚纱的蕾丝和纱裙有真实的重量和质感。动作有真实的重量和惯性。
-
-全片没有魔法光效、粒子特效或卡通感。换装在同一个连续的跟拍镜头中瞬间完成，没有渐变过程，没有闪光、火花或光点。
-
-【时长】 10秒，16:9横屏，共5个镜头，镜头之间硬切。镜头5是一个连续不切的侧面低角度中景跟拍镜头，在其中完成瞬间换装。
-
-【方位与光线】 学校的足球场是一片平坦的草地，教学楼在球场远处，窗户亮着暖黄色的灯。手电筒的光从画面右侧照来。两人被照到之后，向画面左侧逃跑。镜头5中，两人始终在平坦的草地上从画面右侧向左侧奔跑，男主在前，牵着女主的手，女主在他身后半步。婚礼段的夕阳从画面右侧照来，也就是从两人的身后照来。
-
-【人物】 女主严格参考图@女主运动服参考图 {{Mixed 3}} 和@女主婚纱参考图 {{Mixed 4}} ，男主严格参考图@男主运动服参考图 {{Mixed 1}} 和@男主西装参考图 {{Mixed 2}} ，都由二十岁出头的成年演员饰演，两套造型中面容一致。
-
-女主：黑色长发，中分，脑后束低马尾，两侧有几缕碎发。校园段穿白色衣身、宝蓝色插肩袖和立领的运动服外套，白色T恤，宝蓝色带两道白条纹的运动长裤，白色运动鞋。婚礼段穿白色高领蕾丝婚纱：贴颈高领缀着珠片，上身是缀珠饰的蕾丝胸衣，半透明薄纱长袖点缀着蕾丝花片，下身是蓬大的多层纱裙和长长的拖尾，发型仍是低马尾。
-
-男主：黑色短发，自然纹理，刘海略垂在额前。校园段穿与女主同款的运动服。婚礼段穿黑色礼服西装，缎面戗驳领，白衬衫，黑色领结，左胸别一朵白色玫瑰胸花，黑色西裤和皮鞋。
-
-老师只出现声音和手电筒的光，全片不出现老师的身影。
-
-【场景】 学校足球场：夜晚，一片平坦的天然草地球场，草地有些磨损，露出几块泥土，白色的场地线有些斑驳。远处教学楼的窗户亮着，那是正在上晚自习的教室。
-
-婚礼草坪：黄昏，一片平坦开阔的草坪，草地修剪整齐。夕阳从画面右侧低低地照来，在两人的头发、肩膀和婚纱边缘镶上一道金边。草坪上只有他们两个人，远处立着一座缀满白花和绿叶的婚礼拱门。
-
-【镜头1｜00:00—00:02｜男主第一视角，追女主】
-男主的第一视角，摄影机在他的视线高度，随着他的奔跑上下颠簸，带着真实的呼吸感和晃动。
-画面前方几步远，女主在夜晚的球场草地上向前奔跑，低马尾左右甩动，运动服在远处的窗光下泛着淡淡的白。她回头看了一眼，笑出了声，又加快脚步。男主的右手从画面下方伸出来，向她够去，越来越近。
-音效：男主急促的喘气声、两人踩在草地上的脚步声、女主的笑声、远处的虫鸣。
-
-【镜头2｜00:02—00:03｜牵手特写】
-紧接镜头1，两人仍在奔跑。摄影机在两人的侧面，与他们同速跟拍，构图为两只手的特写。
-男主的手一把握住女主的手，女主的手指先是一僵，随即和他的手指扣在一起。两人的脚步慢了下来。
-音效：手掌握住的轻响、放慢的脚步声、两人的喘气声。
-
-【镜头3｜00:03—00:04.30｜侧面双人面部近景，对视】
-紧接镜头2，两人停下脚步，面对面站在草地上，手仍然牵着。摄影机在两人的侧面，与他们视线平齐，构图为两人的面部近景：男主在画面左侧，面朝右；女主在画面右侧，面朝左，两人都是侧脸。
-远处的窗光在两人的脸侧勾出一道淡淡的轮廓光，脸的另一半在暗处。两人还在轻轻喘气，脸颊泛红。女主抿着嘴笑，有点害羞地看着他，男主安静地看着她。
-音效：两人轻轻的呼吸声、远处的虫鸣。
-
-【镜头4｜00:04.30—00:05.80｜手电筒，老师的画外音】
-紧接镜头3，构图不变，两人仍在对视。
-一道雪白的手电筒光从画面右侧直直地照在两人的脸上。两人同时眯起眼睛，转头看向光源，表情一愣。
-画外传来一位中年男老师的声音，用标准的普通话，语气严厉又带点无奈：“你们不上晚自习在干嘛？”
-音效：手电筒开关“咔嗒”一声，随后是老师的画外音。
-
-【镜头5｜00:05.80—00:10｜一镜到底的侧面低角度中景跟拍，瞬间换装】
-紧接镜头4。这是一个连续不切的镜头。摄影机在两人的右侧，放在腰部以下的低位，略微向上仰拍，与他们同速平行跟拍。构图为两人的中景：两人从膝盖往上入画，并排占据画面约八成的宽度和高度，画面边缘只留出少量背景。整个镜头中，摄影机的位置、高度、仰角和跟拍速度保持不变，两人在画面中的大小、位置和奔跑方向也保持不变。
-
-00:05.80—00:07.30，夜晚的球场：两人对视一眼，忍不住笑出来。男主牵着女主的手，转身沿着平坦的草地向画面左侧全速跑去，女主被拉着跟在身后半步，笑着回头看了一眼光源。低角度的背景里，是夜空和远处教学楼亮着的窗户，手电筒的光从画面右侧晃动着追来。
-
-00:07.30，瞬间换装：在两人同时落脚的那一瞬间，画面在一刹那间完成切换，没有任何过渡。男主的运动服变成了黑色礼服西装，女主的运动服变成了白色蕾丝婚纱，夜晚的球场变成了黄昏的婚礼草坪，冷暗的夜色变成了金色的夕阳。两人的奔跑动作在切换前后完全连贯，下一步自然地迈出，牵着的手没有松开，面容和发型不变。
-
-00:07.30—00:10，黄昏的草坪：两人穿着西装和婚纱，在平坦的草坪上继续向画面左侧奔跑。保持中景构图，依旧是占据85%以上的画面。低角度的背景里，是粉金色的黄昏天空，夕阳从两人身后照来，在他们的头发、肩膀和婚纱的蕾丝边缘镶上一道金边。男主牵着女主的手跑在前面，西装的下摆随着步伐摆动；女主一只手提着裙摆，蕾丝长袖和纱裙随着奔跑飘动，低马尾在逆光中甩动。两人一边跑一边笑，男主回头看她，两人相视而笑，和刚才在球场上一样。画面在两人奔跑的笑容中结束。
-
-音效：两人的笑声和踩在草地上的脚步声贯穿整个镜头；换装的瞬间，远处的虫鸣一下子变成了风声，之后是婚纱裙摆扫过草地的沙沙声。
-
-【视觉约束】 女主在两套造型中面容、发型完全一致，男主在两套造型中面容、发型完全一致。镜头1中只看到男主的手，不看到他的脸。
-
-镜头5全程是侧面低角度中景跟拍，两人从膝盖往上入画，占据画面约八成，不使用全景或远景。换装在00:07.30一瞬间完成，是瞬间切换，不是渐变，没有切镜、遮挡、闪白或叠化。换装前后，摄影机的位置、高度和仰角，两人的大小、位置、奔跑方向和牵手的姿势完全一致。换装之后，两人穿着西装和婚纱至少奔跑2.5秒。两段奔跑都在平坦的草地上。
-
-婚礼段的草坪上只有男女主两个人，没有宾客。
-
-老师只出现画外音和手电筒的光，不出现身影。全片只有老师的一句话：“你们不上晚自习在干嘛？”，用标准普通话说出，没有其他对白。
-
-无字幕、无水印、无背景音乐，只有环境声、动作音效、笑声和老师的那一句画外音
+The two women from image 1 and image 2 lead the group, followed closely by the eight characters from images 3 through 10, walking arrogantly through the neon-lit streets of Kabukicho, Shinjuku, at night as if they own the entire district. Pedestrians nervously move out of their way. The camera smoothly tracks backward in front of the group, capturing their intimidating presence in a wide, slightly low-angle shot. High-end realistic 3DCG game cinematic, Japanese yakuza noir atmosphere, natural walking motions, real-time speed, consistent character appearances and outfits, single continuous shot, no cuts.
 ```
 
 </details>
 
-### The last train home
+### Market Alley
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/last-train-home.webp" alt="The last train home" width="360" />
+<img src="https://magivideo.me/collected-media/posters/market-alley.jpg" alt="Market Alley" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125849409078645150) · 作者：@oggii_0 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/market-alley/prompt.txt) · [原帖](https://x.com/studio_oneroom/status/2125812181040242977) · 作者：studio_oneroom
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-TITLE: THE LAST TRAIN HOME. Create a 30-second ultra-realistic live-action Korean zombie-apocalypse horror sequence. The protagonist is the same beautiful young adult Korean university student throughout: long straight black hair, natural Korean facial features, fitted white blouse, dark pleated skirt, black knee-high socks and casual sneakers. Preserve her exact face, hairstyle, body proportions and clothing. 00:00–00:04: Wide cinematic shot of an underground Seoul subway platform late evening. Fluorescent lights flicker, a few passengers wait silently. The girl rushes down the stairs clutching her backpack, looks behind her, terrified. A distant emergency announcement echoes. 00:04–00:08: She notices a male passenger standing motionless beside a vending machine, head tilted unnaturally, dark liquid at his mouth, fingers twitching. She steps backward. 00:08–00:12: He violently turns and charges. She screams and dodges; he crashes into the vending machine, drinks scatter, passengers flee. 00:12–00:17: A subway train arrives with metallic screech. She runs inside as terrified passengers push past. In the train window reflection, infected figures sprint down the platform. Doors close as infected passengers slam their hands against the glass. 00:17–00:22: Train moves. She collapses into a seat gasping. Across the carriage, an elderly passenger sits motionless staring at her. A child beside him points toward her backpack. 00:22–00:26: She turns. Her backpack moves by itself; scratching comes from inside. She unzips it slightly and a bloodied infected hand reaches out. She recoils. The elderly passenger raises his head, revealing completely black eyes. 00:26–00:30: Carriage lights switch off one by one. Emergency red lights illuminate her terrified face. She looks toward camera. Her nose bleeds, black veins spread from wrist toward neck, eyes turn completely black. She lunges directly toward camera. CUT TO BLACK. Native realistic audio: subway ambience, distant Korean announcements, footsteps, electrical buzzing, subway braking, door chimes, glass impacts, screams, heavy breathing, metallic rattling, infected growls, sudden silence. No background music. Photorealistic Korean zombie-horror movie, cinematic live action, practical infection makeup, detailed skin, realistic expressions and body movement, handheld camera, subway lighting, dramatic shadows, motion blur, suspenseful pacing, cinematic color grading. Negative: anime, cartoon, illustration, plastic skin, artificial CGI, excessive gore, graphic dismemberment, duplicated characters, face morphing, changing clothes, inconsistent identity, distorted anatomy, extra limbs, floating objects, impossible physics, subtitles, text, logos, watermarks.
+Created with MAGI-2 at Higgsfield
+
+MAGI-2、アクションもいけますね
+このプロンプトも、私はかなり使い倒しているのでよくわかりますけど、ちゃんと再現されています。
+
+これ、本気で次の作品は MAGI-2 メインで制作しようかなと考えています。
+1080pでこのコストで生成出来るなら圧倒的だと思います。
+
+------------
+プロンプト
+------------
+劇場アニメスタイルの高密度アクション。
+色調:緑がかった冷たいティールを基調としたカラーグレーディング。
+彩度と明度は全体的に抑え、純色を排する。
+暗部は黒に潰さず、緑がかったグレーに沈める。
+彩度を持つのは屋台の琥珀色のむき出しの電球と、破壊の瞬間に散る火花のみ。
+曇天の拡散光、湿った空気感。
+BGMなし、セリフなし、環境音あり。
+フルサイズ換算24mm F1.4の広角レンズのような画角感。
+
+# 制約
+すべてのカットで画角・アングル・焦点距離・カメラの高さを変えて単調にしない。
+カットの長さに緩急をつけること。「一瞬のインサート」と書かれたカットは極端に短く。
+画面内に文字・字幕・ロゴを表示しないこと。
+路面は濡れており、光を反射していること。
+フェードアウトは使用しないこと。
+映像は常に画面の四隅まで完全に満たし、円形の黒枠や暗い縁取りを描かないこと。
+店主たちは常に戦いから離れた物陰におり、戦闘には一切関わらないこと。
+
+# 方向指定（最重要・全カット共通）
+左右配置：キャラAが画面左、キャラBが画面右。
+向き：キャラAは常に右向き。キャラBは常に左向き。
+カメラは常に二人を結ぶ線の同じ側から撮り、全カットでこの左右関係を絶対に維持すること。
+いかなるカットでも左右を入れ替えないこと。
+
+# 登場人物
+## キャラA
+@Image1
+
+## キャラB
+@Image2
+
+## 店主たち
+市場の年配の店主が2〜3人。エプロン姿。戦いから離れた物陰にいる。
+
+# 情景
+アジアの古い下町市場の狭い通路。閉店間際で客はいない。
+様々な店が両側に密集している：
+プラスチック桶や鍋や箒が積まれた雑貨屋、
+干し肉とソーセージが吊るされた精肉店、
+湯気を上げるスープの寸胴鍋が並ぶ小さな食堂、
+果物と野菜を山積みにした青果店、氷の詰まった発泡箱の魚屋。
+防水シートの庇が頭上を覆う。
+照明：頭上に吊るされたむき出しの電球の琥珀色。濡れた路面がその光を反射する。
+奥行き構成：前景に吊るされた干し肉と雑貨、中景に両者、遠景に市場の通路が奥へ続く。
+
+# シーン
+閉店間際の市場に立つキャラAの元へ、キャラBが歩いて詰めてくる。
+店主たちが物陰に隠れて見守る中、二人の戦いが様々な店を次々と壊していき、
+キャラAは食堂の湯気で流れを断ち、屋根の上へ展開して逆転する。
+
+cut1:
+85mmの望遠圧縮。手前にキャラA（右向き）の肩と後頭部が大きくボケて画面左を占め、
+その肩越しに、精肉店の吊るされた干し肉の列の奥から
+キャラB（左向き）がゆっくり歩いて詰めてくる。
+通路脇では雑貨屋の店主が一人、様子を察して静かに台の陰へ身を低くする。
+環境音：濡れた足音だけが近づく。
+
+cut2:
+一瞬のインサート。マクロ。キャラA（右向き）の目元。
+琥珀色の光が瞳をかすめ、瞳孔がすっと細くなる。
+
+cut3:
+一瞬のインサート。マクロ。キャラAの靴底が濡れた路面を噛み、
+氷の欠片を踏み砕く。
+効果音：氷が砕ける短い音。
+
+cut4:
+16mmの超広角、地面スレスレの超ローポジション。
+キャラA（右向き、画面左から右へ）が爆発的に踏み込み、通路を一直線に駆ける。
+風圧で雑貨屋のプラスチック桶と箒の山が崩れ、
+店主が慌てず素早く台の下へ潜り込む。水しぶきがレンズ前を横切る。
+効果音：踏み込みの轟音、桶が転がる音。
+
+cut5:
+ミディアムショット。キャラA（画面左、右向き）の初撃を
+キャラB（画面右、左向き）が片腕で受け流し、
+返しの一撃がキャラAを青果店の棚へ叩きつける。
+棚が半壊して果物が転がり落ち、山積みの野菜が崩れて路面に散らばる。
+効果音：打撃音、棚が砕ける音、果物が転がる音。
+
+cut6:
+一瞬のインサート。台の陰から顔半分だけ覗かせた青果店の店主が、
+崩れていく自分の店の棚を呆然と見つめる。
+環境音：果物が落ち続ける音。
+
+cut7:
+キャラAのPOV。目の前に迫るキャラB（左向き）の連打。視界が左右に揺さぶられ、
+防いだ腕の隙間から相手の冷たい眼が見える。
+効果音：腕に当たる連続した打撃音。
+
+cut8:
+一瞬のインサート。マクロ。キャラAの視線の先、
+すぐ横の食堂の厨房で湯気を上げ続けるスープの寸胴鍋。
+
+cut9:
+キャラA（画面左、右向き）が食堂の寸胴鍋を蹴り倒す。
+白い湯気とスープの飛沫が爆発的に通路に噴き上がり、
+キャラB（画面右）の視界を白く塗り潰す。画面全体が湯気に覆われる。
+効果音：金属が倒れる音、蒸気の轟音。
+
+cut10:
+一瞬のインサート。ダッチアングルのクローズアップ。湯気の中、
+激しく揺れる電球の明滅がキャラB（左向き）の顔を照らし、
+腕で湯気を払うその表情から余裕が消える。そこにキャラAの姿はない。
+効果音：電球コードが軋む音、蒸気の音。
+
+cut11:
+ローアングル。湯気の天井を突き破って、
+キャラA（右向き）が精肉店の庇の支柱を蹴って屋根の上へ跳び上がるシルエット。
+吊るされたソーセージの列が反動で大きく揺れる。
+効果音：支柱を蹴る音、吊り物が揺れる音。
+
+cut12:
+ローアングル、キャラB（画面右、左向き）の視点側から見上げる。
+屋根の上のキャラA（画面左上）が逆光のシルエットになり、
+背後の曇天を切り取って頭上から飛びかかってくる。
+効果音：シートを蹴る音、風切り音。
+
+cut13:
+【時間が引き伸ばされるスローモーション】落下しながら体を捻るキャラA（画面左上）と、
+見上げて迎え撃とうとするキャラB（画面右下、左向き）。
+二人の間で、揺れる電球が一つ、コードから千切れて宙に浮かぶ。
+琥珀色の光がゆっくり回転する。カメラは二人の間を斜めに滑り込む。
+効果音：低くうなる持続音。
+
+cut14:
+時間が戻る。落下の全体重を乗せたキャラAの一撃が
+キャラB（画面右）を路面へ叩きつける。
+衝撃で周囲の店が同心円状に崩れ、雑貨と果物と氷が波のように押し寄せ、
+千切れた電球が路面で弾けて火花を散らす。
+飛沫が静まる中、台の陰から店主たちがそっと顔を出し、
+瓦礫と化した自分たちの店を見回す。
+フォロースルーの姿勢のキャラA（画面左、右向き）だけが通路に立っている。
+環境音：着弾の轟音、崩落の連鎖音のあと、水滴だけが戻る。
 ```
 
 </details>
 
-### The thirteenth floor chooses you
+### Night Homecoming Couple POV
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/thirteenth-floor-chooses-you.webp" alt="The thirteenth floor chooses you" width="360" />
+<img src="https://magivideo.me/collected-media/posters/night-homecoming-pov.jpg" alt="Night Homecoming Couple POV" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125920173903184107) · 作者：@Hope_Ai01 · 语言：en · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/night-homecoming-pov/prompt.txt) · [原帖](https://x.com/lishaoyao/status/2128513785023598706) · 作者：lishaoyao
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-GENRE: Cinematic mystery thriller
-DURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look
-
-STYLE: Shot like a real feature film. Natural real-time motion at normal speed, NO slow motion, NO time-lapse. Handheld-steady cinematography, shallow depth of field, realistic skin texture, cold fluorescent lighting, subtle film grain. Moody teal and green color grade.
-
-CHARACTER (keep identical in every shot):
-Emma, 30-year-old woman, shoulder-length brown hair, beige trench coat, black work bag on her shoulder, tired but alert expression.
-
-SETTING: A modern 12-floor office building, late at night, empty and quiet.
-
-SHOT 1 (0-6s): Medium tracking shot. Emma walks quickly across the empty lobby, heels clicking on marble. She presses the elevator button, the doors open, she steps in and checks her phone. Natural walking speed.
-
-SHOT 2 (6-13s): Inside the elevator, close-up on the button panel: floors 1 to 12, and above them an extra glowing button labeled "13". Emma notices it, frowns, and says quietly: "This building only has twelve floors." She presses "Lobby". The elevator starts moving UP instead, the floor display counting 10... 11... 12... 13.
-
-SHOT 3 (13-20s): The elevator dings and stops. Doors open slowly at normal speed to a dim corridor with flickering lights. Emma hesitates, then steps out. Camera follows from behind as she walks down the hallway. Her footsteps echo. The elevator doors close behind her.
-
-SHOT 4 (20-26s): The corridor opens into an office floor that is an exact copy of her own workplace: same desks, same posters, same coffee mug. On the last desk, her own desk, a phone starts ringing. Emma approaches, looks at the phone screen. Close-up of her face reflecting the glow of the screen.
-
-SHOT 5 (26-30s): Close-up on the phone screen: caller ID reads "EMMA". Emma whispers: "That's... my number." Sudden cut to black. White text on screen: "THE 13TH FLOOR".
-
-AUDIO: Empty building ambience, fluorescent light hum, elevator ding, echoing footsteps, ringing phone, low tense cinematic score building slowly. English dialogue with natural voice, no music lyrics.
-
-AVOID: Slow motion, horror, ghosts, monsters, blood, cartoon look, slideshow effect, static images, face or outfit changes between shots.
+15 秒高浓度纯欲亲密版Prompt：
+【基础规格与人物服装】
+生成一条时长严格为 15 秒的夜晚归家情侣日常真人视频。9:16 竖屏，24 fps，一镜到底第一人称“男友眼睛视角”实拍，全程不切镜。镜头即男友双眼，互动时男友的手和手腕从画面下缘自然伸出入画，全程不出现男友正脸或第三人称男性身体。使用 图片2 严格锁定成年女性角色的相貌、骨相、长发与公寓室内陈设，将环境统一转为夜晚室内暖黄灯光氛围（客厅暖灯与窗外暗蓝夜色作为自然纵深背景）。她赤脚居家，身穿一条柔粉色低光泽水洗缎面细肩带深V家居裙（深V领口贴合丰满胸型，自然露出精致锁骨与性感乳沟线条，腰间收腰垂坠）。整体状态松弛真实、甜蜜又带点小坏的亲密撩拨。
+【iPhone 实拍质感、光影与干爽真实肤质】
+机位保持成年男性自然视高（略微俯视，自然带出她仰头看人的娇俏与肩颈深V线条）。画面呈现真实 iPhone 主摄夜间手持录像质感：有自然的步态轻晃、贴近时的自动对焦变化与平滑自动曝光，中近景保持手机实拍的真实清晰度，仅在拥抱和贴脸极近距离时产生自然失焦，不用电影滤镜和夸张大光圈虚化。
+玄关过道与后方客厅由 2700K 暖黄筒灯及台灯柔和照亮，光线稳定温暖。人物面部、锁骨与胸口皮肤严格保持干爽柔雾的真实活人肌理，保留细腻毛孔与自然均匀的暖白肤色，全程肤色连续稳定，不磨皮、不泛油光。丰盈黑长发慵懒披散，几缕碎发自然落在颊边和锁骨，随动作自然摆动。
+【分段剧情与流畅表演】
+0–4 秒｜开门迎上，倚墙娇嗔
+夜晚玄关门外，钥匙开锁推门声响起，男友左手从左下缘入画推开房门，镜头自然迈进暖光铺洒的玄关。她正赤脚慵懒地倚在过道墙边，听见动静立刻转头，眼睛一亮、扬起软软的笑意，赤脚踩着木地板轻快走到镜头前站定，微微仰头看着男友轻声娇嗔道：“怎么现在才回来呀？”
+4–9 秒｜利落勾领口挑逗与拍手斥“讨厌”（核心高光）
+话音刚落，男友的右手从画面下缘自然伸出，带着熟稔又坏坏的挑逗劲儿，食指顺手利落地勾住她胸前柔粉深V领口边缘往下一拉——动作干脆流畅、毫无犹豫，衣料顺着指尖力道真实下拉一点，瞬间露出更多白皙肌肤与更深更性感的乳沟弧线。
+她被这一下逗得微微一愣，眼波闪过一丝猝不及防的羞怯，视线本能往旁轻躲了一下又立刻嗔怪地睨回镜头；她顺势抬起一只手轻拍开男友的手背、另一只手把领口自然往上拉回一点，唇角想绷住却忍不住微微上扬，用软糯带点气音的撒娇语气轻嗔道：“讨厌～”。
+9–15 秒｜羞怯扑怀、极近落吻与耳语收尾
+说完像是有点招架不住他直勾勾的目光，她顺势向前一步扑进镜头怀里轻轻抱住男友，把脸短暂藏到肩侧；镜头随拥抱下沉贴近她的黑发与暖光下的柔滑裸肩，画面一侧柔和虚化半遮挡（不黑屏）。约一秒半后她微微退开几厘米，保持在亲密的极近特写距离，镜头快速重新对焦在她泛着暖光的眉眼与深V锁骨上；她微微踮脚前倾，在镜头右侧方飞快落下一个极轻柔的吻，退开一点点，眼底含笑、用贴耳般的轻柔气声说道：“今天等你好久了。”尾音落下轻轻眨眼，目光依然黏在镜头里，画面在温柔余韵中自然结束。
+【声音设计】
+真实 iPhone 现场收音与自然中文女声对话：开门推门声、赤脚踩木地板轻响、勾领口和拍手时清晰的衣料摩挲声、轻拥与靠近时的贴耳呼吸声，以及安静室内的微弱底噪。女声自然生活化、带真实呼吸感与被逗笑时的轻软气音，三句台词节奏舒缓不抢拍，严禁播音腔或背台词感；全程无背景音乐、无旁白。
+【负面提示词】
+脸部漂移，换脸，违背图片2身份，出现男友正脸，第三人称男性全身入镜，切镜，转场，电影摇臂运镜，慢动作，过度美颜，磨皮塑料肌，油光满面，额头脸颊刺眼反光，脸颊突然变红，突兀腮红，脸部红斑，肤色闪烁，僵硬动作，手部悬空不自然，机械眨眼，口型与语音不同步，畸形手指，多指融指，手臂穿模，发丝穿脸，衣服穿模撕裂，完全走光露点，畸形胸型，曝光闪烁，白天光线，室内陈设移位，重滤镜，边框，字幕，水印，背景音乐。
+15 秒版的小微调开关
+如果跑出来觉得 9–15 秒同时塞“扑怀 + 侧吻 + 说台词”稍微有点赶，最立竿见影的改法是删掉第一句台词（0–4 秒改成只微笑迎上来不说话，把时间全留给后两段），只保留“讨厌～”和“今天等你好久了”两句，表演留白和喘息感会立刻松弛下来。
 ```
 
 </details>
 
-### Three dates by candlelight
+### Paris–Milan–Tokyo Fashion Run
 
-<img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/three-dates-candlelight.webp" alt="Three dates by candlelight" width="360" />
+<img src="https://magivideo.me/collected-media/posters/paris-milan-tokyo.jpg" alt="Paris–Milan–Tokyo Fashion Run" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125805598239269190) · 作者：@ivanka_humeniuk · 语言：en
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/paris-milan-tokyo/prompt.txt) · [原帖](https://x.com/ai_lifehack55/status/2126618560793546759) · 作者：ai_lifehack55
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-📌 PROMPT ( Video Episode 1):
+[DECLARATION]
+PHOTOREAL CINEMATIC FASHION EDITORIAL。総尺30秒、アスペクト比1:1。18の短いカットをハードカットでつなぐ、ファッション雑誌の撮影を追う実写の短編。画面に映る主人公は、どのカットでも常にひとりだけ。各カットは前のカットの終わりの位置と向きから続く。速く動く瞬間は激しいモーションブラーで一瞬に過ぎ、駆け抜けた跡に突風が巻き起こる。
 
-STRICT RULE: Absolutely no music, only diegetic sounds.
-Realism cinematic, real skin with pores and small marks, natural eyes, people and set lit only by this place's named sources: the tall candle burning on every table, lighting each face softly from below and in front, the far corners of the room and the gaps between the tables left dark; 1990 Kodak 35mm colour-negative film grade with softly faded shadows, soft halation around every flame and clearly visible organic film grain; still air with a faint haze.
-Framed on the rule of thirds, with a light anamorphic lens character: softly oval out-of-focus highlights in the background, and a fine 35mm film grain.
-Image reference 1 (location Restaurant Dining Room): the Restaurant Dining Room 100% as in the reference.
-Image reference 2 (character Stella): Stella, face, hair, body and clothes 100% as in the reference.
-Image reference 3 (character Brad): Brad, face, hair, body and clothes 100% as in the reference.
-Image reference 4 (character Tony): Tony, face, hair, body and clothes 100% as in the reference.
-Image reference 5 (prop Brick Phone): the Brick Phone 100% as in the reference.
-Image reference 6 (prop Newspaper): the Newspaper 100% as in the reference.
-Continuity: Stella is clean and unchanged from the reference, with no stain, mark or damage; Brad is clean and unchanged from the reference, with no stain, mark or damage; Tony is clean and unchanged from the reference, with no stain, mark or damage.
-In frame only: Stella, Brad, Tony and the background diners. Every other table is taken by elegant diners in 1990 evening wear who eat, talk and raise glasses, the whole room filled with their soft, wordless murmur and the clink of glasses and cutlery, and two waiters in white jackets pass far behind, always soft and out of focus, never near the leads; the grand piano closed. Stella and Brad sit face to face at the small candlelit table for two in the middle of the room, Stella screen left, Brad screen right, an arm's length apart across the table. Tony works the room behind them and comes to the table in S4 and S6. The brick phone stays at Brad's right ear the whole clip. The newspaper, folded and clean with no marks on it, and its gold lipstick stay in the pocket of Stella's long black wool coat, hung on a brass coat stand by the curtained arch, until S10. Eyelines never at the camera.
-Opening: diners moving between the tables; Brad seated, the brick phone at his ear; Stella seated across from him, her chin on her hand, an arm's length away.
-Brad speaks aloud 1 time between 1.3s and 3.5s and never again; silent before 1.3s and from 3.5s to the end.
-Tony speaks aloud 1 time between 7.8s and 10.0s and never again; silent before 7.8s and from 10.0s to the end.
-Stella speaks aloud 2 times between 10.4s and 17.9s and never again; silent before 10.4s and from 17.9s to the end.
-The background diners never speak a clear word in this clip.
-Performance: naturalistic screen acting, as in a serious drama shot on film; small, real reactions in the eyes, brows, mouth and jaw, nothing exaggerated.
-Stella is out to leave this date without one awkward word; once Tony brings the fake call she walks out toward her next date, with willpower.
-Brad is out to close his deal on the phone, rocking and turning in his chair, and never once looks at Stella, with persistence.
-Tony is out to rescue the lady as he has done before; he brings the fake call with a straight face, with perseverance.
-Pace: loud and comic at the start, then sly and quick; every shot opens in motion, a beat only where a line lands.
-S1 0.0-1.2s · wide, high, from the far end of the room, slow push-in · diners at every table lift glasses and lean in to talk, a waiter in a white jacket crosses the aisle; in the middle of the room, small at their candlelit table, Brad leaning back with the phone at his ear, Stella across from him.
-S2 1.2-3.6s · medium, two-shot across the table, eye level, slow push-in · Brad, leaning back in his chair, shouts into the brick phone, his free hand chopping the air, his eyes on the far tables; Stella, screen left, rests her chin on her hand, her eyes on him; soft diners behind; his voice begins at 1.3s and ends at 3.5s.
-S3 3.6-5.0s · close, cut at the collarbones, three-quarter from Brad's side, eye level, slow push-in · Stella's eyes stay on Brad, then slide right, past him, toward the room; her chin on her hand, her gold cuff in the candlelight; her look passing right of the lens, level; Brad's soft shoulder near right.
-S4 5.0-6.4s · insert, at tablecloth height, static · Stella's hand slides a folded banknote under the small silver saucer by the candle; a waiter's hand in a white sleeve comes in from the right and lifts the saucer away with the note under it.
-S5 6.4-7.6s · close, cut at the collarbones, front three-quarter, eye level, slow push-in · Tony, the saucer in his hand, meets Stella's look and gives one very small nod, his face still under the moustache; his look passing left of the lens, level; soft diners behind him.
-S6 7.6-10.2s · medium, three-shot at the table, eye level, handheld · Tony steps up beside the table, screen right behind Brad, and bends toward Stella, one hand behind his back; Brad sits half turned away in his chair, the phone at his ear, grinning; Stella screen left looks up at Tony; his voice begins at 7.8s and ends at 10.0s.
-S7 10.2-12.4s · close, cut at the collarbones, three-quarter from the right, eye level, tilting up with her · Stella presses her hand flat to her chest, her brows lifting, and rises from her chair; her voice begins at 10.4s and ends at 12.2s; her look passing right of the lens toward Brad, then rising; soft diners behind her.
-S8 12.4-13.6s · medium_close on Brad, over Stella's soft standing shoulder, eye level, static · Brad, the phone at his ear, glances at his gold watch and waves her off with the back of his free hand without turning his head; Tony soft behind him, screen right.
-S9 13.6-15.6s · medium, down the centre aisle, camera travelling backward ahead of her, eye level · Stella walks between the full candlelit tables toward the curtained arch and lifts her long black wool coat off the brass coat stand by the arch onto her arm without stopping; soft diners on both sides.
-S10 15.6-17.2s · insert, the newspaper in her hands at the arch, from above, static · the gold lipstick in Stella's hand draws one red line through a personal ad, then a small red cross beside the ad just below it; the coat over her forearm.
-S11 17.2-20.0s · close, cut at the collarbones, three-quarter, slightly low, slow push-in · Stella folds the newspaper against her coat, the corners of her mouth lifting; her voice begins at 17.4s and ends at 17.9s; her look passing left of the lens, low, on the newspaper; the red velvet curtain behind her.
-All speech is in English. Only the words inside double quotation marks are ever spoken aloud; every voice direction and every other word of this text stays silent.
-S2 (1.3-3.5s) Brad into the phone, to his broker, a man's voice of about 32, a loud, fast tenor with a light American accent, shouting: "Sell it, Jerry! Sell all of it!"
-S6 (7.8-10.0s) Tony to Stella, a man's voice of about 50, a dry, gravelly baritone with a light New York accent, low and formal: "Miss, a call for you. It's urgent."
-S7 (10.4-12.2s) Stella to her date across the table, a woman's voice of about 26, a bright, smooth mezzo with a light American accent, light and polite: "Oh no. Excuse me, Brad."
-S11 (17.4-17.9s) Stella to herself, quiet and dry: "Next."
-No speech in S1, S3, S4, S5, S8, S9, S10.
-Restrictions:
-- No music of any kind: no score, no soundtrack, no background music, no melody, no drone, no pad, no sting, no swell.
-- No added sound effects: no whoosh, no boom, no impact hit, no riser.
-- Only diegetic sound: the characters' voices and the natural sounds of this place.
-- No words but the quoted lines, each only inside its own Audio window; outside them no one on screen speaks, whispers or mouths a word.
-- Background people never copy the face or hair of any image reference; each referenced character appears once, as themselves.
+[REFERENCE]
+image1 は主人公のキャラクターシート。image2 は主人公の顔。主人公の顔、髪型、体型、衣装、靴は、この2枚の画像に描かれているとおり。
+
+[CONDITION]
+主人公は、パリ、ミラノ、東京の名所を一日で駆けめぐる、ファッション雑誌の撮影のさなかにいるモデル。パリは真昼の強い日差し、ミラノは午後の金色の光、東京は日が沈んだばかりの群青の空に灯りがともる時間。撮るのは、黒い服を着てカメラを構えたひとりのカメラマンで、その顔はいつも構えたカメラに隠れている。カメラマンはどの街でも、主人公より先に着いて待っている。ときにシャッターが切れた瞬間、世界はその一瞬のまま完全に止まり、止まった世界の中で動けるのは主人公ただひとり。主人公は撮られるたびに堂々と決め、街から街へ、何よりも速く駆け抜ける。色は鮮やかでコントラストが強い、ファッション雑誌の写真のような実写の映像。
+
+[SHOT FLOW]
+[Shot 1｜0.00~1.50秒]
+[START]
+パリ。地平線まで見える大きな引き。高い位置から、エッフェル塔とその前に広がる石畳の広場を見下ろす。広場の真ん中に、小さな主人公がポーズを取って立ち、手前に、背を向けてカメラを構えたカメラマン。
+[MAIN EVENT]
+街のざわめきと鳩の羽音だけが聞こえる中、シャッターの音がひとつ鳴る。
+[END]
+エッフェル塔を背に、広場の真ん中でポーズを取る小さな主人公と、手前のカメラマンの後ろ姿。
+
+[Shot 2｜1.50~3.50秒]
+[START]
+HARD CUT。カメラマンの肩越し。主人公の全身が正面に見え、その背後にエッフェル塔。カメラマンの肩と構えたカメラが、画面の手前の端にぼけて写る。
+[MAIN EVENT]
+シャッターの音とフラッシュに合わせて、重いキックとともに音楽が鳴り出す。主人公はシャッターが切れるたびに、ポーズを鋭く次々に変える。
+[END]
+フラッシュの光を浴びて、片手を腰に当てて決める主人公の全身。
+
+[Shot 3｜3.50~5.00秒]
+[START]
+HARD CUT。主人公の全身を、斜め下の低い位置から見上げる。主人公の背後に、真昼の空にそびえるエッフェル塔。
+[MAIN EVENT]
+主人公の足もとから、何十羽もの鳩の群れが一斉に飛び立つ。その瞬間シャッターが切れ、音楽がぷつりと途切れて、羽ばたく鳩も、宙に舞う羽も、広場のすべてが完全に止まる。
+[END]
+宙に止まった鳩の群れと羽に囲まれて立つ、主人公の全身。
+
+[Shot 4｜5.00~7.00秒]
+[START]
+HARD CUT。主人公の真横、全身が入る中くらいの距離。主人公のまわりの宙に、羽を広げたまま止まった鳩の群れ。
+[MAIN EVENT]
+物音ひとつない静けさの中、主人公だけが静かに動き出し、宙に止まった鳩のあいだを、ランウェイを歩くようにゆっくり抜けていく。目の前に止まった一枚の羽を、指先でそっとよけ、鳩の群れを抜けた先で、低く構える。
+[END]
+止まった鳩の群れを抜けた先で、低く構えて走り出す姿勢の主人公の全身。
+
+[Shot 5｜7.00~8.20秒]
+[START]
+HARD CUT。エッフェル塔のてっぺんから足もとまでと、その前に広がる広場がすべて入る、とても大きな引き。カメラは広場から遠く離れた高い位置で、広場を真横から見て、動かない。主人公は画面の高さの5分の1ほどの小ささで、広場の左寄りに立つ。そのまわりの宙に、止まった鳩の群れ。
+[MAIN EVENT]
+主人公が一瞬で広場を右へ駆け抜け、画面の右の外へ消える。駆け抜けた跡の石畳から、砂ぼこりが一直線に高く噴き上がって、画面の右の端まで続く。その瞬間、止まっていた鳩の群れが一斉に動き出し、突風に吹き散らされて舞い上がり、音楽が一気に戻る。
+[END]
+主人公の姿はすでに画面の外。広場を一直線に横切る砂ぼこりの壁と、舞い上がる鳩の群れと、そびえるエッフェル塔。
+
+[Shot 6｜8.20~9.50秒]
+[START]
+HARD CUT。ミラノ。ガッレリア・ヴィットリオ・エマヌエーレ2世の十字路を、高い斜め上から見下ろす、固定したカメラの引き。ガラスの丸天井から午後の金色の光が差し、磨かれたモザイクの床が光る。
+[MAIN EVENT]
+画面の左奥から、主人公が猛烈な速さで斜めに駆け込んできて、みるみる大きくなる。主人公は靴の底でモザイクの床を長く滑り、滑った跡の磨かれた床に、金色の光を映す筋が長く引かれる。主人公は画面の中央で低い姿勢のまま止まる。
+[END]
+ガッレリアの十字路の中央で、低い姿勢で止まった主人公の全身と、その後ろの床に長く引かれた光る筋。
+
+[Shot 7｜9.50~11.50秒]
+[START]
+HARD CUT。床すれすれの低いカメラ。画面の奥に、低い姿勢の主人公の全身。画面の手前の端に、背を向けてカメラを構えたカメラマンが、もう待っている。
+[MAIN EVENT]
+主人公がゆっくり立ち上がり、カメラマンに向かって顎を上げる。シャッターの音がビートに合わせて鳴る。
+[END]
+ガッレリアのアーチを背に、顎を上げて立つ主人公の全身と、手前のカメラマンの後ろ姿。
+
+[Shot 8｜11.50~13.50秒]
+[START]
+HARD CUT。カメラはガラスの丸天井の高さにあり、床を真下に見下ろす。モザイクの床の円い模様の中心に主人公。
+[MAIN EVENT]
+主人公がその場で鋭く一回転してポーズを取り、真上からのフラッシュが続けざまに光る。
+[END]
+真上から見た、円いモザイクの模様の中心で決める主人公。
+
+[Shot 9｜13.50~15.00秒]
+[START]
+HARD CUT。ドゥオーモ広場の大きな引き。カメラは白い大聖堂の正面を、広場の向こうに見る。画面の手前から、主人公が背中を見せて広場へ歩み出る。
+[MAIN EVENT]
+主人公が広場の真ん中で立ち止まり、くるりと振り返ってカメラのほうを向き、大聖堂を背にして全身で決める。シャッターの音がひとつ鳴る。
+[END]
+白いドゥオーモを背に、広場の真ん中で決める主人公の全身。
+
+[Shot 10｜15.00~16.30秒]
+[START]
+HARD CUT。ドゥオーモ広場を、高い真上から見下ろす。広場の石畳の真ん中に、主人公が立っている。
+[MAIN EVENT]
+主人公が一瞬で広場を右上へ斜めに駆け抜け、画面の外へ消える。駆け抜けた跡の石畳から砂ぼこりが噴き上がって、広場を斜めに横切る一本の筋になり、広場の鳩が一斉に舞い上がる。
+[END]
+主人公の姿はすでに画面の外。広場を斜めに横切る砂ぼこりの筋と、舞い上がる鳩。
+
+[Shot 11｜16.30~18.50秒]
+[START]
+HARD CUT。石畳の通り。カメラはレールのすぐ脇の、膝ほどの低い位置。レールは画面の右奥から左手前へ延びる。画面の右奥の、まだ遠い所から、オレンジ色の路面電車がレールの上を走ってくる。画面の左から、主人公が猛烈な速さで駆けてくる。
+[MAIN EVENT]
+主人公が、靴の底で石畳の上を長く滑り、まだ遠くにいる路面電車より先に、レールを横切って右へ滑り抜ける。ビートが一瞬途切れ、滑り抜ける主人公だけが、とてもゆっくり動く。奥の路面電車と、舞い上がった鳩と羽は、ふつうの速さで動き続ける。
+[END]
+レールを渡りきった右側で、低い姿勢で止まった主人公の全身と、その奥のレールを走ってくる路面電車。
+
+[Shot 12｜18.50~19.50秒]
+[START]
+HARD CUT。固定したカメラ。オレンジ色の路面電車の車体が、画面いっぱいを右から左へ横切っていて、その向こうは見えない。
+[MAIN EVENT]
+路面電車が猛烈な速さで画面を横切り終えると、音楽が一気に戻り、電車の向こうに、日が沈んだばかりの群青の空と、灯りのともった東京タワーが現れる。その手前の東京の道路の上に、低い姿勢の主人公がいて、すっと立ち上がる。
+[END]
+群青の空に灯りのともった東京タワーと、その手前の道路で立ち上がる主人公の全身。
+
+[Shot 13｜19.50~21.00秒]
+[START]
+HARD CUT。東京。高い斜め上から見下ろす、固定したカメラの引き。東京タワーのふもとへ続く広い道路が、画面の右奥から左手前へ斜めに延び、道路には落ち葉と紙が散らばっている。画面の右奥に、小さな主人公。
+[MAIN EVENT]
+主人公が、画面の右奥からカメラのいる左手前へ、道路を斜めに一瞬で駆けてきて、みるみる大きくなる。駆け抜けた跡の道路から、落ち葉と紙が主人公の背丈より高く噴き上がって、道路に沿って一本の筋になる。主人公は靴の底で道路を長く滑り、落ち葉と紙を扇形に跳ね上げて、画面の左手前で止まる。
+[END]
+画面の左手前で止まった主人公の全身と、その後ろの道路に沿って舞う落ち葉と紙の筋と、東京タワー。
+
+[Shot 14｜21.00~23.00秒]
+[START]
+HARD CUT。カメラマンの肩越し。カメラマンはもうここで待っている。主人公の全身が正面に見え、その背後に灯りのともった東京タワー。カメラマンの肩と構えたカメラが、画面の手前の端にぼけて写る。
+[MAIN EVENT]
+シャッターの音とフラッシュが、ビートに合わせてどんどん速く続く。主人公はシャッターが切れるたびに、ポーズを鋭く次々に変える。
+[END]
+フラッシュの光を浴びて決める主人公の全身。
+
+[Shot 15｜23.00~25.00秒]
+[START]
+HARD CUT。交差点を真上から見下ろす。道路一面に、落ち葉と紙が散らばっている。白い横断歩道の真ん中に主人公。四方の道路から、ヘッドライトをともしたタクシーとパトカーが、主人公へ向かって走ってくる。
+[MAIN EVENT]
+主人公が、回し蹴りのように片脚を大きく振り抜きながら、その場で何度も深く回る。回るたびに風が強まって渦になり、道路の落ち葉と紙が巻き上がって、主人公を中心に渦の形を描く。迫っていた車は風に押されて、主人公を中心に外へ滑っていく。
+[END]
+真上から見た、落ち葉と紙の渦の中心で回る主人公と、外へ押しやられた車。
+
+[Shot 16｜25.00~26.50秒]
+[START]
+HARD CUT。交差点の地面に近い低い位置から、横に見上げる。画面の下に道路、その上で、落ち葉と紙が渦を巻いて舞う中に、回る主人公の全身。
+[MAIN EVENT]
+渦の風が強まり、回り続ける主人公の両足が道路から離れ、主人公は体ごと宙へ浮き上がっていく。主人公の足もとと道路のあいだが、どんどん広がっていく。主人公の全身は、渦の中ではっきり見えたまま。
+[END]
+道路のはるか上の宙で、渦の風に乗って回る主人公の全身。
+
+[Shot 17｜26.50~28.00秒]
+[START]
+HARD CUT。真下から見上げる。群青の空に、灯りのともった東京タワー。その手前の宙に、渦をまとった主人公。
+[MAIN EVENT]
+宙のいちばん高い所で、主人公が大きな回し蹴りを放つ。重い低音とともに渦が一気に外へ弾け、落ち葉と紙が衝撃の輪になって四方へ飛び散る。
+[END]
+蹴り抜いた姿勢で宙に浮かぶ主人公と、四方へ飛び散る落ち葉と紙の輪。
+
+[Shot 18｜28.00~30.00秒]
+[START]
+HARD CUT。固定したカメラ。カメラはビルの中ほどの高さにあり、宙に浮かぶ主人公と同じ高さから見る。主人公の頭から足の先までの全身と、その背後にそびえる東京タワーが、画面に収まる距離。主人公の足の下には、はるか下の道路と小さな車の灯り。主人公のまわりに、飛び散っていく落ち葉と紙。
+[MAIN EVENT]
+主人公が宙に浮かんだまま決めのポーズを取り、まっすぐカメラを見据える。最後のシャッターが切れ、画面全体が一瞬、フラッシュで真っ白に光る。白い光が引くと、音楽が途切れ、宙の主人公も、飛び散る落ち葉と紙も、すべてが完全に止まっている。静けさの中に、シャッターの音が一度だけ響く。
+[END]
+東京タワーを背に、道路のはるか上の宙で決めたまま止まった主人公の全身と、そのまわりに止まった落ち葉と紙。
+
+[SOUND]
+重低音の効いた、テンポの速いトラップ系ヒップホップのインストゥルメンタル。太い808のベース、強いキック、細かく刻むハイハット、鋭いスネア。シャッターの音はビートの一部のように鳴る。台詞・ナレーション・歌声なし。
+
+[NEGATIVE]
+文字なし、ロゴなし。
+```
+
+</details>
+
+### Santa Maria Princess
+
+<img src="https://magivideo.me/collected-media/posters/santa-maria-princess.jpg" alt="Santa Maria Princess" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/santa-maria-princess/prompt.txt) · [原帖](https://x.com/ESTEBUENOSTUDIO/status/2131323244288344553) · 作者：ESTEBUENOSTUDIO
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Vertical 9:16, 15 seconds, one continuous handheld shot, raw phone-video realism, subtle micro-jitters, the camera always moving. The wooden deck of the Santa Maria at sea in 1492, bright sun, deep blue ocean, big white sails with red crosses, ropes and rigging, a tall wooden mast in the middle, a fishing net bundled in the rigging above the deck. Comedy without dialogue: no voice-over, and nobody speaks except the princess, who has only two short lines ("Hey!" and her final line); all other voices are only laughter. LANGUAGE: her two short lines are in English only, never in Chinese or any other language; she speaks with a refined, aristocratic British accent, in her own natural speaking voice with no voice effect. MUSIC: a jolly, rollicking sea-shanty tune on accordion, fiddle and a stomping drum, instrumental only, no vocals, no lyrics. A long rising fiddle note while the spyglass stretches, a sudden snap chord when it collapses, a fast, frantic jig for the chase, and a clumsy flopping tuba bounce when the net falls. The music stops dead on her "Hey!", so that the eye-flash sound and her final line are heard clearly over the laughter behind her; then the video ends with one short comic sting. Natural ambient sounds under the music: waves, wind in the sails, creaking wood, seagulls, running footsteps on the deck. No whoosh or magic sound effects, except the single eye-flash sound described in the last shot. Floating objects have no glow, no sparkles, no particles: they move as if pulled by invisible strings. 
+
+@Image   is the princess. She is playful and mischievous, fully alive and natural: a cheeky grin, a raised eyebrow, quick knowing glances at the camera as if sharing the joke, light and bouncy on her feet. EYES: her irises and pupils keep exactly the natural color of the reference image for the whole video, normal human eyes, never gold, never yellow; the only exception is one very brief, subtle Goa'uld eye flash at the moment indicated in the last shot. The princess wears an extravagant Spanish noblewoman's gown: crimson brocade with a deep U-shaped neckline edged with gold lace, huge slashed sleeves, a wide stiff skirt, a ruby necklace, giant gold hoop earrings; her hair is pulled up in a high bun under a tall tortoiseshell comb and a long black lace mantilla flowing down her back. Christopher Columbus is a man of 41, 175cm, shoulder-length reddish-grey hair, clean-shaven, a dark red velvet doublet, a black cap, black boots. He stands at the rail holding a short brass spyglass to his eye, looking at the horizon. From the start until 00:07, the princess stays visible in the frame, leaning against the mast behind Columbus, making magician hand gestures that control the spyglass. The camera always keeps the princess in frame. [00:00-00:02] Handheld camera swaying with the ship, moving along the rail. The princess points two fingers at the spyglass like a magician. The spyglass starts to extend by itself. 
+
+[00:02-00:05] The spyglass extends section after section, longer and longer, until it is three meters long. Columbus wobbles, trying to hold it up with both hands. Then the princess flicks her fingers. The spyglass snaps shut all at once. Columbus stumbles. 
+
+[00:05-00:07] The princess makes a pulling motion. The spyglass flies into her hand. She looks through it straight at the camera, grinning. [00:07-00:08] The princess bursts out laughing, doubled over, pointing at Columbus. Columbus grabs a rope hanging from the rigging, grinning. 
+
+[00:08-00:10] Columbus chases the princess around the mast, laughing. She runs toward the camera, her black lace mantilla flying behind her, still cracking up. 
+
+[00:10-00:12] The princess arrives in close-up, laughing, right under the rigging. Behind her, Columbus yanks the rope. The fishing net drops from the rigging onto her and wraps around her. A big silver fish flops down onto the top of her head, inside the net. She freezes, the fish on her head. She stops laughing at once, outraged, as if this is totally unfair and not funny at all. She shouts in her normal voice, in English: "Hey!" 
+
+[00:12-00:15] Still wrapped in the net, the fish on her head, she straightens up. Her outrage turns into cold dignity: she raises her chin, looking straight into the camera with a cold, haughty, superior look, one eyebrow raised. Then her eyes do a very brief, subtle Goa'uld eye flash, in this exact order: first her normal eyes; then, for half a second, a faint warm shimmer appears inside her irises, very dim, like the reflection of a candle flame in her eyes; her irises keep their natural color and texture and her black pupils stay sharp and fully visible; the whites of her eyes stay white; nothing shines out of her eyes, no beams, no rays, no lens flare, no bright spots. At the same moment, one short Goa'uld eye-flash sound: a low, resonant, metallic shimmer, like a soft deep hum with a faint ringing tail, half a second long. Then her eyes are completely normal again, in their natural color from the reference image. She says in her normal voice, in English: "Primitive human." Behind her, Columbus laughs out loud while she speaks, still holding the rope.
+```
+
+</details>
+
+### Victorian Christmas Eve POV
+
+<img src="https://magivideo.me/collected-media/posters/victorian-christmas-eve.jpg" alt="Victorian Christmas Eve POV" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/victorian-christmas-eve/prompt.txt) · [原帖](https://x.com/Nick_mmmAI/status/2127127003253870846) · 作者：Nick_mmmAI
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+A 30-second first-person POV mini-film, vertical 9:16, 12 shots with quick cuts every 2.5 seconds. Realistic historical film look, warm candle and gaslight, natural film grain. Seen through the eyes of a poor child in Victorian London on Christmas Eve, 1843.
+
+Shots: waking up in a frosty attic → opening a door onto a snowy cobblestone street → a chestnut seller → a lamplighter as snow begins → children sliding on ice → carolers with lanterns → a hand on a toy shop window → a butcher hands over a goose → the family dinner by candlelight → mother gives a small parcel → unwrapping a wooden horse → snow over London rooftops and St Paul's.
+
+Voice-over, calm British narrator: "You wake up on Christmas Eve, 1843. London smells of coal smoke and roasted chestnuts. The gas lamps flicker on as the snow begins. Carolers sing on every corner. This year, your family can afford a goose. And tonight, for the first time in your life... there's a gift with your name on it."
+```
+
+</details>
+
+## anime (8)
+
+### A quiet cup of noodles in anime
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/poster-371fe005b2b15db1.jpg" alt="A quiet cup of noodles in anime" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@studio_oneroom · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+添付の画像の人物がカップラーメンを作る動画 ファーストフレームに添付の画像を使わない
+
+セリフは全て日本語、環境音あり。
+
+# スタイル 日本のフルカラーアニメ、映画のような重厚なカラーグレーディング
+
+# 制約 すべてのカットで画角やアングルを変えて単調にしない。
+
+# 情景 場所：深い針葉樹の森の中。日中。木漏れ日が地面に斑に差し込む。 太い切り株の上に腰を下ろしている。 足元に小型ガスバーナーと金属製マグカップ。 カップ麺は赤いカップに白い文字で「NIPPON」のロゴ。
+
+# シーン ひとり森の中でNIPPONのカップ麺を作って食べるまでの一連の所作。 細かい手元の動きをテンポよく見せる。
+
+cut1: マクロショット、真横から。 地面にNIPPONカップだけが置かれている。 木漏れ日が斑にカップを照らす。 環境音：風、鳥の声。
+
+cut2: エクストリームクローズアップ。 親指の爪がカップの蓋の端に引っかかり、ペリペリと剥がし始める。 環境音：蓋を剥がす音。
+
+cut3: マクロショット。 手が小型ガスバーナーを地面に展開する。 環境音：金属の展開音。
+
+cut4: エクストリームクローズアップ。 親指がライターを擦る。一度空振り。 環境音：シャッという空振り音。
+
+cut5: エクストリームクローズアップ。 二度目で青い炎が点く。 【スピードランプ：スロー→着火で加速】 環境音：着火音、炎のボッという音。
+
+cut6: エクストリームクローズアップ。 青い炎がゆっくりゆらめく。 環境音：炎の音。
+
+cut7: マクロショット。 金属マグカップをバーナーの上に乗せる。 環境音：金属が置かれる音。
+
+cut8: エクストリームクローズアップ、真上から俯瞰。 水面に最初の気泡が現れ、ゆっくりと沸騰が始まる。 環境音：水が沸騰していく音。
+
+cut9: エクストリームクローズアップ。 指先がマグカップの縁に一瞬触れ、熱さで素早く引っ込む。 環境音：指が触れる微かな音。
+
+cut10: ワイドショット。 木漏れ日が地面をゆっくり動いている。誰もいない静かな森。 環境音：風が木の葉を揺らす音、鳥の声。長い間。
+
+cut11: マクロショット、斜め横から。 両手がマグカップからNIPPONカップへ湯をゆっくり注ぐ。 白い湯気が木漏れ日をキラキラと照らしながら立ち上る。 環境音：注ぐ音、湯気が立つ音。
+
+cut12: マクロショット。 手が蓋を折り曲げて閉じ、マグカップを蓋の上に重りとして置く。 環境音：蓋を折る音。
+
+cut13: マクロショット。 湯気がNIPPONカップの隙間から立ち上り、風でふわっと消える。 環境音：風。静寂。
+
+cut14: マクロショット。 両手が割り箸を袋から取り出し、パキッと割る。 環境音：パキッという音。
+
+cut15: マクロショット、真上から俯瞰。 手がNIPPONカップの蓋を開け、箸でかき混ぜる。 湯気が一気に広がる。 環境音：箸がカップに当たる音、湯気の音。
+
+cut16: マクロショット、斜め横から。 横顔。箸でラーメンを一口すする。 環境音：すする音。
+
+cut17: バストショット、斜め横から。 ふうっと息を吐いて遠くの木立をぼんやり見る。 目が細くなる。カメラがゆっくり横顔に寄っていく。 環境音：息を吐く音、風。シーン終わりへ向けて環境音がゆっくりフェードアウト。
+```
+
+</details>
+
+### An anime showdown over the last dinner roll
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/poster-d5820091a78de43e.jpg" alt="An anime showdown over the last dinner roll" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Style: High-energy hand-drawn action anime
+20-second spectacular hand-drawn anime comedy. Two adult siblings, a woman with short black hair wearing a burgundy sweater and a man with messy brown hair wearing a green sweater, notice the final golden dinner roll at the Thanksgiving table. Treat their competition with the intensity of an epic anime confrontation.
+00:00–00:02: Extreme close-up of a single golden dinner roll beneath a dramatic shaft of light.
+00:02–00:04: Split-screen close-up of both siblings' eyes widening simultaneously.
+00:04–00:06: Dynamic low-angle shot as both reach toward the breadbasket.
+00:06–00:08: Slow-motion close-up of their fingertips approaching the roll from opposite directions.
+00:08–00:10: Overhead shot with dramatic anime speed lines surrounding the table.
+00:10–00:12: Their fingers almost touch the roll.
+00:12–00:14: A third hand calmly enters the frame and takes it.
+00:14–00:17: Reverse shot revealing their cheerful grandfather casually eating the roll.
+00:17–00:20: Both siblings stare in complete disbelief as he asks, "What?"
+Maintain identical anime character designs, coherent hand positions, table geography and screen direction. Elaborate action framing, exaggerated anticipation and an abrupt comedic contrast. SFX: dramatic whooshes, heartbeat, bread crunch and synchronized dialogue. No music.
+```
+
+</details>
+
+### Anime festival sequence with synchronized audio
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2128202625241792964/poster.jpg" alt="Anime festival sequence with synchronized audio" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/LudovicCreator/status/2128202625241792964) · 作者：LudovicCreator
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+30 seconds of anime. One prompt. One generation.
+
+Made with MAGI-2, http://Sand.ai's new video model. The sound comes out with the picture: geta on stone, festival taiko, the firework boom.
+
+Which shot did you expect the AI to mess up?
+
+Full prompt first comment 👇
+
+made in @openart_ai
+1/2
+```
+
+</details>
+
+### Anime test showcasing a sense of speed
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126084218660827582/poster.jpg" alt="Anime test showcasing a sense of speed" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/yachimat_manga/status/2126084218660827582) · 作者：yachimat - AI Short Anime
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+MAGI-2疾走感テスト。結果はめちゃくちゃ良好！！
+てか絵柄保持力あるのにこの動きしてくれるの？？で、安いの？？？
+
+特に最後、〇〇スライドの前に来るバージョンですが、これでもなかなかでないんですよ。だから当時苦労したやつをあえてチャレンジしてみたんですが、いけました。
+
+プロンプトはちょっと雑なんですが（ｗ）貼っておきますね。キャラの描写とかスタイルちゃんと分けずにハードコードしちゃってるのでその辺は直して使ってください
+
+＜プロンプト＞
+
+Keep the exact art style, line art, colours, muted sepia-and-lavender palette and lighting of the start frame; same character, same outfit, same world. Beautiful anime compositing: soft diffusion bloom on the highlights, thin light rays, drifting dust and tiny sparkles catching the light, shallow depth of field with round bokeh, a slight handheld drift. Flat hand-drawn 2D anime, not 3D, not photoreal. No text, no logo, no watermark, no extra people.。
+
+参考<画像1>は主人公の人物設定。成人女性、銀白色の短いボブ、長い前髪が右目の一部へ自然に重なる。左右とも灰緑色の瞳が前髪の隙間から見え、目元は素肌と銀髪だけで構成する。黒いハイネックのライディングウェア、暗い下衣、黒い脚衣とブーツを全鏡頭で保つ。画像内のベージュ背景、設定画レイアウト、複数の人物像、立ちポーズは映像へ持ち込まない。
+
+参考<画像2>はバイクと舞台の設定。青黒色の重いスポーツバイク、太いタイヤ、一体型カウル、濡れたネオ東京高架高速道路、シアンとマゼンタのネオン、低い後方視点を使用する。バイク形状と色を全鏡頭で保つ。
+
+全体の運動ルール：主人公は同じ東向き高架高速道路を止まらず走り続ける。前の動作の反動と姿勢回復が、そのまま次の動作の準備になる。バイクは横へ瞬間移動しない。スロットル、制動荷重、カウンターステア、リーン、タイヤの接地、サスペンションの沈みと反発を順番に描く。シアンの高層ビルは進行方向の左、マゼンタの縦看板は右、中央高架は正面に保ち、背景と車線を途中でリセットしない。
+
+鏡頭1、約0.0〜2.6秒：路面40センチ、後輪の約2.5メートル後方からの低いFPV追跡。配送バンが前方で左から右へ横滑りする。主人公はスロットルを戻して前ブレーキを徐々にかけ、フォークが沈み、上体が前へ移る。バンの後方に一度だけ生まれた左側の隙間へカウンターステアし、滑らかな一つの円弧で回避する。回避の出口では反対方向へ振り返さず、車体を直立へ戻しながら加速する。カメラは後輪との距離を保って同じ円弧を追う。
+
+鏡頭2、約2.6〜4.6秒：低い左側面の平行追跡。前の回避から車体を戻す途中で、低く折れた標識梁と散らばった小さなコンクリート片へ入る。主人公は肘を曲げ、頭部と上体をタンクに沿わせて低くする。両輪は接地したまま梁の下を通る。瓦礫を踏むたびにタイヤが潰れ、フォークが短く沈み、上体と銀髪が一拍遅れて上下する。カメラは路面と平行に走り、跳躍や浮遊を見せない。
+
+鏡頭3、約4.6〜6.6秒：旋回外側からの斜め後方FPV追跡。ジャックナイフした大型車両の手前で主人公は小さく加速し、後輪サスペンションが沈む。左側の傾斜約20度の保守用道路へ現実的なカウンターステアから中程度のリーンで入り、両輪を斜面へ接地させたまま一つの長い円弧で大型車両を回避する。道路へ戻る際、車体の傾きと水平線が慣性を残して半拍遅れて水平へ戻る。左右へ蛇行しない。
+
+鏡頭4、約6.6〜10.1秒：高い斜め後方の広角FPV追跡から始める。前方左のガラス張り超高層ビルが重力で道路側へ回転し、下端の巨大な鉄骨梁と路面の隙間がバイク三台分から一台分へ連続して狭くなる。カメラは倒壊全体を一瞬だけ見せた後、主人公の後方へ高度を落とし、縮む隙間へ一直線に追随する。主人公は左右へ振らず、両輪を接地させたままスロットルを開け、上体をタンクへ伏せて最小シルエットになる。
+
+間一髪の成功を必ず時間順に描く。前輪、風防、主人公、後輪の順に梁の下を一度だけ通過する。通過中の全フレームで、銀髪・背中・バイク上端と梁の下端の間に、細く途切れないシアンの光の線を明確に残す。人物とバイクの輪郭を梁から完全に分離し、接触、擦過、火花を起こさない。後輪まで抜け切り、バイク全体が梁より前方へ完全に出て、梁との間にバイク二台分の水平距離が生まれる。そこで約0.35秒、明るく開けたネオン道路へ飛び出す姿を見せ、主人公の上体が少し起き、サスペンションが伸び、銀髪が後方へ解放される。観客が「抜けた」と確認した後、四〜六フレーム遅れて梁が主人公の背後の路面へ激突する。火花は梁と路面の衝突点だけから出る。粉塵と圧力波が背後から追い、カメラは衝撃に同期して一度だけ強く上下へ揺れる。粉塵が画面を覆った瞬間にハードカットする。同じ通過を繰り返さない。
+
+鏡頭5、約10.1〜10.8秒：主人公の顔の短い特写。銀白色の前髪が風で後ろへ流れ、左右の灰緑色の瞳が見える。主人公は前方の停止地点を認識し、瞳を絞り、息を止め、顎を締めたあと、左肩越しにカメラへ冷たい視線を返す。カメラは顔との距離を固定し、眼差しだけを主役にする。
+
+鏡頭6、約10.8〜15.0秒：道路中心線上、路面60センチの低い正面カメラ。カメラは主人公より前方にいて、一定速度で後退しながら、バイクが画面奥方向へ進む姿を正面から捉える。主人公が急ブレーキを開始すると、フロントフォークが深く沈み、タイヤが潰れ、上体と銀髪が遅れて前へ流れる。バイクは前進慣性を残したまま90度だけ鋭くヨーし、画面左向きの完全な側面姿勢へ入る。車体上部をカメラ側へ約40度深く傾ける。左脚は膝を伸ばし切って路面へ接地し、左ブーツが削れる。両輪はロックするが、バイクは横向きのまま画面奥へ約1.7秒滑り続ける。二本のタイヤと左ブーツから三本の独立した白煙、水煙、火花の軌跡が画面手前へ伸びる。主人公は左肩越しにカメラを見続ける。
+
+画面中央の中距離で停止する。停止の瞬間は、タイヤ変形、フォークの底付き、車体の前下方への沈み、上体の遅れ、銀髪の遅れ、強い一回の反発、小さな収束の順に見せる。停止後も車体をすぐ直立させず、約0.55秒だけ深い傾きと視線を保持する。白煙が手前へ流れ、火花と破片が遅れて止まり、速度の余韻だけが残る。
+
+画面：現代日本の劇場版フルカラー2Dアクションアニメ。精密な顔、銀白色のボブ、シャープな線画、深い黒、三段階のセル影、硬いシアンのリムライト、濡れた路面の反射。高速ピークだけ一〜二枚の不透明な黒・コバルト色の荒い作画スメアを使い、直後に精密な原画へ戻す。半透明の残像にしない。
+
+音：台詞とBGMなし。電動エンジン、濡れたタイヤ、風切り音、ドローンの空気抵抗、瓦礫の接触、ビル倒壊、長いロックタイヤ音。カメラの揺れは画面内の物理衝撃と同期させる。
+
+制約：参照するのは<画像1>と<画像2>だけ。動画の動き、動画のカメラ、動画の構図を参照しない。左右の灰緑色の瞳と自然な目元を維持し、目元へ装飾品や覆いを追加しない。主人公一人、バイク一台を維持する。バイク形状を変えない。実写、写実、3D、ゲームCG、水彩、紙質にしない。瞬間的な横移動、単調な左右反復、アーケードドリフト、垂直ウォールライド、大ジャンプ、浮遊、空中旋回をしない。背景をリセットしない。ランドマークの左右を交換しない。カメラを瞬間移動させない。ビルを静止したトンネルにしない。梁と人物・バイクを接触させない。成功確認より先に梁を路面へ落とさない。同じ通過を繰り返さない。最後を正面接近、横追跡、旋回、直立停止にしない。人物やバイクの複製、余分な手足や車輪、字幕、文字、ロゴ、水印を生成しない。
+
+ーーー
+HiggsFieldのMAGI-2でつくりました
+```
+
+</details>
+
+### Miniature delivery girl exploring a giant city
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125574502285529485/poster.jpg" alt="Miniature delivery girl exploring a giant city" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/AIwithSynthia/status/2125574502285529485) · 作者：Synthia
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+TINY DELIVERY GIRL, GIANT CITY 🚲
+
+Made it using MAGI-2 on @higgsfield
+
+#HiggsfieldPartner
+
+Prompt :
+
+Create a whimsical mixed-reality animation featuring a miniature hand-drawn 2D young woman with long black hair, a pink hoodie, denim shorts, white sneakers, and a tiny red delivery backpack exploring a gigantic photorealistic New York street. She encounters a massive pedestrian crossing where passing cars create powerful gusts of wind that nearly blow her away, climbs onto a giant sneaker left on the pavement, slides down a newspaper stand, discovers a giant hot-dog cart where she narrowly escapes a rolling pickle, sails across a huge puddle using a discarded coffee cup lid as a boat, and gets lifted into the air by a gust of wind using her delivery bag as an improvised parachute. Finally, she lands on top of a giant pizza slice and celebrates triumphantly until a human hand suddenly picks up the slice, leaving her dangling in disbelief.
+Combine expressive hand-drawn 2D animation with photorealistic urban environments, exaggerated scale, playful physics, cinematic macro close-ups, smooth camera movements, and seamless mixed-media compositing. Include realistic city ambience, traffic, footsteps, car horns, street vendor sounds, water splashes, wind, and playful comedic sound effects. No dialogue. Ultra-detailed visuals, consistent character design, cinematic depth of field, and high-end commercial animation quality.
+```
+
+</details>
+
+### Skateboarding through New York with a cat
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/poster-77163f1dbe5bac6b.jpg" alt="Skateboarding through New York with a cat" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithSynthia · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create a cinematic semi-realistic anime sequence using my uploaded girl reference as the exact character identity source; preserve her face, hairstyle, skin tone and body proportions throughout every shot.
+
+She wears a sporty red-and-white skirt with integrated shorts, a fitted white top with red detailing, dark blue Nike sneakers, a beige "Cool" cap, dark blue backpack, black digital watch and headphones around her neck.
+
+Include the same cute small ginger-and-white fluffy cat with amber eyes, maintaining realistic house-cat proportions at the girl's shin/lower-calf height. Keep both characters visually consistent throughout the sequence.
+
+Set the entire story across a vibrant, bustling New York City, featuring Times Square, Broadway, Manhattan skyscrapers, Brooklyn Bridge, yellow NYC taxis, subway entrances, brick buildings, street vendors, traffic lights, graffiti-covered walls and crowded sidewalks.
+
+The girl aggressively skateboards through the streets of Manhattan at extreme speed while the cat races alongside her, naturally weaving between pedestrians, taxis and street obstacles without falling behind.
+
+Use dynamic low ground-level chase-cam cinematography, fast tracking shots, aggressive whip-pans, punchy hard cuts, wheel-level close-ups and subtle handheld micro-shake.
+
+She races through Times Square, dodging yellow taxis and crossing pedestrians. As she passes a busy street coffee cart, she reaches out and grabs a takeaway coffee without slowing down. She takes a quick sip while maintaining perfect balance on her skateboard, then casually flicks the empty cup into a nearby trash bin as she speeds away.
+
+The cat follows closely, jumping over a small street obstacle and landing smoothly beside her.
+
+She suddenly spots a graffiti-covered wall near a narrow alley. Without hesitation, she accelerates, rides up the wall and performs an explosive skateboard wall jump. The cat leaps beside her in perfect synchronization. Both land together and immediately continue at full speed.
+
+Cut seamlessly to Brooklyn Bridge. The girl races along the pedestrian-side pathway, weaving past cyclists and tourists, with the Manhattan skyline and East River visible in the background. Use dramatic sweeping camera movements and dynamic aerial tracking shots.
+
+She launches her skateboard over a series of street obstacles, performs a stylish mid-air kickflip, lands smoothly and continues toward the waterfront.
+
+Transition into an industrial Brooklyn area featuring elevated subway tracks, steel bridges, warehouses, construction zones, rooftop structures and graffiti-covered tunnels.
+
+She ollies onto a low industrial rail, grinds across it, crouches beneath a steel bridge and races alongside a passing subway train. The cat keeps pace beside her, jumping over obstacles with impressive agility.
+
+As the subway train pulls away, she accelerates toward an elevated steel platform and launches into an enormous synchronized jump with the cat.
+
+Final shot: Both characters leap from the elevated structure into a street-level parking area, performing a spectacular synchronized mid-air trick before landing smoothly. The girl continues riding forward while the cat runs beside her. End with a dramatic low-angle tracking shot revealing the New York skyline in the distance.
+
+Maintain premium anime-game splash-art quality, clean linework, painterly cel-shading, crisp character rendering, expressive animation, cinematic New York lighting, dynamic anime speed lines and fluid movement.
+
+Audio: Natural New York street ambience, skateboard wheels rolling, trucks grinding against rails, passing taxis, subway rumbling, city crowds and wind rushing during jumps. No background music.
+```
+
+</details>
+
+### Skating through New York City with a cat
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125650088341246435/poster.jpg" alt="Skating through New York City with a cat" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/AIwithSynthia/status/2125650088341246435) · 作者：Synthia
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Skating through NYC with my little furry sidekick! 🛹🐱 Two besties, endless adventures! 
+
+Made using MAGI-2 on @higgsfield
+
+#HiggsfieldPartner
+
+Prompt :
+
+Create a cinematic semi-realistic anime sequence using my uploaded girl reference as the exact character identity source; preserve her face, hairstyle, skin tone and body proportions throughout every shot.
+
+She wears a sporty red-and-white skirt with integrated shorts, a fitted white top with red detailing, dark blue Nike sneakers, a beige "Cool" cap, dark blue backpack, black digital watch and headphones around her neck.
+
+Include the same cute small ginger-and-white fluffy cat with amber eyes, maintaining realistic house-cat proportions at the girl's shin/lower-calf height. Keep both characters visually consistent throughout the sequence.
+
+Set the entire story across a vibrant, bustling New York City, featuring Times Square, Broadway, Manhattan skyscrapers, Brooklyn Bridge, yellow NYC taxis, subway entrances, brick buildings, street vendors, traffic lights, graffiti-covered walls and crowded sidewalks.
+
+The girl aggressively skateboards through the streets of Manhattan at extreme speed while the cat races alongside her, naturally weaving between pedestrians, taxis and street obstacles without falling behind.
+
+Use dynamic low ground-level chase-cam cinematography, fast tracking shots, aggressive whip-pans, punchy hard cuts, wheel-level close-ups and subtle handheld micro-shake.
+
+She races through Times Square, dodging yellow taxis and crossing pedestrians. As she passes a busy street coffee cart, she reaches out and grabs a takeaway coffee without slowing down. She takes a quick sip while maintaining perfect balance on her skateboard, then casually flicks the empty cup into a nearby trash bin as she speeds away.
+
+The cat follows closely, jumping over a small street obstacle and landing smoothly beside her.
+
+She suddenly spots a graffiti-covered wall near a narrow alley. Without hesitation, she accelerates, rides up the wall and performs an explosive skateboard wall jump. The cat leaps beside her in perfect synchronization. Both land together and immediately continue at full speed.
+
+Cut seamlessly to Brooklyn Bridge. The girl races along the pedestrian-side pathway, weaving past cyclists and tourists, with the Manhattan skyline and East River visible in the background. Use dramatic sweeping camera movements and dynamic aerial tracking shots.
+
+She launches her skateboard over a series of street obstacles, performs a stylish mid-air kickflip, lands smoothly and continues toward the waterfront.
+
+Transition into an industrial Brooklyn area featuring elevated subway tracks, steel bridges, warehouses, construction zones, rooftop structures and graffiti-covered tunnels.
+
+She ollies onto a low industrial rail, grinds across it, crouches beneath a steel bridge and races alongside a passing subway train. The cat keeps pace beside her, jumping over obstacles with impressive agility.
+
+As the subway train pulls away, she accelerates toward an elevated steel platform and launches into an enormous synchronized jump with the cat.
+
+Final shot: Both characters leap from the elevated structure into a street-level parking area, performing a spectacular synchronized mid-air trick before landing smoothly. The girl continues riding forward while the cat runs beside her. End with a dramatic low-angle tracking shot revealing the New York skyline in the distance.
+
+Maintain premium anime-game splash-art quality, clean linework, painterly cel-shading, crisp character rendering, expressive animation, cinematic New York lighting, dynamic anime speed lines and fluid movement.
+
+Audio: Natural New York street ambience, skateboard wheels rolling, trucks grinding against rails, passing taxis, subway rumbling, city crowds and wind rushing during jumps. No background music.
+```
+
+</details>
+
+### Wind and sunlight in hand-drawn animation
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/poster-75f3c316f638ddc6.jpg" alt="Wind and sunlight in hand-drawn animation" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Exquisitely detailed hand-drawn anime with traditional painted backgrounds, delicate linework, golden autumn colors and subtle character animation. An original young adult woman with short black hair, a mustard-yellow coat and a red scarf travels on an old countryside train.
+00:00–00:04: Extreme close-up of an autumn maple leaf pressed against the moving train window before the wind carries it away.
+00:04–00:09: Wide aerial tracking shot of a cream-and-green train winding through a vast golden forest.
+00:09–00:14: Interior profile shot of the woman watching the scenery, shifting sunlight passing across her face.
+00:14–00:19: Over-the-shoulder shot as she opens a small notebook and sketches the mountains outside.
+00:19–00:24: Exterior low-angle shot as the train crosses a stone bridge above a glittering river, scattering autumn leaves.
+00:24–00:30: Close-up of her sketchbook. A real maple leaf blows through the slightly open window and lands precisely on her drawing. She smiles.
+Rich layered backgrounds, natural parallax, consistent character design, convincing wind and cloth movement. SFX: rhythmic railway sounds, rustling leaves, pencil strokes and gentle wind. No music or dialogue.
 ```
 
 </details>
@@ -16268,7 +21197,7 @@ Restrictions:
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-36445fb6/preview.jpg" alt="便利店劫案里的意外告白" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4fc2cea2-2b0e-4bfc-a986-cc417f0bf498.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/4fc2cea2-2b0e-4bfc-a986-cc417f0bf498.mp4) · 语言：en · 另见于：zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -16361,7 +21290,7 @@ FINAL SHOT: Extreme close-up of their faces, romantic eye contact, cinematic lig
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-7a8d2fa2/preview.jpg" alt="冰原上的八人队伍一镜登场" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/65558a59-3251-47ca-8679-5cd08d20882a.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/65558a59-3251-47ca-8679-5cd08d20882a.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -16619,7 +21548,7 @@ Keep the exact art style, line art, colours, muted sepia-and-lavender palette an
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-02b4e2ec/preview.jpg" alt="校园树下的假装偶遇" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2552600d-7678-496c-9a96-3a8e2fd8b574.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/2552600d-7678-496c-9a96-3a8e2fd8b574.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -16634,7 +21563,7 @@ Keep the exact art style, line art, colours, muted sepia-and-lavender palette an
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-6ca34618/preview.jpg" alt="蓝调时刻的城市追逐" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/0e541a92-2a50-4c56-aa13-cf1034f1c94d.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/0e541a92-2a50-4c56-aa13-cf1034f1c94d.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -17076,7 +22005,7 @@ Keep the exact art style, line art, colours, muted sepia-and-lavender palette an
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-93c5b8fa/preview.jpg" alt="雪山村的列车大冒险" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c40d19b0-6f77-49fd-9014-2428cf755485.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/c40d19b0-6f77-49fd-9014-2428cf755485.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -17118,515 +22047,685 @@ No dialogue, no text, no subtitles, no logos, no references to existing films or
 
 </details>
 
-## short-films (8)
+## Fantasy & Sci-Fi (7)
 
-### A blacksmith hears the patrol outside
+### A Goose Stole the King's Crown
 
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/poster-cc0ffc53904c96a9.jpg" alt="A blacksmith hears the patrol outside" width="360" />
+<img src="https://magivideo.me/collected-media/posters/goose-stole-the-crown.jpg" alt="A Goose Stole the King's Crown" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en
-
-<details>
-<summary>展开提示词</summary>
-
-```text
-6 shots. Total 25 seconds — shot 1 0.0–4.0s, shot 2 4.0–8.0s, shot 3 8.0–12.0s, shot 4 12.0–16.0s, shot 5 16.0–21.0s, shot 6 21.0–25.0s. Hard cuts, no transitions. Slow motion only on 1.0–3.0s and 13.0–15.0s; all other footage real-time.
-
-Style: 8K photorealism, shot on large-format film, organic grain and halation, high dynamic range. NOT a 3D render, NOT a game engine, NOT a game cutscene, NOT a cartoon. Period drama, tactile worn materials, pore-level skin. Technical: 24fps, 180-degree shutter, real motion blur, no flicker, no warping, no morphing, no frame interpolation.
-
-NO ON-SCREEN TEXT — CRITICAL: no captions, subtitles, titles, logos, watermarks or overlays of any kind. Clean frame first to last.
-
-THE SMITH: a broad-shouldered blacksmith, 182cm, weathered olive skin, short dark beard flecked with grey, dark hair tied back, an old burn scar across the left forearm. Sleeveless rough linen shirt dark with sweat, heavy scorched leather apron, leather wrist wraps.
-
-LIVING BODIES — CRITICAL: breath is heavy and irregular, shoulders rising on each inhale, a short grunt on every hammer release; sweat beads roll down the temple and drip off the beard; blinks uneven, a hard squeeze-blink on each spark burst; jaw clenching so the cheek muscle jumps; fingers re-grip the hammer handle between strikes; weight shifts foot to foot. When he listens he holds his breath, eyes moving first, head following a beat later.
-
-LIVING ENVIRONMENT — CRITICAL: the forge fire breathes and flickers irregularly, embers lifting on the draft; bellows-driven flame pulses; ash drifts; steam rises off the quench trough; rain drips through a gap in the roof into a puddle that ripples.
-
-LOCATION: a cramped stone forge at night, low timber beams, anvil centre, coal forge frame-left, water trough frame-right, a slatted wooden shutter on the back wall, a narrow back door.
-
-SHOT 1 (0.0–4.0s) — 12° (200mm) macro, low beside the anvil: the glowing orange blade fills frame, the hammer lands, a fan of sparks bursts toward lens in slow motion 1.0–3.0s, the blade flexing under the blow. Gentle handheld drift.
-
-SHOT 2 (4.0–8.0s) — 47° (50mm) side medium, waist-up, heavy handheld riding his rhythm: three real-time strikes, sweat flying. Far off, marching boots on stone. The hammer stops mid-air. He holds his breath, eyes snap to the shutter, head follows.
-
-SHOT 3 (8.0–12.0s) — 63° (32mm) over his shoulder toward the shutter, slow push-in: through the slats, an armoured patrol with torches passes in the street, firelight strips sliding across his face. He stays motionless, only his chest moving, a swallow. The light passes; he exhales slowly.
-
-SHOT 4 (12.0–16.0s) — 29° (85mm) low at trough height: tongs lift the blade, he plunges it into the water; slow motion 13.0–15.0s, a violent eruption of steam and boiling bubbles, droplets spitting, his face half-lost in vapor, eyes narrowed.
-
-SHOT 5 (16.0–21.0s) — 84° (22mm) low wide, slow push-in: he kneels, prises up a floor plank, revealing a hidden pit packed with dozens of finished blades wrapped in oiled cloth. He lays the new blade among them, palm resting on it a moment, thumb rubbing the cloth, jaw set.
-
-SHOT 6 (21.0–25.0s) — 18° (120mm) close-up, slow tilt up as he rises: three soft deliberate knocks at the back door, a pause, then one more. His eyes cut to the door first, head following. Firelight on half his face, the other half in shadow. His hand closes on the hammer handle. He breathes in and holds. Hold on his face; the clip ends unresolved.
-
-CAMERA: handheld throughout, real shoulder-mounted weight, breath and small over-corrections, never stabilized, never gimbal-glide, never floating drone; every move smooth and continuous in its own travel.
-
-LIGHT & COLOUR: forge fire as the single hard warm key from frame-left, deep falloff into black; ~70% near-black stone and soot; ~20% molten orange from the forge, blade and sparks; ~10% cold blue moonlight through the shutter slats. Blacks rich, highlights blooming on the hot steel.
-
-ATMOSPHERE: smoky forge air at real density, embers and ash from the fire, steam only from the trough, breath visible in the cold near the shutter.
-
-PHYSICS: a 2kg hammer with real weight, the arm absorbing each rebound, sparks falling with gravity, the plank resisting before it lifts. Nothing floats.
-
-AUDIO: diegetic only. Ringing hammer on steel, crackling coals, wheezing bellows, the hiss and roar of the quench, distant marching boots and armour clinks, dripping rain, the plank creaking, three knocks and one more on wood, his breathing. No music, no score, no swell, no drone, no dialogue, no voices.
-
-LOCKS: strike, listen, patrol passes, quench, hide the blade, the knock. Same face, beard, scar and apron in every shot. Light direction constant. Skin matte, never plastic. No CGI look, no AI smoothness.
-```
-
-</details>
-
-### A canyon romance on 35mm film
-
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/poster-9059aebcbff83417.jpg" alt="A canyon romance on 35mm film" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
-
-<details>
-<summary>展开提示词</summary>
-
-```text
-Duration：24秒
-Aspect ratio：9:16竖屏
-Overall style：90年代好莱坞冒险爱情片实拍质感，35mm柯达胶片颗粒与暖色光晕，大峡谷午后5400K暖金斜阳，赤红砂岩与蔚蓝晴空电影调色；真实皮肤毛孔、泪痕反光与风吹发丝；物理动量连贯，每镜开场已在运动中；严禁静止发呆、字幕、水印和录屏UI。
-
-SUBJECT / 角色与道具绑定：
-@ 图片1 命名为【男主】，面容、发型、体型、服装严格以角色卡为准；新增道具：背后背一只浅灰色大号户外双肩背包（内置降落伞）。
-@ 图片2 命名为【女主】，面容、发型、体型、服装严格以角色卡为准。
-【大角公羊】（纯文本）：体格健壮的落基山大角公羊，灰褐粗毛沾红岩微尘，头顶粗壮螺旋大弯角，琥珀色横瞳沉稳带戏谑感。
-（@只在此处声明一次，正文一律用中文角色名指代）
-比例与状态约束：公羊肩高至男主腰腹；崖边强风持续吹动发丝与衣角。
-
-ENVIRONMENT / 空间轴线：
-大峡谷赤红砂岩悬崖边，画左为深邃红岩峡谷深渊，画右为崎岖崖顶；午后暖阳高角度前侧斜射。女主在画左前方面朝画右，男主在画中偏左背对深渊，公羊在画右面朝画左逼近。
-
-AUDIO / 声音与台词位置，严格按时间：
-- 0.2s：【女主】（惊恐嘶喊）"Get away from him!"
-- 1.6s：【男主】（吃力大喊）"Stay back!"
-- 3.4s：重击闷响与碎石声；4.2s：【男主】（失重回声长喊）"Whoa— Ahhhh!"
-- 7.8s：【女主】（崩溃哭喊）"No, John!"
-- 9.6s：开伞充气闷响，风声退居底层。
-- 16.0s：【女主】（破涕为笑狂喜大喊）"Yes! Idiot!"
-- 21.0s：【大角公羊】短促傲娇鼻息轻哼 "Huh!"；22.2s：【男主】（画外音带笑夸赞）"Well done, buddy..."
-配乐：0.0s-9.5s 仅真实狂风与人声无配乐；9.6s 开伞瞬间切入90年代美式抒情摇滚风格纯器乐高潮（木吉他、失真电吉他与弦乐齐鸣，无人声歌词），22.0s后自然渐弱。
-
---------------------------------------------------------------------------------
-
-SHOT 1（0.0s-1.2s）| 女主惊恐扑前呼喊
-Subject：女主
-Action：0.0s 逆风冲前急停，左臂高抬前伸；0.2s 紧皱眉头张口朝画右惊恐嘶喊，碎发狂舞。
-Environment：虚化蓝天与红岩灌木快速晃动，暖阳照亮面部。
-Camera：50mm 近景微仰拍，手持急促微晃。
-Style：35mm胶片颗粒，暖金侧光勾勒发丝与肤质。
-Performance / Dialogue：0.2s 嘶喊 "Get away from him!"。
-Constraints：禁止静止开场，面容服装一致，手部正常。
-
-SHOT 2（1.2s-3.6s）| 悬崖边人羊角力与被顶飞
-Subject：男主、大角公羊
-Action：1.2s 男主背浅灰背包立于崖边，双手紧握公羊双角后仰角力；1.6s 侧头朝画左急喊；2.6s 公羊猛低头上顶挣脱控制，弯角撞中男主腰胯；3.2s 男主扬臂失衡向画左深渊倾倒。
-Environment：脚下红岩碎石飞溅，背景为深邃峡谷沟壑。
-Camera：35mm 手持中景跟拍，随撞击剧烈微晃。
-Style：硬朗自然日光，羊毛与衣料质感清晰。
-Performance / Dialogue：1.6s 咬牙大喊 "Stay back!"，严格先命中后失衡。
-Constraints：双手握角不穿模，背包稳固，禁止无接触飞出。
-
-SHOT 3（3.6s-4.6s）| 腾空飞出断崖
-Subject：男主
-Action：3.6s 男主仰面飞出画右砂岩崖缘，双腿悬空蹬踢、双臂挥舞，背着浅灰背包坠向画左深谷。
-Environment：画右层叠红岩崖头，画左壮阔峡谷全景。
-Camera：28mm 侧拍中全景，微摇跟拍抛物线轨迹。
-Style：午后暖阳通透，红岩层理分明。
-Performance / Dialogue：4.0s 失重惊呼 "Whoa—"。
-Constraints：比例自然不漂浮，服装与背包连贯。
-
-SHOT 4（4.6s-6.8s）| 高空自由落体坠入深谷
-Subject：男主
-Action：4.6s 男主四肢微张紧贴垂直红岩高速下坠，衣摆与头发被强风向上吹翻，不断远离镜头。
-Environment：巨大赤红峭壁高速向上掠过，带强烈速度模糊。
-Camera：24mm 垂直高俯拍，急速向下跟拍并微拉远。
-Style：胶片动态模糊，紧张窒息感。
-Performance / Dialogue：强风呼啸中回荡长喊 "Ahhhh!"。
-Constraints：人物与背包清晰可辨，肢体不扭曲。
-
-SHOT 5（6.8s-9.6s）| 女主崖边崩溃落泪
-Subject：女主
-Action：6.8s 逆风立于崖边，长发向后吹散，瞪眼张口僵住；7.6s 泪珠滚落暖光脸颊；8.0s 眉心紧拧、下唇颤抖崩溃哭喊。
-Environment：虚化峡谷天空，强风持续吹动发丝。
-Camera：85mm 极近景特写，轻微手持呼吸感。
-Style：暖金光照亮晶莹泪珠与泛红眼眶。
-Performance / Dialogue：7.8s 哽咽嘶喊 "No, John!"。
-Constraints：泪痕自然，表情不僵硬，面容严格一致。
-
-SHOT 6（9.6s-12.8s）| 降落伞绽放求婚反转
-Subject：男主
-Action：9.6s 深谷上空巨大纯白矩形翼伞骤然充气展开，平稳托起悬吊的男主滑翔；伞面正中印有巨大醒目红色粗体英文："WILL YOU MARRY ME?"。
-Environment：下方广袤红岩谷地与荒漠灌木，阳光明媚。
-Camera：35mm 悬崖大俯拍远景，平稳跟摇追踪滑翔轨迹。
-Style：开阔胶片大场面，白伞红字视觉冲击力极强。
-Performance / Dialogue：开伞闷响后抒情摇滚器乐高潮爆发。
-Constraints："WILL YOU MARRY ME?" 拼写严格准确无乱码，伞绳真实。
-
-SHOT 7（12.8s-17.6s）| 女主破涕为笑狂喜答应
-Subject：女主
-Action：12.8s 含泪微怔、双唇轻启；13.8s 双手颤抖捂嘴，眼角涌出笑意、泪珠滑落；15.6s 放下双手破涕为笑，笑眼弯弯朝崖下放声大喊。
-Environment：虚化暖色峡谷背景，金色阳光洒满面庞。
-Camera：85mm 极近景特写，极缓慢前推5厘米。
-Style：90年代浪漫胶片柔暖高光，泪光与笑容交织。
-Performance / Dialogue：16.0s 含泪狂喜大喊 "Yes! Idiot!"。
-Constraints：五指自然不穿模，情绪过渡流畅，严禁换脸。
-
-SHOT 8（17.6s-20.6s）| 男主伞下仰望灿烂大笑
-Subject：男主
-Action：17.6s 男主坐于吊带中双手握操纵带随风轻晃；18.4s 迎着暖阳仰头望向崖顶，绽放得意深情的灿烂大笑。
-Environment：头顶巨大纯白伞面与红字 "WILL YOU MARRY ME?" 占据上半画幅，背景湛蓝晴空。
-Camera：35mm 低角度仰拍中近景，随滑翔平稳轻晃。
-Style：阳光穿透白伞洒下暖光，青春浪漫感十足。
-Performance / Dialogue：无台词，灿烂大笑，满眼爱意。
-Constraints：伞带与双手握持结构合理不穿模，面容服装一致。
-
-SHOT 9（20.6s-24.0s）| 喜剧彩蛋：公羊得意直视镜头
-Subject：大角公羊
-Action：20.6s 公羊正面填满画面，琥珀色横瞳直视镜头神情淡定；21.0s 鼻孔微张轻哼一声；22.2s-24.0s 随男主画外音夸赞，公羊下巴轻微咀嚼、半眨眼定格，尽显冷面大佬喜感。
-Environment：崖顶虚化红岩背景，暖阳勾勒粗粝羊角与毛发绒光。
-Camera：100mm 极近景对称特写，稳如磐石制造冷面反差。
-Style：超写实动物毛发微距质感，延续35mm胶片色调。
-Performance / Dialogue：21.0s 公羊轻哼 "Huh!"；22.2s 男主画外音笑称 "Well done, buddy..."。
-Constraints：双角对称自然，禁止卡通拟人化变形。
-
---------------------------------------------------------------------------------
-
-NEGATIVE / 全片负面约束：
-静止发呆开场，禁止镜头以静止画面开场，任何字幕、花字、水印、Logo、手机录屏UI，塑料CG皮肤，过度磨皮，跨镜头换脸，服装发型漂移，人数增减，多手多指，手部穿模，人物漂浮，伞面英文拼写错误或乱码，公羊卡通化变形，台词错位。
-```
-
-</details>
-
-### A Christmas greeting on a skyscraper
-
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/poster-961269a3f087c1a8.jpg" alt="A Christmas greeting on a skyscraper" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
-
-<details>
-<summary>展开提示词</summary>
-
-```text
-No music. 20-second spectacular urban Christmas film following two professional window cleaners on a securely suspended maintenance platform outside a modern skyscraper. One wears a navy waterproof jacket and the other a red jacket. They decide to surprise the office employees by drawing a gigantic festive snowflake using removable white window-cleaning foam. Beautiful winter cityscape, dramatic perspective and realistic glass architecture.
-00:00–00:02: Extreme downward-looking shot revealing the dizzying height above a snowy city street.
-00:02–00:04: Wide aerial shot of the maintenance platform suspended outside the skyscraper.
-00:04–00:06: Close-up of a gloved hand drawing a long white foam line on the glass.
-00:06–00:08: Interior office shot of curious employees looking toward the window.
-00:08–00:10: Exterior side shot as both window cleaners rapidly add symmetrical branches to their design.
-00:10–00:12: Macro shot of delicate foam bubbles against the reflective glass.
-00:12–00:14: Interior reaction shot as the employees realize what the workers are drawing.
-00:14–00:17: Sweeping aerial pullback revealing the enormous completed snowflake covering several window panels.
-00:17–00:20: The two workers wave from their platform as the employees applaud through the glass.
-Maintain consistent skyscraper geometry, platform construction, safety equipment and snowflake design. Realistic glass reflections, foam texture, atmospheric perspective and coherent interior-exterior spatial relationships. SFX: wind, squeaking squeegees, platform machinery and muffled applause. No music.
-```
-
-</details>
-
-### A swordswoman pours wine in disguise
-
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/poster-690d7ae7b588cfd1.jpg" alt="A swordswoman pours wine in disguise" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@HarrysKomi · 语言：en
-
-<details>
-<summary>展开提示词</summary>
-
-```text
-7 shots, 25s: S1 0–3.5, S2 –5.5, S3 –9.5, S4 –12.5, S5 –17.5, S6 –20.0, S7 –25.0. Hard cuts, real-time, no slow motion. Opens mid-moment, no establishing hold.
-
-STYLE: 8K photorealism, shot on 35mm film, organic grain, warm halation on candle flames. NOT 3D render, NOT game engine, NOT cutscene, NOT cartoon, NOT anime. Operating style: classical martial-arts suspense, still compositions. Skin: pore-level, asymmetric, unsmoothed. Technical: 24fps, 180° shutter, natural motion blur, no morphing, no interpolation.
-
-NO ON-SCREEN TEXT — CRITICAL: no captions, subtitles, titles, logos, watermarks, Chinese characters or overlays of any kind, first frame to last.
-
-THE SCRIPT — CRITICAL: the only words spoken, by the woman, once, in shot 5, softly in Mandarin: "敬我师父。" Nothing added. The man never speaks; his mouth stays closed except to drink.
-
-LIVING BODIES — CRITICAL: Woman: slow controlled breath that catches once, irregular blinks, eyes reading both of his eyes, a fine tremor in her pouring wrist she cannot fully stop. Man: steady nasal breath, unhurried blinks, eyes flicking between her face and her hands, fingers resting loose near his sword.
-
-LIVING ENVIRONMENT — CRITICAL: heavy night rain pouring off the inn's eaves outside the open shutters; candle flames shuddering in each draught, light trembling across faces; a paper lantern swaying on its cord; steam curling from a clay teapot.
-
-ASSETS: Woman: 165cm, slender, fair warm skin, black hair in a low bun with a plain wooden pin, deep-brown eyes, faint red rims. Plain indigo cotton robe with a server's apron, a hollow silver ring on her right index finger. Man: 180cm, broad, weathered skin, black topknot, short beard, a thin old scar through his left brow, dark leather-trimmed robe, a long sword in a worn black scabbard lying on the table.
-
-GEOMETRY MAP: an empty roadside inn at night. A square wooden table centre frame; the man seated screen-left, the woman standing screen-right beside the table pouring; candles on the table between them; open shutters and the rain curtain deep background. Nobody else in frame.
-
-LENS LOCK: S1 63° (35mm). S2 12° (200mm). S3 18° (135mm) over his shoulder. S4 29° (85mm). S5 47° (50mm) profile two-shot. S6 12° (200mm). S7 84° (22mm) low, under the table edge.
-
-CAMERA: near-locked tripod weight, a barely perceptible 1–3° handheld breath, slow push-ins only, never gimbal-glide.
-
-LIGHT & COLOUR: three table candles as the only key, low and warm from between them, hard shadows climbing the walls; cool blue-grey rain light from the shutters behind as a rim. ~60% deep umber wood and shadow, ~30% candle amber on skin, ~10% cold rain blue. Rich contrast, warm blacks.
-
-ACTION TIMING:
-0.0–3.5s SHOT 1 wide: the man eats in silence; the woman approaches with a ceramic wine flask, rain roaring outside.
-3.5–5.5s SHOT 2 insert: her hand pouring wine into his cup; on her finger the hollow silver ring, its tiny lid open and empty.
-5.5–9.5s SHOT 3 on her past his soft shoulder: she sets the flask down and smiles warmly — the mouth warm, the eyes cold and still, lower lids tight; her gaze checks both his eyes for any sign he knows.
-9.5–12.5s SHOT 4 close-up on him: he lifts the cup, pauses; his eyes drop to her wrist, catching the tremor; a flash of understanding crosses his face for a fraction of a second, then is masked; he looks up slowly.
-12.5–17.5s SHOT 5 profile two-shot across the table, slow push-in: he smiles back; both smiling, neither meaning it; he raises the cup toward her; she says "敬我师父。" with a catch on the last word; a tear pools and spills down her cheek while her smile holds; she does not wipe it.
-17.5–20.0s SHOT 6 extreme close-up of his eyes: a slow blink, the scar shifting with his brow; his throat moves as he drinks the whole cup anyway.
-20.0–25.0s SHOT 7 low under the table edge: her left hand slides a short blade out of her sleeve; across from her, his hand already rests on the sword hilt beneath the tabletop; above, the candle flames shudder; both hold still.
-
-PHYSICS: real weight, wine stream arcing and splashing into the cup, the cup set down with a dull knock, sleeve cloth dragging over the blade. Nothing floats.
-
-ACTING: she plays the perfect hostess so he never suspects, reading him for knowledge; the tear is the one crack she lets through. He plays the grateful guest, deciding whether to let her finish. Gaze always engaged, never into the lens.
-
-AUDIO: diegetic only — heavy rain on the eaves, candle flutter, wine pouring, cup knocks, his swallow, cloth rustle, the faint scrape of steel in a sleeve, her breath and the single line. No music, no score, no swell, no pad, no off-frame voices.
-
-LOCKS: same faces, wardrobe, ring and sword across all cuts; candle light direction consistent; every shot a new angle. Skin true matte, fine pores, flattering. No CGI, no AI smoothness, no stabilized glide.
-```
-
-</details>
-
-### A weary knight falls from his horse
-
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-weary-knight-falls-from-his-horse/poster-651fa124c68ddecf.jpg" alt="A weary knight falls from his horse" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Gwsubsa · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
-
-<details>
-<summary>展开提示词</summary>
-
-```text
-Create a 15-second, 16:9 horizontal, ultra-realistic live-action medieval atmosphere film. Show one simple and emotionally clear action: an exhausted knight slowly falls from his horse, and his beloved catches him.
-QUALITY LOCK: Preserve premium photorealistic cinematic quality throughout the entire video. Detailed steel armor, realistic horse anatomy, natural fabric movement, soft diffused overcast lighting, misty atmosphere, stable anatomy, subtle film grain, realistic motion blur, and smooth professional camera movement. Do not reduce, blur, simplify, or stylize the image.
-The knight wears a complete enclosed medieval helmet throughout the entire video. The visor is fully lowered, locked, and opaque. His face, eyes, skin, and hair must never be visible. He wears scratched plate armor, chainmail, dark clothing, and a faded burgundy cape.
-The entire image uses a consistent overcast gray-blue color grade with light drizzle, pale fog, wet grass, and low contrast. No bright sunlight, no dramatic color changes.
-SHOT 1 — 0.0–3.0s
-Wide cinematic landscape shot of a misty medieval meadow with wet grass, dark red roses, bare trees, and distant Gothic ruins. The exhausted knight slowly rides a tired dark horse through the fog. The composition emphasizes the lonely atmosphere and surrounding landscape.
-SHOT 2 — 3.0–6.0s
-Side-tracking medium-wide shot following the horse walking slowly through the meadow. The knight's posture gradually becomes weaker and his upper body begins to lean slightly. His faded burgundy cape moves naturally and drags lightly across the wet grass. His fully enclosed helmet remains securely in place.
-SHOT 3 — 6.0–9.0s
-Near a ruined stone chapel, his beloved appears through the mist and walks toward the horse. The horse gradually slows and stops beside her. She gently reaches toward the knight's armored arm, preparing to support him.
-SHOT 4 — 9.0–12.0s
-The exhausted knight gradually loses his balance and slides gently from the saddle. His beloved catches and supports him, guiding his weight down carefully onto the wet grass. The movement is slow, realistic, emotionally restrained, and dignified. No sudden fall, no awkward movement, no violence.
-SHOT 5 — 12.0–15.0s
-The horse lowers its head and stands quietly close beside them. The woman cradles and supports the knight, holding his sealed helmet close against her shoulder as he rests. Pale mist slowly thickens around the three figures. The camera gently settles into a wide emotional composition. End with quiet grief and stillness.
-BACKGROUND MUSIC STYLE:
-Original slow medieval elegy, approximately 52 BPM, minor key. Felt piano, solo cello, low viola, soft sustained strings, and a distant dark harmonic texture. Very sparse opening, gradual emotional swelling, then a fragile unresolved ending. No vocals, lyrics, choir, heroic brass, trailer drums, or sudden climax.
-SOUND DESIGN:
-Wet horse hooves, light rain, wet grass movement, saddle leather, armor creaks, chainmail movement, horse breathing, quiet human breathing, and one distant church bell. Sounds should be natural, subtle, cinematic, and spatially consistent.
-STRICT NEGATIVE CONSTRAINTS:
-No dragon, battle, blood, gore, visible wounds, magic, modern objects, dialogue, text, logos, watermarks, bubble sound, water-drop sound effect, magical chime, synthetic whoosh, cartoon effect, UI sound, or digital transition sound.
-No exposed knight face, no visible eyes, no open visor, no helmet removal, no changing armor, no distorted anatomy, no extra limbs, no sudden movements, no unnatural horse movement, no abrupt cuts, no dramatic lighting changes.
-FORMAT: 16:9 horizontal landscape, 15 seconds, premium photorealistic live-action cinematic film, smooth continuous visual storytelling, natural motion and consistent character design.
-```
-
-</details>
-
-### An afternoon at a Japanese school baseball field
-
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/poster-d920a3ed78f1cdd1.jpg" alt="An afternoon at a Japanese school baseball field" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@TanLuAI · 语言：en
-
-<details>
-<summary>展开提示词</summary>
-
-```text
-更多玩法评测见 文章（饮料名称和样子可以随时替换）
-
-【影片总述】  制作一支30秒、16:9横屏、真人实拍质感的日式青春校园饮料广告。故事发生在初夏放学后，日本一所高中的棒球场边。以女生为第一视觉主角，讲一个完整的情绪变化：一颗意外滚来的棒球碰到她的脚，一个很高的棒球部男生带点挑衅地开玩笑，女生漂亮回击，男生主动赔礼，两人产生好感。全片表现青春期特有的较劲、局促和心动。叙事清楚，每个动作都有前因后果。前半段有轻微冲突和运动节奏，后半段逐渐放慢，最后落到冰镇葡萄汽水的清凉质感和两个人之间的默契上。  
-【整体影像风格】  真实摄影、真实校园、真实人物表演，具有日式青春运动电影的蓬勃感，以及校园爱情片细腻克制的情绪。人物之间带一点漫画式的戏剧张力，但所有画面都是真人实拍。人体比例、投球动作、衣服摆动、汗水和光照都遵循现实物理。不出现漫画线条、卡通表情、夸张特效、速度光带或二维文字贴纸。  整体色调略微偏暗。环境用低饱和的灰绿、青蓝、藏青和暖灰，人物皮肤保持干净自然的浅暖色。树荫下的暗部轻微偏青绿。白色水手服和白色棒球服都呈柔和的米灰白，高光不刺眼。棒球场的土地是低饱和的暖褐色。葡萄汽水的浅紫色是画面里唯一偏紫的颜色，让产品一眼就能被注意到。阳光照到的墙面和人物发丝带少量暖白光，避免大面积金黄、橙红和过重的青橙对比。画面有空气感和初夏的湿润温度，但不发灰、不糊脸，也不用浓雾掩盖细节。  画面清晰、细腻、噪点低。保留轻柔的光学过渡和极轻微的高光晕染，不加明显粗颗粒、老胶片划痕或脏污纹理。脸部保留真实皮肤质感，但不刻意放大毛孔，汗水不要表现成密集的白色颗粒。运动段落画面利落；近景里眼睛清楚；背景适度虚化，环境依然认得出来。  
-【校园环境与空间关系】  主要场景是日本一所高中的室外棒球场边，时间是下午四点半左右。最后一节课已经结束，棒球部正在训练，远处本垒附近有人在做打击练习。  球场： 地面是日本高中常见的整片土质操场，颜色是浅暖褐色，带着钉鞋踩出的痕迹和耙平的纹路。白色石灰边线略有磨损。本垒后方立着高大的绿色挡球网，三垒外侧有一个简单的球员休息区。 围网： 球场外围是深绿色铁丝围网。靠近女生的这一段围网有一扇敞开的边门，边门外紧挨着学生通行的水泥小路。 售货机： 一台日式自动售货机立在边门外、体育器材室侧面的水泥地上，头顶是一棵大树的树荫。机身干净，带轻微使用痕迹，透明展示窗里整齐排着两排饮料瓶，下方有投币口、退币口和取物口。机身上没有二维码、条形码、能读出的文字或品牌标志。 矮墙： 售货机旁边有一段到膝盖或大腿高度的浅灰色水泥矮墙，可以放饮料和书包。  固定方位（以女生面朝球场为准）：  围网的边门在她正前方偏左。 球场在围网后面，远处能看到本垒的挡球网和正在练习的队员。 售货机在她右后方，矮墙在她左侧。 棒球从边门方向滚过来。 男生从球场里穿过边门走来，停在她正前方偏左约三米处，面朝她。  女生始终站在边门外的水泥地上。全片的空间方向保持一致。  背景能看到三层浅灰白色教学楼，长窗规则排列，二楼有外侧走廊，有些窗内拉着白色窗帘。还能看到一条连接体育馆的带顶连廊和排列整齐的自行车棚。少量穿白衬衫或水手服的学生结伴离校，远处棒球部队员在收拾球具、用耙子整理场地。背景里不出现任何能读出的校名、招牌或标语。背景人物自然活动，不看镜头、不抢戏，也不突然围观起哄。  
-【女主外貌与服装】  女主是18岁的高中毕业年级女生，形象清秀、自然，有安静但不怯弱的气质。  脸型是柔和的小椭圆脸，颧骨不突兀，下颌线自然，脸颊保留轻微的青春饱满感。深棕色眼睛清楚明亮，眼神有观察力。眉毛自然平直，眉尾柔和，没有刻意修饰的锐利眉形。鼻子比例适中，嘴唇是自然的淡粉色。表情变化主要在眼睛、眉梢和嘴角，不使用夸张瞪眼、鼓腮或撅嘴。  黑色齐颈短发，发尾在下颌附近自然收拢。刘海轻薄、略有不齐，侧面有少量发丝随风贴近脸颊。妆容近乎素颜，没有浓眼线、假睫毛、闪亮唇釉或明显修容。额角因为天热有一层很薄的汗意，脸颊有健康的浅红色，整体清爽。  她穿白色短袖日式水手服：藏青色翻领上有两道细白线，胸前系藏青色布质领结。衣服合身但不紧绷，肩部和袖口有自然褶皱，白色布料完全不透明。下身是深蓝色百褶裙，长度接近膝盖，褶线整齐，走动时轻轻摆动。白色短袜配棕色乐福鞋，鞋面有柔和的皮革光泽。左肩背一个深色学生包，包上只挂着一个小巧的布质挂件。  她开场有一点被暑气困扰的疲倦。被棒球碰到后露出真实的不满，然后用行动回应男生的挑衅。她的回击干脆、有分寸，扔完球只轻轻挑一下眉，不做胜利手势。结尾的笑容从忍住到慢慢浮现，带一点“你也有今天”的得意。  
-【男主外貌与服装】  男主是18岁的高中毕业年级男生，棒球部成员。他非常高，约188厘米，比女生高出一大截。身形修长，肩膀宽而舒展，四肢有运动练出来的紧实感，是高中运动员的自然体态，不是健美式的肌肉。  他长得很帅：五官清爽立体，脸型略长，下颌线清晰。眉毛浓而自然，双眼皮，眼睛明亮，目光自信。鼻梁高挺，唇形清楚。嘴角习惯性地微微偏向一侧，形成一点不太服气的坏笑。  黑色短发，压在帽子下面，额前和鬓角露出几缕被汗打湿的头发。额角、鼻梁和颈部有少量汗水，脸颊因为训练微微泛红。没有胡须，没有浓妆，也不刻意打扮得成熟。他的“小坏”来自散漫的站姿、带笑的目光和爱逗人的性格，不表现为凶狠、轻浮或故意伤害女生。  他穿日本高中棒球部的训练打扮：  白色短袖棒球服，藏青色领边和袖口，胸前和背后印藏青色数字“7”，没有校名、队名或任何真实球队标识。 里面是藏青色短袖打底衫，袖口从棒球服袖子里露出一点。 白色棒球裤，裤腿收在膝盖下方，露出藏青色长袜；腰间系黑色皮带。 黑色棒球钉鞋，鞋面沾着褐色的土。 藏青色棒球帽，帽子上没有标志。 左手戴一只深棕色皮革棒球手套。  棒球服的领口和后背有汗湿痕迹，裤子膝盖处沾着一点土。跑过来时呼吸略急，停下后肩膀慢慢放松。  发现球碰到女生后，他先抬手碰一下帽檐、点头道歉，却因为对方瞪着自己的表情忍不住笑了，接着举起手套，挑衅地要她把球扔回来。被她一记快球打进手套后，他立刻露出意外又好笑的表情。最后他主动买饮料赔礼，神情比开场认真。  
-【饮料与道具】  全片使用同一款虚构品牌的冰镇葡萄汽水，品牌名为“紫遇”。  瓶子：500毫升透明塑料瓶，瓶身线条简洁。 液体：透亮的浅葡萄紫色。 瓶盖：深葡萄紫色。 标签：奶白色底，印着简洁的葡萄插画，留有清楚的品牌展示区。标签上没有二维码和条形码，也不出现任何真实品牌标识。 质感：瓶身有自然的冷凝水，较大的水珠慢慢滑落，瓶内能看到细小气泡不断上升。  女主开场买的那瓶和男主后来买的那瓶包装完全一样。  棒球是正常尺寸的白色硬式棒球，有红色缝线，表面带一点土痕。全片只有这一颗球。棒球、手套和饮料的大小在所有镜头里保持不变。女生的饮料和书包放到矮墙上后，由她本人拿回；男生买的新饮料一直在男生手里。棒球被扔回后一直在男生的手套里，不凭空消失。避免凭空多出或消失瓶子和球。  
-【摄影与剪辑原则】  24fps电影运动质感。人物近景用50mm到85mm焦段，交代空间和运动的全景用35mm，产品细节用85mm到100mm近摄。动作和反应交替剪辑：先拍来球，再拍女生的反应；先拍男生挑衅，再拍女生处理球；球进手套后再切男生的表情。关键的投球动作必须在一个连续镜头里看清，不用快速碎切掩盖动作关系。  拍棒球碰到脚时，用侧前方的正常低机位，只拍小腿以下和地面，不从裙底方向拍。拍女生投球时，摄影机在两人连线的侧面，高度正常，完整看到她的出手、棒球的飞行路线和男生的手套。不使用有窥视感的角度。两人产生好感的段落用正面上半身双人近景，让双方的表情都清楚可见。两人身高差明显，女生需要抬头看他。  
-【声音总要求】  配乐是无旋律的背景音乐：只有很轻、很薄的夏日氛围铺底，比如柔和的低频长音和一点空气感，没有旋律、和声、歌曲和人声哼唱，没有钢琴、弦乐或明显的节奏鼓点。  其余全部是现场音效：蝉鸣、树叶声、远处模糊的校园活动声、远处清脆的击球声、棒球在地上滚动、钉鞋踩在水泥地上的声音、球进手套的“啪”、投币、瓶子落入取物口、呼吸、衣料摩擦、塑料瓶轻碰、拧盖和气泡泄压声。  不加旁白，不加对白，不加夸张的卡通音效。校园环境声里不出现能听清的台词，不使用带旋律的上下课铃，也不出现棒球部整齐的口号声。  
-【分镜】  [00:00–00:04] 镜头一：女生的清凉瞬间被打断  85mm正面面部近景开场，摄影机在她正前方，从球场方向拍过来。女生站在售货机旁的树荫边缘，白色水手领和藏青色领结清楚可见，左肩背着深色学生包。她刚从取物口拿出一瓶冰镇“紫遇”葡萄汽水，把瓶身轻轻贴在右侧脸颊上，眼睛短暂地、放松地眯起，嘴角带一点舒服的弧度。瓶身上的冷凝水和浅紫色液体在散射光下清楚可见，背景是虚化的绿色围网和浅白色教学楼。  远处传来一声清脆的击球声。  切侧前方低机位中近景，只拍她小腿以下和地面，摄影机在她的左前方。一颗被打偏的白色棒球从她正前方偏左的边门方向滚过来，在水泥地上轻轻弹了两下，速度已经很慢，最后“咚”地碰到她左脚的乐福鞋鞋侧，停在鞋边。接触力量很小，她只是下意识把左脚往后缩了一下，身体微微后移，没有跌倒，也没有受伤。  切回她的上半身：拿着饮料的手停在脸边，她低头看了一眼脚边的球，再迅速抬眼看向边门。  音效：近处轻微的蝉鸣，远处一声清脆的击球声，瓶身和手指的摩擦声，棒球在水泥地上滚动和轻弹的声音，碰到鞋子的一声轻响，女生短促的吸气声。  [00:04–00:08] 镜头二：很高的7号棒球部男生  紧接镜头一，女生仍站在售货机旁，右手拿着饮料停在脸边，棒球停在她左脚边。切50mm中景，摄影机在女生右后方，越过她的右肩拍向边门。男生从边门慢跑出来，钉鞋从土地踩上水泥地，停在她正前方偏左约三米的地方。他比她高出一大截，胸前藏青色的数字“7”清楚可见，左手戴着棒球手套。他抬起右手碰了一下帽檐，轻轻点头表示歉意，胸口因为刚跑过来而轻轻起伏。  切男生面部近景，摄影机在女生的位置附近，略微仰拍以表现他的身高。帽檐下他的眼睛清楚可见。他看到女生不高兴地盯着自己，嘴角忍不住偏向一侧，露出一点顽皮的笑。他用眼神示意她脚边的棒球，然后把戴手套的左手懒懒地举到胸前，手套口朝着她，右手手指轻轻往自己这边勾了一下，示意她把球扔回来，好像笃定她只会软软地抛过来。  切女生正面近景，她仍抬头看着他。她没有马上回应，视线先停在他的坏笑上，再移向脚边的棒球，最后落在他胸前的手套上，眉梢极轻地扬了一下。她把贴在脸边的饮料放下来，表情从不满变成已经有了主意的平静。  音效：钉鞋从土地踩上水泥地的声音，男生轻微的喘气声，远处又一声模糊的击球声。没有口哨、挑衅台词或喜剧提示音。  [00:08–00:14] 镜头三：一记快球，漂亮回击  紧接镜头二，男生仍站在她正前方偏左约三米处，手套懒懒地举在胸前。先拍50mm腰部以上的中近景：女生把饮料稳稳放在左侧的矮墙上，瓶底碰到墙面发出一声轻响。她把左肩的学生包取下，放在饮料旁边。然后屈膝弯腰，一只手轻轻按住百褶裙前摆，另一只手捡起脚边的棒球，站直身体，右手手指搭在缝线上握好球。  切35mm连续动作镜头，摄影机在两人连线的侧面，高度正常：女生在画面右侧，男生在画面左侧，两人全身和中间三米的空间都在画面里。男生仍然松松地站着，手套随意地举在胸前。  女生左脚向他的方向迈出一小步，身体侧转，右臂从肩后挥出，用干净标准的上手投球动作把球扔出去。她不抬高腿，百褶裙随着迈步和转身轻轻摆动，短发发尾跟着甩起。棒球又快又直，水平飞过三米，“啪”的一声正中男生的手套。  男生的手套被球的力道带得往后一顿，他下意识退了半步，左手在半空停住，然后轻轻甩了甩戴手套的左手，像被震麻了。完整保留“迈步 — 出手 — 球飞行 — 进手套 — 男生反应”的连续关系。棒球不变形，不拐弯，不穿过人物身体，最后稳稳留在他的手套里。  音效：乐福鞋踩地的轻响，出手时衣料的摩擦声，棒球破空的短促风声，进手套时一声清脆响亮的“啪”，男生钉鞋后退半步的摩擦声。  [00:14–00:18] 镜头四：他的坏笑变成服气  紧接镜头三，棒球仍在男生的手套里。85mm男生近景，摄影机在女生的位置附近。男生低头看了一眼手套里的球，眉毛微微抬起，嘴角的自信停住了半拍。他又轻轻甩了一下左手，然后抬头看着女生，短促地呼出一口气，露出一个带点无奈的笑，轻轻点了点头，像是承认这一局输给了她。  切女生正面近景，她站在原地，仍面朝他。她没有大笑，只是微微抬起下巴，眼睛看着他，嘴角出现一个很小的得意弧度。然后她侧身，从左侧的矮墙上拿回自己的饮料，把学生包背回左肩，准备离开，动作从容。  镜头保持轻快。不加围观学生起哄，不出现夸张的丢脸表情。两人的较劲只是青春期的玩笑，情绪已经从小冲突变成互相注意。  音效：男生短促的呼气声，手套皮革的轻响，女生拿起饮料时瓶底擦过墙面的轻响，书包带和校服的摩擦声。蝉鸣持续，但音量低于人物动作。  [00:18–00:22] 镜头五：这一瓶，算我赔礼  紧接镜头四，女生拿着自己的饮料，刚转身准备走。50mm中近景，摄影机在售货机侧面，拍男生的侧身。男生两步跨到她右后方的售货机前，棒球仍留在左手的手套里。他用右手从棒球裤口袋里摸出几枚硬币。  用三个清楚的细节镜头完成购买：  硬币投进投币口。 他的手指按下同款葡萄汽水的按键。 饮料落进取物口。  售货机上没有二维码和可读文字。然后他俯身用右手取出饮料，直起身，转向还没走远的女生。  切正面双人中近景，女生在画面左侧，男生在画面右侧。他比她高很多，微微低头看着她。他右手把新买的葡萄汽水递到她面前，伸手的幅度自然，瓶子停在她身前，不碰到她。戴着手套的左手垂在身侧。他不再坏笑，先低头看了一眼她刚被球碰到的左脚，再看回她的脸，轻轻低一下头，用认真又有点不好意思的表情道歉。  女生看着递过来的饮料，目光在新瓶子和自己手里的瓶子之间移动，嘴角渐渐放松。  音效：几声连续但不机械的投币声，按键轻响，饮料落进取物口的闷响，塑料瓶被拿起的摩擦声。不要把售货机的声音处理成音乐节拍。  [00:22–00:26] 镜头六：两瓶刚刚好  紧接镜头五，男生仍把新饮料递在她身前。85mm正面上半身双人近景，女生在画面左侧，男生在画面右侧，两人胸前都能看到浅紫色的饮料瓶，女生抬头看着他。女生没有接过他的新饮料，而是举起自己那瓶，轻轻碰了一下他递来的瓶身，动作短小、准确。  她看着他，露出一个真正放松的笑。男生先是微微一怔，随后眉眼舒展开，嘴角自然上扬。他收回瓶子，用戴手套的左手夹住瓶身，右手拧开瓶盖。女生同时拧开自己的瓶盖，男生稍早一点，女生紧接着拧开。两声短促的气泡泄压声先后响起，空气里的尴尬随之松开。  保持两人之间的眼神交流，不突然拥抱，不牵手，不摆拍。女生的笑里有一点赢了之后的得意，男生的笑里有一点被她吸引的局促，情感停在刚刚开始的校园好感上。  音效：两只塑料瓶轻轻相碰的闷脆声，瓶盖螺纹的转动声，两声自然的“嘶”，微弱的呼吸声和衣料声。没有心跳声，没有浪漫音乐。  [00:26–00:30] 镜头七：葡萄汽水与青春的广告定格  紧接镜头六，从瓶身近景自然切到产品画面。两瓶“紫遇”葡萄汽水并排放在浅灰色矮墙上，标签朝向镜头，冷凝水清晰可见，浅紫色液体里的细小气泡缓缓上升。用85mm到100mm近摄，焦点锁定在前面的饮料上，背景适度虚化，但仍能看出是日本高中的棒球场边。  背景里，女生坐在矮墙稍远的位置，双腿自然垂下，学生包放在身旁，手里拿着拧开的那瓶饮料。男生已经回到边门旁，用右手把那颗棒球轻轻往上抛起，再用左手的手套稳稳接住，然后偏头看向女生，像是想挽回刚才的面子。女生轻轻笑了起来。两人的动作都只是陪衬，产品始终占据最主要的视觉位置。  画面右侧留出干净的空间，用纤细、清楚的深灰色字体出现两行字：  紫遇 葡萄汽水 气泡升起，刚好遇见你。  文字在第27秒前完整出现，一直保持到第30秒。最后的构图保持稳定，只允许冷凝水滑落、树叶轻晃和背景人物的轻微动作，不再切换画面。不出现任何真实品牌，也不出现未经确认的功效宣传。  音效：清楚但柔和的气泡细响，远处一声棒球落进手套的轻响，树叶沙沙声和蝉鸣。结尾自然收住，没有音乐落点。  
-【必须保持的执行约束】  第一幕始终先拍女生，男生在棒球碰到她之后才出现。 棒球是在地上慢慢滚过来、轻轻弹了两下后碰到她的左脚，不飞起来砸人，不砸脸、不撞倒人。 男生的顽皮只通过表情和姿态表现，他不会再朝女生扔球。 女生的投球必须真实可见：迈步、转身、出手连贯，棒球直线飞行，正中手套。 全片只有一颗棒球，扔回后一直留在男生的手套里或手上。 全片只有两瓶主角饮料：女生一瓶、男生一瓶，包装一致，位置连续。 人物面貌、齐颈短发、水手服、领结、百褶裙、乐福鞋、学生包、7号棒球服、棒球帽、手套和钉鞋保持一致。两人的身高差在每个双人镜头里保持一致。 日本高中校园的氛围贯穿每个镜头。至少在开场、投球镜头和结尾保留以下环境信息中的两项：教学楼、绿色围网、土质棒球场或挡球网、学生制服、社团训练。 画面保持略暗的青绿色阴影、柔和的灰白高光和干净自然的肤色，不加明显颗粒。 全片任何画面都不出现二维码、条形码或付款码，包括售货机、饮料标签、贴纸和背景墙面。 声音只有无旋律的背景音乐和现场音效：环境音、动作音效和呼吸声。不出现旋律、歌曲或人声哼唱。  
-【负面】  二维码、付款码、条形码；真实品牌标志、能读出的校名、队名、招牌或日文字样；漫画线条、卡通表情、速度光带、文字贴纸；棒球飞起砸人、砸脸、人物摔倒；棒球变形、拐弯、穿过身体、凭空出现第二颗球；手套换手；凭空多出或消失的饮料瓶；女生长发、浓妆、高抬腿投球；从裙底方向拍摄、有窥视感的角度；五官漂移、手指畸形；过度磨皮、塑料皮肤、粗颗粒、浓雾；旋律、歌曲、人声哼唱、心跳声、卡通音效、上下课铃旋律、棒球部整齐口号。
-```
-
-</details>
-
-### Christmas cooking cut like an action film
-
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/poster-87d1cb0784db4406.jpg" alt="Christmas cooking cut like an action film" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en
-
-<details>
-<summary>展开提示词</summary>
-
-```text
-20-second cinematic cooking montage filmed with the intensity of an action movie. An extremely serious female chef with short dark hair, a white shirt and a crimson apron prepares an elaborate plant-based Christmas dinner in a rustic kitchen. Warm candle-colored lighting, dramatic contrast, intense close-ups and fast rhythmic editing.
-- 00:00–00:02: Extreme close-up of the chef dramatically tightening her apron.
-- 00:02–00:04: Overhead shot of a kitchen knife rapidly chopping colorful vegetables.
-- 00:04–00:06: Slow-motion macro of rosemary and coarse salt falling onto potatoes.
-- 00:06–00:08: Low-angle shot of vegetables tumbling inside a roasting pan.
-- 00:08–00:10: Close-up of the oven door opening as warm steam escapes.
-- 00:10–00:12: Macro shot of mushroom gravy swirling around a wooden spoon.
-- 00:12–00:14: Overhead shot of the chef slicing a golden vegetable Wellington, revealing its layered filling.
-- 00:14–00:16: Rapid slider shot along the beautifully arranged festive dishes.
-- 00:16–00:18: She triumphantly places the final dish before her hungry relatives.
-- 00:18–00:20: A guest raises a bottle and asks, "Anyone want ketchup?" The chef's expression turns to absolute horror.
-Photorealistic culinary textures, accurate hand-object interactions, dramatic macro cinematography, consistent kitchen geography and sharp rhythmic transitions. SFX: chopping, sizzling, oven door, bubbling gravy, plate contact and synchronized dialogue. No music.
-```
-
-</details>
-
-### Keeping the lighthouse running in a storm
-
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/poster-b63e0c9cdbdd281a.jpg" alt="Keeping the lighthouse running in a storm" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/goose-stole-the-crown/prompt.txt) · [原帖](https://x.com/MaAyyoub/status/2127074476336525768) · 作者：MaAyyoub
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
 # global_caption
-core_caption:一段 30 秒、共 9 个镜头的电影大片质感序列，讲述狂风骤雨的黑夜里，穿黄油布雨衣的守塔人在海崖石砌风暴灯塔内拉下锈铸铁黄铜闸刀箱、重启黄铜玻璃菲涅尔透镜组，使整座断电灯塔重新划破暴风雨夜海面，情绪从突发断电的危机骤紧过渡到破暗照明的震撼释然。
-format_and_structure:30 秒，16:9，真实时间运动。9 个镜头分别在 3.5s、6.8s、8.5s、12.2s、15.8s、17.5s、21.5s 与 25.0s 处通过硬切衔接。
-narrative_and_emotional_design:暴雨夜灯塔骤然断电陷入全黑，应急红灯急促闪烁加剧紧迫感，守塔人稳住身形眼神锁紧并用力合闸拉出电弧，巨大棱镜逐层点亮旋转投出强光刺穿雨夜海浪；情绪由红转白的强光跳变、湿透躯体动态、重型机械手感与风暴电弧声效共同推进。
-visual_design:35mm 变形宽银幕电影画质配细腻潮湿胶片颗粒；深青黑暴雨夜色被急促闪烁的猩红应急灯、蓝白电弧火花与耀眼暖白强光柱依次打破，高对比度，饱满自然饱和度；主光由闪电与红灯警报过渡至强力旋转棱镜光束；依次运用 24mm、35mm、50mm、65mm 与 85mm 焦段视角配合中等到浅景深；狂风裹挟斜织雨线与海浪水雾。
-audio_design:怒吼的大西洋狂风与暴雨猛烈抽打厚玻璃灯室声；干脆的断电继电器咔哒声、沉重黄铜拉杆卡合伴随电弧噼啪炸响以及逐渐攀升的发电机齿轮嗡鸣声；无配乐；无对白。
-continuity_requirements:穿黄油布雨衣的守塔人全程保持一致的带胡茬湿面容、贴额湿黑发、未扣兜帽、湿透亮黄雨衣与黑橡胶手套 | 海崖石砌风暴灯塔全程保持一致的斜框玻璃灯室窗格、铁质外走道与受浪拍打的礁石 | 锈铸铁黄铜闸刀箱全程保持墙面固定安装位置与手柄朝向一致 | 黄铜玻璃菲涅尔透镜组在所有切镜中保持环形棱镜层级与中心电弧灯泡完全一致
+
+core_caption:一支30秒、共七个镜头的手绘动画喜剧：在宽阔的秋日公园里，一只白鹅叼走了穿紫色锦缎长袍的长发国王的金色王冠，国王在漫天飞舞的橙色落叶中追赶，摔进落叶堆；白鹅把王冠丢在长椅上喂鸟的戴白色碎花头巾的老奶奶脚边，她把王冠戴到自己头上，露出挑衅的微笑，最后两人并肩坐着一起喂鹅，情绪从王者的骄傲，到滑稽的混乱，再到温暖的共同欢笑。
+format_and_structure:30秒，16:9，实时运动。七个镜头，在4.0秒、7.0秒、12.0秒、15.4秒、20.0秒和25.0秒处硬切。
+narrative_and_emotional_design:骄傲，然后突然失去，然后疯狂追逐，然后在落叶中出丑，然后安静的反转——沉着的老奶奶一动不动就赢了，最后成为朋友；喜剧效果来自夸张易读的肢体语言、白鹅摇摆的步态和国王气急败坏的脸；温暖来自最后共同的笑声。
+visual_design:只从@Image 1中取手绘2D插画风格：粗纹纸上的水粉和彩色铅笔技法，干笔触，可见纸张纹理，平涂色块，柔和的深色笔触轮廓，温暖的金色秋日傍晚光线和柔长的影子；配色为焦橙、赭石、深红、褪色的青色湖水，加上国王长袍的紫色点缀；绘画感强，动作略带逐帧停顿感。不要写实，不要3D，不要平滑的数码渐变。
+audio_design:秋日公园环境声：风声、落叶沙沙声、远处的鸭叫；拟音：鹅叫、扑翅声、踩落叶的嘎吱声、长袍摆动声；俏皮的管弦喜剧配乐，拨弦、巴松管和木琴，追逐时120 BPM，结尾转为温暖的单簧管和吉他旋律；无对白。
+
+continuity_requirements:穿紫色锦缎长袍的长发国王在每个镜头都保持@Image 2中的脸、深色卷发、山羊胡、长袍、金色领饰和靴子 | 戴白色碎花头巾的老奶奶在每个镜头都保持@Image 3中的脸、白底蓝花头巾和长裙以及米色鞋子 | 同一顶刻有纹章的金色王冠出现在它出现的每个镜头：先在国王头上，再在鹅嘴里，再在地上，最后在老奶奶头上 | 白鹅始终是同一只橙色嘴的白鹅 | @Image 1的绘画风格从第一帧到最后一帧完全一致 | 脸、手和白鹅在所有动作中保持自然形状
+
 # reference_bank
+
 ## reference_bank1
-reference_identifier:ref_keeper
-reference_type:character
-label:守塔人
-role:在狂风冲击的灯室内手动恢复灯塔供电的唯一值守者。
-description:穿黄油布雨衣的守塔人
-appearance_or_design:四十岁末期男性，饱经风霜带胡茬的湿润面容，湿透黑发紧贴额头，厚重湿透的亮黄色防水油布雨衣高领系紧内搭深色羊毛衫，双手在 0.0s 时戴着厚实黑色绝缘橡胶手套。
-## reference_bank2
-reference_identifier:ref_breaker
-reference_type:object
-label:黄铜闸刀箱
-role:手动合闸以重启灯塔发电机的应急供电开关。
-description:锈铸铁黄铜闸刀箱
-appearance_or_design:固定在铁墙上的灰棕色铸铁配电箱，表面带有海盐锈迹，配有一根抛光厚实黄铜拉杆，在 0.0s 时处于上方断开位置。
-## reference_bank3
-reference_identifier:ref_lens
-reference_type:object
-label:菲涅尔透镜组
-role:投射出双道雪白探照强光柱的巨型旋转光学装置。
-description:黄铜玻璃菲涅尔透镜组
-appearance_or_design:两米高的圆柱形阶梯同心玻璃棱镜阵列，外嵌做旧黄铜骨架并架设于齿轮转盘上，在 0.0s 时于灯室中央熄灭静止。
-## reference_bank4
-reference_identifier:ref_lighthouse
+
+reference_identifier:ref_style
 reference_type:setting
-label:海崖灯塔
-role:矗立于狂风黑浪之上的花岗岩高塔与玻璃灯室空间。
-description:海崖石砌风暴灯塔
-appearance_or_design:室外为黑湿花岗岩高塔立于白浪翻滚的锯齿海崖；室内为圆形灯室，四周镶满倾泻雨水的斜格钢框玻璃窗、潮湿涂漆铁墙、门旁急促闪烁的红色应急壁灯，窗外是漆黑暴风大海。
+label:Painted Style
+role:@Image 1只控制绘画技法、纹理、光线处理和配色方式；不要复制它的任何内容——没有路灯、没有长椅、没有墙、没有雨、没有街道。
+description:@Image 1的手绘水粉风格
+appearance_or_design:粗纹纸上的水粉和彩色铅笔，干涩断续的笔触，平涂色块，画出来的光束，柔和的深色轮廓。
+
+## reference_bank2
+
+reference_identifier:ref_king
+reference_type:character
+label:King
+role:丢了王冠的骄傲主角。@Image 2控制他的脸、头发、胡子、服装、王冠和比例；忽略它的灰色背景和双栏排版。
+description:穿紫色锦缎长袍的长发国王
+appearance_or_design:身材瘦长，长鼻子，红润的脸颊，及肩的深棕色卷发，细八字胡和尖山羊胡，高高的华丽金色王冠刻有纹章，紫金色锦缎长袍，宽大的金色片状领饰，带圆扣的金色腰带，白色荷叶边袖口，深色灯笼裤，高筒棕色皮靴。
+
+## reference_bank3
+
+reference_identifier:ref_grandma
+reference_type:character
+label:Grandmother
+role:最终获胜的沉着老奶奶。@Image 3控制她的脸、头巾、长裙、鞋子和体型；忽略它的灰色背景和双栏排版。
+description:戴白色碎花头巾的老奶奶
+appearance_or_design:身材丰满的老年妇女，圆脸，红润的脸颊和鼻子，白色带小蓝花的头巾下是夹杂灰丝的深色头发，同样蓝色碎花图案的宽松白色长裙，米色系带鞋；拿着一个装面包的小纸袋。
+
+## reference_bank4
+
+reference_identifier:ref_goose
+reference_type:character
+label:Goose
+role:小偷。
+description:橙色嘴的白鹅
+appearance_or_design:一只胖乎乎的白色家鹅，橙色的嘴和脚，黑色小眼睛，长长弯曲的脖子，摇摇摆摆的步态。
+
+## reference_bank5
+
+reference_identifier:ref_park
+reference_type:setting
+label:Autumn Park
+role:唯一的场景。
+description:有小湖的宽阔秋日公园
+appearance_or_design:宽阔的草坪铺满橙色和红色的落叶，高大的枫树顶着金色树冠，一个平静的青色小湖长着芦苇，一条碎石小路，湖边一棵大枫树下有一张绿色木长椅，岸边还有几只鹅，温暖的傍晚光线。
+
 # shot_timeline
+
 ## shot_timeline1
-shot_identifier:shot_01_blackout_exterior
-time_range_seconds:0.0 | 3.5
-scene_reference_identifier:ref_lighthouse
-shot_caption:海崖石砌风暴灯塔矗立在漆黑风暴夜空下，顶端玻璃灯室微泛暖光；一道锯齿闪电劈亮拍岸白浪；在 1.4s 时灯室照明骤然熄灭陷入全黑，仅余玻璃窗内一抹微小红灯脉冲闪烁至切镜。
-camera_lighting_and_composition:左前方视角低角度仰拍全景，24mm 焦段深景深视角；固定机位牢牢仰锁崖边灯塔顶端；0.7s 处短暂冷蓝闪电劈亮随后归于黑云剪影，下方白浪翻涌；居中竖向构图。
-motion_and_physical_logic:在 0.4s 时，一道巨大白浪狠狠砸上海崖石砌风暴灯塔底端礁石。在 1.4s 时，顶层灯室照明在一帧内彻底断灭。密集的横向暴雨从左向右抽打过漆黑画面并持续至 3.5s。
-reference_identifiers:ref_lighthouse
-audio_event_identifiers:audio_gale_storm | audio_power_cut
+
+shot_identifier:shot_01_proud_walk
+
+time_range_seconds:0.0 | 4.0
+scene_reference_identifier:ref_park
+shot_caption:穿紫色锦缎长袍的长发国王沿着湖边碎石小路踱步，高高仰着下巴，双手背在身后，金色王冠在低垂的阳光下闪闪发光；橙色嘴的白鹅悄悄地摇摆着跟在他身后，盯着王冠；国王浑然不觉，继续走着。
+camera_lighting_and_composition:平视侧面全景，35mm镜头质感，随他从左向右缓慢横移跟拍；温暖的金色逆光穿过树林，落叶飘过画面。
+motion_and_physical_logic:庄重的王者步伐，长袍作为整体摆动；白鹅每走一步头就一点；2.6秒白鹅把脖子伸向王冠。
+
+reference_identifiers:ref_style | ref_king | ref_goose | ref_park
+
+audio_event_identifiers:audio_park | audio_score
+
 ## shot_timeline2
-shot_identifier:shot_02_red_room_brace
-time_range_seconds:3.5 | 6.8
-scene_reference_identifier:ref_lighthouse
-shot_caption:切至海崖石砌风暴灯塔昏暗内部，仅靠猩红壁灯闪烁照明；穿黄油布雨衣的守塔人用戴手套的手撑住震颤的铁墙稳住身形，转头锁定墙上的锈铸铁黄铜闸刀箱，随后大步迈向前就位直至切镜。
-camera_lighting_and_composition:右前方视角平视机位中景，35mm 焦段中等景深视角；轻微平稳的手持微晃随他侧向迈步跟拍一步；闪烁的猩红应急光扫过湿亮黄雨衣与身后流雨的玻璃窗；斜向纵深构图引向墙面闸刀箱。
-motion_and_physical_logic:在 3.8s 时，穿黄油布雨衣的守塔人抬起戴手套的左手离开湿冷铁栏，双靴在风暴震动中大步踩稳。在 4.9s 时，他转身面向锈铸铁黄铜闸刀箱稳健迈进两步，在 6.4s 时站定于箱前保持至 6.8s。
-reference_identifiers:ref_keeper | ref_breaker | ref_lighthouse
-audio_event_identifiers:audio_gale_storm | audio_red_pulse
+
+shot_identifier:shot_02_snatch
+
+time_range_seconds:4.0 | 7.0
+scene_reference_identifier:ref_park
+shot_caption:切到中景：橙色嘴的白鹅跳起来，用嘴把金色王冠从国王头上叼走，落地就跑；穿紫色锦缎长袍的长发国王僵住了，慢慢摸了摸自己光秃秃的头顶，脸色转为暴怒。
+camera_lighting_and_composition:正面中景，固定机位；温暖的侧光。
+motion_and_physical_logic:4.4秒白鹅跳起，翅膀半张；4.8秒鹅嘴夹住王冠叼起；5.6秒国王的手拍了拍头发；6.2秒他眼睛瞪大，嘴巴张开。
+
+reference_identifiers:ref_style | ref_king | ref_goose | ref_park
+
+audio_event_identifiers:audio_honk | audio_score
+
 ## shot_timeline3
-shot_identifier:shot_03_keeper_resolve
-time_range_seconds:6.8 | 8.5
-scene_reference_identifier:ref_lighthouse
-shot_caption:切至海崖石砌风暴灯塔内的面部大特写，穿黄油布雨衣的守塔人顶着猩红频闪灯光紧绷站定；雨水自他眉骨滑落，下颌线咬紧绷直，在发力前急促深吸一口气。
-camera_lighting_and_composition:左前方视角平视机位特写，85mm 焦段浅景深视角；固定机位牢牢锁死他的双眼与下颌；有节奏的猩红灯光打亮半张湿润面孔，身后挂满雨珠的灯室玻璃虚化；左三分之一紧致视线构图。
-motion_and_physical_logic:在 7.0s 时，冷冽雨水珠顺着穿黄油布雨衣的守塔人的脸颊干脆滑落。在 7.4s 时，他的咬肌骤然收紧、眉峰下压聚神；在 7.9s 时，他的胸口快速吸气抬升并稳稳憋住至 8.5s。
-reference_identifiers:ref_keeper | ref_lighthouse
-audio_event_identifiers:audio_gale_storm | audio_red_pulse
+
+shot_identifier:shot_03_chase
+
+time_range_seconds:7.0 | 12.0
+scene_reference_identifier:ref_park
+shot_caption:切到追逐：橙色嘴的白鹅叼着金色王冠，扑扇着翅膀，摇摇摆摆地跑过铺满落叶的草坪；穿紫色锦缎长袍的长发国王在后面追，长袍飞扬，双臂伸出，身后卷起漫天橙色落叶。
+camera_lighting_and_composition:侧面全景快速跟拍，28mm镜头质感，摄影机随他们从左向右快速移动；落叶从前景吹过。
+motion_and_physical_logic:白鹅左右急转两次；国王的靴子每一步都踢起落叶；长袍在身后飘扬；9.8秒一次急转弯。
+
+reference_identifiers:ref_style | ref_king | ref_goose | ref_park
+
+audio_event_identifiers:audio_chase | audio_score
+
 ## shot_timeline4
-shot_identifier:shot_04_throw_breaker
-time_range_seconds:8.5 | 12.2
-scene_reference_identifier:ref_lighthouse
-shot_caption:切至装在海崖石砌风暴灯塔内墙上的锈铸铁黄铜闸刀箱近景特写；穿黄油布雨衣的守塔人用戴黑手套的右手紧握上方高举的黄铜拉杆并狠狠拉到底；箱槽爆出蓝白电火花，头顶白炽工作灯闪烁亮起直至切镜。
-camera_lighting_and_composition:右前方视角平视机位特写，65mm 焦段中等景深视角；随发力蓄势缓慢平滑向前推轨逼近黄铜拉杆；10.1s 前由红闪主导，合闸瞬间骤然爆出蓝白电弧强光并接通头顶暖白工作灯；紧凑前景构图。
-motion_and_physical_logic:在 8.8s 时，穿黄油布雨衣的守塔人戴黑手套的手稳稳包住锈铸铁黄铜闸刀箱上方的拉柄。在 9.4s 时，他的小臂绷紧肌肉并压上全身重量笔直向下狠拉；在 10.1s 时，拉杆卡入底槽并爆出一簇蓝白火花，手套紧握拉杆保持至 12.2s。
-reference_identifiers:ref_keeper | ref_breaker | ref_lighthouse
-audio_event_identifiers:audio_gale_storm | audio_breaker_slam
+
+shot_identifier:shot_04_leaf_fall
+
+time_range_seconds:12.0 | 15.4
+scene_reference_identifier:ref_park
+shot_caption:切到穿紫色锦缎长袍的长发国王被树根绊倒，脸朝下扑进一大堆橙色落叶，落叶炸向空中；片刻后他的头从叶堆里冒出来，头发和胡子上粘着落叶，眨着眼睛。
+camera_lighting_and_composition:低角度中全景，固定机位；落叶在逆光中发光。
+motion_and_physical_logic:12.4秒他的脚被绊住；12.8秒扑进叶堆；落叶炸起又飘落；14.2秒他的头冒出来；眨眼两次。
+
+reference_identifiers:ref_style | ref_king | ref_park
+
+audio_event_identifiers:audio_crunch | audio_score
+
 ## shot_timeline5
-shot_identifier:shot_05_lens_ignition
-time_range_seconds:12.2 | 15.8
-scene_reference_identifier:ref_lighthouse
-shot_caption:切至海崖石砌风暴灯塔内低角度仰拍中景，正对着黄铜玻璃菲涅尔透镜组，穿黄油布雨衣的守塔人退步仰望；中央电弧灯丝从暗橙迅速升腾至耀眼纯白，把明亮的旋转光带泼洒在湿润铁壁与雨衣上。
-camera_lighting_and_composition:左前方视角低角度仰拍中景，35mm 焦段中等景深视角；随透镜点亮平稳缓慢向左横移轨；强烈纯白中心眩光穿过同心玻璃棱镜环，在他的黄色油布雨衣上投下高速掠过的明亮光带；极具压迫感的仰角建筑构图。
-motion_and_physical_logic:在 12.5s 时，黄铜玻璃菲涅尔透镜组核心电弧灯从琥珀色急速飙亮为刺眼纯白，底座转盘同时顺时针启动旋转。在 13.8s 时，穿黄油布雨衣的守塔人抬起一只小臂微挡强光并向墙边退后一步，站定至 15.8s。
-reference_identifiers:ref_keeper | ref_lens | ref_lighthouse
-audio_event_identifiers:audio_gale_storm | audio_turbine_spool
+
+shot_identifier:shot_05_drop
+
+time_range_seconds:15.4 | 20.0
+scene_reference_identifier:ref_park
+shot_caption:切到戴白色碎花头巾的老奶奶，她平静地坐在枫树下的绿色长椅上，从纸袋里撒面包屑；橙色嘴的白鹅摇摇摆摆地走过来，把金色王冠丢在她脚边，开始啄面包屑。
+camera_lighting_and_composition:正面中全景，固定机位；树冠间洒下斑驳的金色光线，她身后是湖。
+motion_and_physical_logic:15.8秒轻轻低手撒出面包屑；17.0秒白鹅走到；17.6秒王冠落地轻轻弹了一下；白鹅不停地啄食。
+
+reference_identifiers:ref_style | ref_grandma | ref_goose | ref_park
+
+audio_event_identifiers:audio_park | audio_score
+
 ## shot_timeline6
-shot_identifier:shot_06_gear_sweep
-time_range_seconds:15.8 | 17.5
-scene_reference_identifier:ref_lighthouse
-shot_caption:切至海崖石砌风暴灯塔内黄铜玻璃菲涅尔透镜组底座的黄铜驱动齿轮微距特写；涂油的黄铜齿牙匀速稳健咬合转动，一道耀眼白光柱直接横扫过摄影机正面带来干净的光学眩光过渡直至切镜。
-camera_lighting_and_composition:左侧面视角平视机位特写，85mm 焦段浅景深视角；固定机位牢牢锁定咬合的黄铜齿轮；细腻金属高光在油亮齿面上流转，直到 17.1s 一道炽白棱镜光束横扫画面；紧凑细节构图。
-motion_and_physical_logic:在 16.0s 时，黄铜玻璃菲涅尔透镜组下方厚重的黄铜伞齿轮匀速稳定咬合旋转，平稳带动上方环阵顺时针加速而不晃动。在 17.1s 时，一道明亮棱镜反光横扫漆黑画面直到 17.5s。
-reference_identifiers:ref_lens | ref_lighthouse
-audio_event_identifiers:audio_gale_storm | audio_turbine_spool
+
+shot_identifier:shot_06_challenge
+
+time_range_seconds:20.0 | 25.0
+scene_reference_identifier:ref_park
+shot_caption:切到戴白色碎花头巾的老奶奶的特写：她捡起金色王冠，戴在头巾上，然后把目光转向画外的国王，挑起一边眉毛，露出挑衅的小微笑，竖起一根手指，好像在说"现在是我的了"。
+camera_lighting_and_composition:右前方特写，50mm镜头质感，固定机位；温暖的光照在她脸上，王冠闪过一道光。
+motion_and_physical_logic:20.6秒她拿起王冠；21.8秒戴到头上；23.0秒目光向旁边移；23.6秒挑眉并竖起手指；保持这个表情。
+
+reference_identifiers:ref_style | ref_grandma | ref_park
+
+audio_event_identifiers:audio_score
+
 ## shot_timeline7
-shot_identifier:shot_07_beam_pierces_gale
-time_range_seconds:17.5 | 21.5
-scene_reference_identifier:ref_lighthouse
-shot_caption:切至海崖石砌风暴灯塔玻璃灯室外侧的铁质走道外景，内部黄铜玻璃菲涅尔透镜组正高速旋转；一道凝实刺目的雪白探照强光柱猛然刺出玻璃窗射入暴风夜空，把狂暴斜飞的雨水照成无数银亮光丝。
-camera_lighting_and_composition:右前方视角平视机位全景，35mm 焦段深景深视角；沿着湿滑铁走道从发光灯室前平稳缓慢向后拉轨；炽烈冷白光柱斜切穿破画面，雨滴在光锥中剧烈闪烁飞溅；凌厉对角线构图。
-motion_and_physical_logic:在 17.7s 时，黄铜玻璃菲涅尔透镜组投出的双道雪白强光柱扫过海崖石砌风暴灯塔湿润外墙与夜空。密集暴雨斜劈穿过发光光锥，朝开阔大海闪耀倾泻直到 21.5s。
-reference_identifiers:ref_lens | ref_lighthouse
-audio_event_identifiers:audio_gale_storm
-## shot_timeline8
-shot_identifier:shot_08_keeper_relief
-time_range_seconds:21.5 | 25.0
-scene_reference_identifier:ref_lighthouse
-shot_caption:切至海崖石砌风暴灯塔内部侧面中景，呈现穿黄油布雨衣的守塔人站在正在旋转的黄铜玻璃菲涅尔透镜组旁；纯净旋转光束掠过他挂满水珠的脸庞，他松手搭住护栏长舒一口气。
-camera_lighting_and_composition:右侧面视角平视机位中景，50mm 焦段中等景深视角；固定机位稳稳收入他的侧脸轮廓与身旁旋转玻璃棱镜边缘；明亮扫射的白光依次刷过湿黄雨衣与窗上镀银雨痕；干净的三分法侧面构图。
-motion_and_physical_logic:在 21.9s 时，穿黄油布雨衣的守塔人将戴手套的双手松弛搭在黄铜玻璃菲涅尔透镜组旁的铁护栏上。在 22.8s 时，他的双肩随呼气缓缓下沉，目送光柱扫向窗外，雨水从雨衣下摆不断滴落至 25.0s。
-reference_identifiers:ref_keeper | ref_lens | ref_lighthouse
-audio_event_identifiers:audio_gale_storm
-## shot_timeline9
-shot_identifier:shot_09_cliff_finale
+
+shot_identifier:shot_07_together
+
 time_range_seconds:25.0 | 30.0
-scene_reference_identifier:ref_lighthouse
-shot_caption:切至高角度航拍大全景俯瞰狂暴风暴中的海崖石砌风暴灯塔，黄铜玻璃菲涅尔透镜组高踞黑礁之上；双道笔直耀眼的雪白探照强光柱平稳横扫沸腾白浪与漆黑海面，最后 1.0s 宏大对称构图保持平稳定格。
-camera_lighting_and_composition:左前方视角高角度俯拍全景，24mm 焦段深景深视角；平稳缓慢的空中向后拉远运镜，从崖顶灯塔逐渐拉向漆黑暴风夜空；炽烈双白光柱横扫翻涌白浪与湿黑悬崖岩石；宏大对称海岸构图并在最后 1.0s 保持稳定。
-motion_and_physical_logic:在 25.3s 时，汹涌白浪狠狠拍碎在海崖石砌风暴灯塔黑礁基座上，同时塔冠内由黄铜玻璃菲涅尔透镜组驱动的双道雪白光柱平稳扫过海面。在 28.8s 时，双光柱斜向稳稳掠过海浪白沫，构图平静收束至 30.0s。
-reference_identifiers:ref_lens | ref_lighthouse
-audio_event_identifiers:audio_gale_storm
+scene_reference_identifier:ref_park
+shot_caption:切到长椅的全景：头发上还粘着落叶的穿紫色锦缎长袍的长发国王在戴白色碎花头巾的老奶奶身边坐下，她头上仍戴着金色王冠；她把面包袋递给他，他向橙色嘴的白鹅和其他鹅撒面包屑，两人一起笑了起来；最后一秒画面静止定格。
+camera_lighting_and_composition:从湖边拍摄的全景，固定机位，非常缓慢地推近；金色的落日光线，落叶飘落。
+motion_and_physical_logic:25.6秒国王叹口气坐下；26.6秒递过纸袋；27.4秒他撒出面包屑；28.0秒两人一起笑，肩膀抖动；29.0秒起静止。
+
+reference_identifiers:ref_style | ref_king | ref_grandma | ref_goose | ref_park
+
+audio_event_identifiers:audio_park | audio_laugh | audio_score
+
 # audio_event_timeline
+
 ## audio_event_timeline1
-audio_event_identifier:audio_gale_storm
-event_type:ambient
+
+audio_event_identifier:audio_score
+event_type:music
+
 time_range_seconds:0.0 | 30.0
-source_reference_identifier:ref_lighthouse
-audio_caption:低沉怒吼的海洋狂风、拍碎悬崖的巨浪与狂暴抽打雨声，室外镜头中饱满开阔，进入厚铁框玻璃灯室的室内镜头后转为低闷隔音质感。
-synchronization_note:音量与高频明暗随 3.5s、17.5s、21.5s 与 25.0s 每次内外景硬切干脆切换。
+audio_caption:4.0秒前是巴松管和拨弦的轻快浮夸进行曲；4.8秒一声滑稽音效；7.0秒起是120 BPM的疯狂拨弦、木琴和巴松管追逐音乐；12.8秒一声滑稽的长号滑音；15.4秒起一段狡黠的单簧管乐句；25.0秒起是温暖的单簧管和吉他旋律，29.0秒解决。
+synchronization_note:滑稽音效落在叼走王冠的瞬间，长号滑音落在摔进落叶的瞬间。
+
 ## audio_event_timeline2
-audio_event_identifier:audio_power_cut
-event_type:sound effect
-time_range_seconds:1.3 | 1.9
-source_reference_identifier:ref_lighthouse
-audio_caption:沉重的金属继电器「咔哒」跳闸声，紧接着电流低鸣急促下滑直至彻底静默。
-synchronization_note:跳闸声精准落在 1.4s 处，对应 shot_01_blackout_exterior 灯塔照明骤灭瞬间。
+
+audio_event_identifier:audio_park
+event_type:ambient
+
+time_range_seconds:0.0 | 4.0
+source_reference_identifier:ref_park
+audio_caption:轻柔的秋风，落叶沙沙声，湖上远处的鸭叫。
+synchronization_note:15.4秒到20.0秒、25.0秒到30.0秒再次出现。
+
 ## audio_event_timeline3
-audio_event_identifier:audio_red_pulse
-event_type:sound effect
-time_range_seconds:3.5 | 8.5
-source_reference_identifier:ref_lighthouse
-audio_caption:每 1.2s 响起一次的轻促电路继电器脉冲嘀嗒声，与猩红应急壁灯闪烁节奏严格同频。
-synchronization_note:每一次轻促嘀嗒声都对准 shot_02_red_room_brace 与 shot_03_keeper_resolve 中猩红应急灯闪亮瞬间。
+
+audio_event_identifier:audio_honk
+event_type:foley
+
+time_range_seconds:4.4 | 5.4
+source_reference_identifier:ref_goose
+audio_caption:一声响亮得意的鹅叫和一阵快速扑翅声。
+synchronization_note:鹅叫落在叼走王冠的瞬间。
+
 ## audio_event_timeline4
-audio_event_identifier:audio_breaker_slam
+
+audio_event_identifier:audio_chase
 event_type:foley
-time_range_seconds:9.4 | 11.2
-source_reference_identifier:ref_breaker
-audio_caption:厚重金属拉杆沉闷滑落卡入底槽的工业重击声，伴随一记干脆刺耳的蓝白电弧噼啪炸响。
-synchronization_note:重击锁死声与电弧炸响在 10.1s 同时炸出，对应 shot_04_throw_breaker 闸刀到位瞬间。
+
+time_range_seconds:7.0 | 12.0
+source_reference_identifier:ref_king
+audio_caption:靴子踩过落叶的嘎吱声，长袍摆动声，鹅叫和扑翅声。
+synchronization_note:嘎吱声跟随每一步。
+
 ## audio_event_timeline5
-audio_event_identifier:audio_turbine_spool
+
+audio_event_identifier:audio_crunch
 event_type:foley
-time_range_seconds:12.2 | 17.5
-source_reference_identifier:ref_lens
-audio_caption:低沉厚重的发电机启动轰鸣平滑攀升，化作转盘满速运转后均匀清脆的黄铜齿轮咬合轻响。
-synchronization_note:从 12.2s 开始在 shot_05_lens_ignition 内加速爬升，并在 shot_06_gear_sweep 中贴近呈现清脆金属齿响。
-generation_requirements:纯文生视频，守塔人、黄铜闸刀箱、菲涅尔透镜组与石砌灯塔全程高度一致 | 切镜次数：8 次，分别位于 3.5s、6.8s、8.5s、12.2s、15.8s、17.5s、21.5s 与 25.0s | 对白：0 句，无配乐，仅保留暴风海浪环境音与写实机械电弧拟音 | 风格：35mm 变形宽银幕电影画质，潮湿胶片颗粒 | 画面可见文字：0 处 | 画面无多余人物、无屏幕字幕、除第 2 镜外无手持晃动、无齿轮融化或光柱错位
+
+time_range_seconds:12.8 | 14.6
+source_reference_identifier:ref_king
+audio_caption:摔进叶堆时一声呼啸的大嘎吱声，然后是落叶纷纷落下的声音。
+synchronization_note:落在扑进叶堆的瞬间。
+
+## audio_event_timeline6
+
+audio_event_identifier:audio_laugh
+event_type:foley
+
+time_range_seconds:28.0 | 29.6
+source_reference_identifier:ref_grandma
+audio_caption:老奶奶和男人温暖的共同笑声，没有词语。
+synchronization_note:嘴随笑声动；没有说话。
+
+generation_requirements:Cuts: six，在4.0秒、7.0秒、12.0秒、15.4秒、20.0秒、25.0秒 | 对白：无 | @Image 1只用于绘画风格，不复制任何内容 | @Image 2和@Image 3控制两个角色 | 只有一只鹅叼着王冠，王冠从不重复出现 | 手绘2D风格，不要写实，不要3D | 画面中无文字、无标志
+```
+
+</details>
+
+### Astronaut Visor Reveal
+
+<img src="https://magivideo.me/collected-media/posters/astronaut-visor-reveal.jpg" alt="Astronaut Visor Reveal" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/astronaut-visor-reveal/prompt.txt) · [原帖](https://x.com/suzuaiworks/status/2127233254482919577) · 作者：suzuaiworks
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Serious Hollywood sci-fi movie shot in deep space. An astronaut in a pristine white spacesuit floats in front of glowing Earth, facing away, dramatic IMAX lighting. Slowly the astronaut turns toward the camera and lifts the reflective gold visor, revealing Donald Trump wearing a bright red tie inside the spacesuit collar and giving a confident wink. Photorealistic 35mm film grain.
+```
+
+</details>
+
+### Mobile City Sprint
+
+<img src="https://magivideo.me/collected-media/posters/mobile-city-sprint.jpg" alt="Mobile City Sprint" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/mobile-city-sprint/prompt.txt) · [原帖](https://x.com/AllaAisling/status/2131804273105424463) · 作者：AllaAisling
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+A gigantic mobile city is already sprinting across an alien planetary surface. Its entire architecture is built on thousands of enormous mechanical legs, each one taller than a skyscraper. Entire districts, illuminated towers and suspended transit systems move as one interconnected machine.
+15-SECOND CINEMATIC SCI-FI ACTION FILM.
+0–3s: The camera flies inches above the desert as the colossal mechanical city takes a tremendous running stride. Its feet strike the ground, creating expanding shockwaves and enormous walls of dust. Towers sway, illuminated bridges flex and thousands of tiny aircraft scatter around the structure.
+3–6s: A colossal mechanical antenna unfolds from the centre of the city, extending hundreds of kilometres into the atmosphere. Its segmented structure rotates and locks into position. A powerful beam of concentrated energy shoots toward a distant star.
+6–9s: The star suddenly responds. Its surface erupts in a gigantic spiral of luminous energy. The beam bends, forming a vast circular distortion in the sky. The camera rockets upward alongside the antenna as the entire horizon begins glowing.
+9–12s: The city abruptly changes direction, accelerating across the planetary surface. Enormous mechanical legs pound the ground in rapid succession. The antenna absorbs the incoming energy, illuminating every tower and street in the moving metropolis.
+12–15s: The camera pulls impossibly far back, revealing that the entire mobile city is only one of hundreds of colossal machines racing across the planet. All their antennas point toward the same star. The star begins opening like a gigantic mechanical eye.
+VISUAL STYLE: Original monumental science fiction, colossal architectural engineering, intricate moving machinery, enormous scale contrasts, atmospheric alien landscapes, extraordinary light and material detail. Premium photorealistic science-fiction cinematography.
+CAMERA: High-speed ground-level tracking, aerial pursuit, vertical mechanical fly-through and an enormous final cosmic reveal.
+AUDIO: Thunderous mechanical footsteps, metallic structural groaning, deep engine vibrations, atmospheric shockwaves, rising electromagnetic tones and powerful cinematic music.
+No text, no logos, no dialogue, no cartoon styling.
+```
+
+</details>
+
+### Subway Monster Reversal
+
+<img src="https://magivideo.me/collected-media/posters/subway-monster-reversal.jpg" alt="Subway Monster Reversal" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/subway-monster-reversal/prompt.txt) · [原帖](https://x.com/Adam38363368936/status/2127203386210840857) · 作者：Adam38363368936
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+生成一段30秒、16:9横屏的好莱坞写实科幻怪兽动作大片级短片（黑暗地下地铁隧道绝境反杀场景）。
+
+【核心要求】
+极强戏剧张力、先抑后扬的绝境大反转、实时物理速度，共10个连贯镜头，每个镜头约3秒。第一帧就是主角被怪兽重创击飞的生死危机，前3秒极具视觉冲击力。全片严格使用实时速度，绝不使用慢动作。每一击必须先看清接触与受力，再出现金属凹陷、火花飞溅或水花炸开，绝不瞬移，不穿模。
+
+【主角与巨兽的强视觉对比】
+女主（女战士）：约25岁的成年东亚女性，银白色高马尾被汗水打湿，五官冷艳坚毅。身穿醒目的亮橙色与哑光黑拼接轻型战术冲锋衣、黑色工装裤和黑色战靴，腰间挂着一枚银色圆柱形高压电磁诱饵装置。开局手中握着一柄短战术合金刀，但在第1镜就被拍断，后续靠敏捷翻滚与智取战斗。亮橙色夹克在昏暗隧道中极其醒目。
+深渊巨兽：一头肩高约5米、体长9米的四足猎食性装甲怪兽，覆盖着湿滑漆黑的厚重骨质甲壳，头部无眼但布满发出幽绿色生物荧光的感应裂纹，四肢利爪锋利，带有真实数吨体重的沉重压迫感。
+全片只有女主与巨兽，外形、颜色和武器状态变化（第1镜断刀、第6镜用出电磁装置）严格前后一致。
+
+【固定场景与光线】
+幽暗潮湿的废弃地下地铁隧道。隧道内停着一节布满涂鸦的报废不锈钢地铁车厢，地面有大片浅积水倒映着冷青色应急灯光，隧道右侧壁面上挂着裸露的粗大高压电缆与配电箱。空间方位全程锁定，被撞凹的车厢门和扯断的高压电缆绝不自动复原。
+
+【10镜连贯时间轴（前3秒绝境钩子 + 中段被压制 + 结尾大反转）】
+镜头1（0–3秒·黄金钩子）：高速跟拍中景。废弃地铁隧道内，开局第一秒穿亮橙色夹克的女主就被深渊巨兽一记重爪正面拍飞，她手中的合金短刀当场崩断飞出，整个人后背重重砸在旁边报废地铁车厢的不锈钢车门上，车门瞬间撞出巨大凹陷，女主滑落在地嘴角渗血。
+镜头2（3–6秒）：贴身低角度特写。巨兽发出震耳欲聋的低频嘶吼，庞大的黑甲身躯紧逼过来，布满幽绿色荧光的巨口张开距女主面部不足半米，腥风吹乱她的银白碎发，女主单手撑地狼狈向侧方极限翻滚。
+镜头3（6–9秒）：中景。巨兽巨爪狠狠拍下，砸碎了女主刚才所在位置的混凝土地面，碎石与积水四溅；女主刚爬起还没站稳，就被巨兽粗壮的尾巴横扫抽中肩部，再次重重摔进右侧高压配电箱下方的浅积水里。
+镜头4（9–12秒）：近景特写。女主半跪在积水中剧烈咳嗽喘息，亮橙色战术夹克沾满泥水，左臂护甲裂开冒出微弱火花，她处于彻底劣势，巨兽正一步步踏水逼近，每一步都震得水面波纹剧烈扩散。
+镜头5（12–15秒）：女主面部特写。在濒临绝境的瞬间，女主痛苦的眼神骤然变得极度冷静犀利，她目光快速扫过头顶滋滋作响的裸露高压电缆，又低头看向脚下的导电积水，右手悄悄摸向腰间的银色高压电磁诱饵装置。
+镜头6（15–18秒）：中景。女主不再逃跑，反而迎着逼近的巨兽突然起身跃起，趁巨兽张嘴扑咬的瞬间，借力踏在巨兽前臂黑甲上翻身跃至其肩背侧方，双手死死将银色高压电磁诱饵装置拍进巨兽肩甲缝隙的幽绿发光软组织中，诱饵装置瞬间亮起刺眼红灯并发出高频蜂鸣。
+镜头7（18–21秒）：近景跟拍。剧痛与高频电磁干扰让巨兽彻底陷入狂暴，疯狂甩动身躯把女主甩飞出去；女主在空中调整重心，稳稳落在旁边报废地铁车厢的顶部高处，彻底脱离了地面导电积水区。
+镜头8（21–24秒）：广角动态镜头。狂暴的巨兽盯着车厢顶上的女主全速猛冲过来，一头狠狠撞在隧道右侧的金属高压配电箱支架上，支架断裂，两根粗大的高压主电缆扯断并带着耀眼火花重重垂落进下方浅积水中。
+镜头9（24–27秒）：震撼物理反转镜头。高压电缆接触积水的瞬间，爆发出极其刺眼的蓝白色狂暴高压电弧，强大电流顺着积水与巨兽肩部的金属电磁诱饵装置瞬间贯穿巨兽全身的幽绿发光神经网，电光炸裂水汽蒸腾，巨兽全身剧烈抽搐发出最后一声哀鸣，轰然重重砸倒在积水中失去动静。
+镜头10（27–30秒）：车厢顶部女主中近景，蓝白色电弧余光与隧道冷青应急灯照亮她湿透的亮橙色战术夹克和银白高马尾。她胸口剧烈起伏大口喘息，单膝跪在车厢顶上，居高临下冷冷俯视着下方倒地的巨兽，眼神凌厉，画面直接黑屏切断。
+
+【摄影与声音】
+好莱坞黑暗科幻怪兽动作大片摄影（IMAX实拍质感），变形宽银幕镜头，冷青暗调隧道、亮橙色战衣、幽绿怪兽荧光与蓝白高压电弧的极致色彩对比，高速快门捕捉水花、火星与电流弧光，真实重量感，无血腥肢解特写。
+声音：第一秒金属车门被撞凹的巨响、巨兽沉重的嘶吼与脚步震动声、水花飞溅声、高频电磁诱饵装置的急促蜂鸣声、高压电缆崩断与蓝白电弧炸裂的震耳电流爆鸣声、巨兽轰然倒地溅水的巨响以及女主急促的喘息声，全部与画面毫秒级同步。全程配合紧张压抑、在镜头6突然转为高燃炸裂鼓点的现代电子摇滚配乐，在镜头9电爆瞬间音乐骤停，只留电流余音与喘息声。无对白，无旁白，无字幕，无水印。
+```
+
+</details>
+
+### The Orchestra of Extinct Creatures
+
+<img src="https://magivideo.me/collected-media/posters/orchestra-of-extinct-creatures.jpg" alt="The Orchestra of Extinct Creatures" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/orchestra-of-extinct-creatures/prompt.txt) · [原帖](https://x.com/DeCat2025/status/2132322437618405427) · 作者：DeCat2025
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+THE ORCHESTRA OF EXTINCT CREATURES
+MAGI 2.0 | T2V | 15s | 16:9 | 1080p
+
+Ultra-photorealistic Hollywood live-action prehistoric fantasy. A distinguished silver-haired conductor wearing a black formal tailcoat stands on a moss-covered stone podium inside a magnificent prehistoric forest. Four enormous prehistoric creatures surround him in a semicircle: Tyrannosaurus rex, Brachiosaurus, Parasaurolophus and Triceratops. Ancient towering trees, enormous ferns, atmospheric mist and golden sunlight.
+
+MUSICAL DIRECTION:
+One continuous, majestic musical composition in 4/4 time at 120 BPM. All musical sounds originate physically from the prehistoric creatures. Deep melodic calls, harmonic resonances, rhythmic footfalls and controlled reptilian roars. Each new musical layer remains audible as the next creature joins. Preserve musical tempo and continuity across every hard camera cut.
+
+SHOT 1 | 0-2s | EXTREME LOW ANGLE
+A gigantic Tyrannosaurus lowers its enormous head toward the conductor and unleashes a thunderous roar. The conductor calmly raises his white baton. The roar stops immediately, leaving a dramatic moment of silence.
+
+SHOT 2 | 2-3s | OVER-THE-SHOULDER
+Reveal all four magnificent prehistoric creatures arranged before the conductor. He delivers a precise downward conducting gesture, establishing the musical tempo.
+
+SHOT 3 | 3-5s | TIGHT LATERAL PROFILE
+The Parasaurolophus raises its distinctive crested head, producing a beautiful sequence of pitched, resonant horn-like calls. Its natural vocalizations establish a recognizable melodic motif.
+
+SHOT 4 | 5-7s | VERTICAL LOW ANGLE
+The towering Brachiosaurus extends its neck above the foliage and contributes a sustained, deep harmonic resonance beneath the continuing Parasaurolophus melody. Both sounds blend musically.
+
+SHOT 5 | 7-9s | GROUND-LEVEL TRACKING
+The Triceratops rhythmically stamps its massive front feet, creating powerful percussion precisely synchronized with the established musical beat. Ferns and loose leaves vibrate with every impact.
+
+SHOT 6 | 9-11s | INTENSE FRONTAL CLOSE-UP
+The conductor passionately directs the growing symphony with sweeping rhythmic gestures. Behind him, the Tyrannosaurus contributes controlled, pitched reptilian roars at precise musical accents. The composition becomes richer and more powerful.
+
+SHOT 7 | 11-13s | ELEVATED ORBITAL TRACKING
+Camera sweeps around the conductor and all four prehistoric creatures performing together. Melodic calls, sustained bass harmonics, rhythmic footfalls and reptilian accents combine into a magnificent musical climax. Golden sunlight illuminates their enormous bodies through drifting forest mist.
+
+SHOT 8 | 13-15s | LOW SYMMETRICAL FRONTAL ANGLE
+The conductor sharply closes his raised fist on the final musical accent. Every creature becomes instantly silent. He turns toward the camera and bows elegantly. All four prehistoric creatures simultaneously lower their heads behind him. Hold this magnificent final tableau with gentle forest ambience.
+
+AUDIO SYNCHRONIZATION:
+Every visible vocalization and footfall produces its corresponding sound at the exact moment of physical action. Maintain one coherent musical composition across all eight shots. Distinct audible musical layers, harmonious pitches, clear rhythmic structure, progressive crescendo and synchronized final cutoff. Organic prehistoric vocal textures rather than human voices. No conventional musical instruments, external soundtrack, dialogue or singing.
+
+CONTINUITY:
+Exactly one conductor and four distinct prehistoric creatures. Maintain consistent species, anatomy, proportions, positions, lighting and forest geography. Natural animal movement, convincing physical weight and precise conducting synchronization.
+
+CINEMATOGRAPHY:
+Premium Hollywood fantasy filmmaking, realistic creature textures, dramatic scale, volumetric sunlight, purposeful camera movement and clean hard cuts. No cartoon aesthetics, famous faces, camera drift or zoom-outs.
+```
+
+</details>
+
+### The Unicorn's First Friend
+
+<img src="https://magivideo.me/collected-media/posters/unicorn-first-friend.jpg" alt="The Unicorn's First Friend" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/unicorn-first-friend/prompt.txt) · [原帖](https://x.com/chandrapie/status/2126680897701454215) · 作者：chandrapie
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+TITLE: THE UNICORN'S FIRST FRIEND
+
+FORMAT: 30-second photorealistic Hollywood fantasy film sequence. 4K, 24fps, cinematic widescreen, seamless character continuity.
+
+CHARACTER CONSISTENCY
+
+A magnificent white winged unicorn with enormous realistic layered feathered wings, a long flowing silver-white mane and tail, a spiralling pearlescent golden horn and realistic horse anatomy.
+
+A beautiful young adult woman with long dark-brown flowing hair, wearing an elegant flowing ivory-white dress.
+
+SHOT-BY-SHOT SEQUENCE
+
+0–4 SECONDS | THE FIRST ENCOUNTER
+
+A beautiful enchanted meadow surrounded by enormous ancient trees and wildflowers. The young woman walks through the meadow and suddenly notices a magnificent white winged unicorn standing beneath a flowering tree. She stops in surprise. The unicorn turns its head and looks directly at her. They exchange a curious, gentle gaze.
+
+4–8 SECONDS | BUILDING TRUST
+
+The girl slowly approaches with a warm smile, extending her hand. The unicorn gently lowers its head and touches her palm with its nose. She laughs softly and strokes its forehead. Its enormous feathered wings move gently.
+
+8–12 SECONDS | THE BOND
+
+The unicorn playfully nudges her shoulder. She giggles and wraps her arms around its neck. The unicorn lowers its body slightly, inviting her to climb onto its back. She understands and happily climbs onto its back, settling comfortably.
+
+12–17 SECONDS | THE TAKEOFF
+
+The unicorn rises gracefully, spreads its enormous white feathered wings and begins powerful wingbeats. It gallops through the meadow before launching into the air. The camera tracks their ascent as flowers and grass move in the wind below.
+
+17–23 SECONDS | FIRST FLIGHT
+
+A breathtaking aerial tracking shot. The unicorn flies above green mountains and enters enormous fluffy clouds. The girl laughs with excitement, holding its mane before opening her arms to feel the wind. Her hair and dress flow naturally behind her.
+
+23–27 SECONDS | PURE JOY
+
+Side profile shot of the unicorn gliding gracefully through golden sunlight. The girl looks down at the beautiful landscape, smiling brightly. She gently leans forward and hugs the unicorn's neck.
+
+27–30 SECONDS | THE FINAL SHOT
+
+An epic wide shot from behind as the unicorn spreads its enormous feathered wings and flies toward a glowing golden sunset. The girl raises one arm joyfully. Camera pulls back to reveal the endless sky.
+
+VISUAL DIRECTION
+
+Ultra-photorealistic fantasy cinematography, realistic horse anatomy, anatomically plausible feathered wings, detailed individual feathers, natural facial expressions, physically realistic flight movement, beautiful atmospheric clouds, volumetric golden sunlight, premium Hollywood visual effects.
+
+AUDIO
+
+Gentle orchestral fantasy music during the first encounter, gradually building into a grand uplifting adventure soundtrack during takeoff. Natural birdsong, soft hoofbeats, wing flaps and rushing wind.
+
+STRICT RULES
+
+- Preserve the same girl and unicorn throughout all shots.
+- The girl must physically climb onto the unicorn before takeoff.
+- The unicorn must have two large feathered wings, not ordinary horse wings.
+- The girl remains seated securely during flight.
+- No sudden scene changes or unexplained transitions.
+- No horror, ghosts, darkness, futuristic objects or cartoon styling.
+- Natural, joyful expressions and believable physical interaction.
+```
+
+</details>
+
+### Wizard Hat Chicken
+
+<img src="https://magivideo.me/collected-media/posters/wizard-hat-chicken.jpg" alt="Wizard Hat Chicken" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/wizard-hat-chicken/prompt.txt) · [原帖](https://x.com/LudovicCreator/status/2127115573146374465) · 作者：LudovicCreator
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+[Global Setting] The courtyard of an old stone magic academy at dusk: mossy stone arches, floating candles, a crooked tower, potted glowing mushrooms, a purple-orange sky with the first stars. 3D stylized anime aesthetic: rounded appealing characters, exaggerated expressive proportions, big sparkly eyes, comedic animation style. 30 seconds, 16:9. Dialogue in English. No subtitles, no readable text on screen. No logos, no school crests.
+
+[Character 1 — Boy] Age 8-10, curly blond hair, a deep blue wizard robe much too long for him, a pointed hat that keeps sliding over his eyes, round glasses, holding a giant gnarled wand almost as tall as he is. Overconfident, dramatic, self-proclaimed "greatest wizard in the world."
+
+[Character 2 — Girl] Age 8-10, long red braid, a neat little emerald-green robe that fits perfectly, a small simple silver wand. Calm, focused, quietly amused. Actually talented.
+
+[Opening, 0–5s] Wide shot of the courtyard. The boy raises his giant wand to the sky, hat sliding over his eyes: "Behold! The GREATEST wizard in the world!" The girl, floating a small book in the air beside her, without looking up: "You turned your cat blue yesterday."
+
+[Comedic Chaos, 5–13s] The boy swings his wand dramatically. A tiny spark fizzles, and his own hat turns into a fluffy white chicken that clucks on his head. He tries again: a little rain cloud appears right above him and pours on him only. Soaked, the chicken still on his head, he says: "That was... on purpose."
+
+[Epic Slow-Motion Moment, 13–20s] The boy charges forward with a huge battle cry, wand raised. Slow motion at 40% speed: his robe billowing, the chicken flapping off his head, raindrops hanging in the air. The girl calmly flicks her small wand. The boy gently lifts off the ground and floats upside down in mid-air, robe hanging over his face, sparkles twinkling around him. Return to normal speed.
+
+[Comedic Recovery, 20–25s] Still floating upside down, the boy crosses his arms: "Okay. Teach me that." The girl laughs and lowers him softly to the ground, landing him on his bottom with a soft bounce.
+
+[Final, 25–30s] They stand side by side and point their wands at the sky together. Two beams of light meet above them and burst into a shower of colorful confetti and tiny glowing stars that rain down over the courtyard. They look at each other and burst out laughing, the chicken clucking happily between them. End on their shared laughter under the falling sparkles.
+
+[Consistency] Same two anime children throughout: boy (curly blond hair, oversized blue robe, sliding hat, giant wand), girl (red braid, fitted green robe, small silver wand). Same courtyard at dusk. Soft, playful magic comedy, nobody gets hurt. Boy is goofy and enthusiastic, girl is skilled and amused. Precise lip sync on every line.
+
+[Audio] Evening courtyard ambience, crickets, a soft magical hum from the floating candles, a sad little fizzle, a surprised chicken clucking, a tiny rain cloud pattering, the boy's dramatic battle cry stretching deep in slow motion, a light twinkling chime when he floats, both kids laughing, playful bouncy fantasy music building, then a sparkly celebration chime and warm strings at the end.
+
+2/2
+```
+
+</details>
+
+## action (7)
+
+### A high-speed chase across the African savannah
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125537498659225849/poster.jpg" alt="A high-speed chase across the African savannah" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/abulu8/status/2125537498659225849) · 作者：Syed Abuthahir ∞
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+One CONTINUOUS FPV drone shot, no cuts, one unbroken take, EXTREME real-time speed. The footage NEVER reverses or plays backward. NO slow motion except one half-second beat at the reveal, then an instant snap back to full speed. Photoreal point-blank FPV framing. GROUND LOCK: the animals stay on the ground at all times — NOTHING rises into the sky, ever. The camera flies LOW, at grass and knee height, its only altitude change one downward drop off the riverbank. NO ESCAPE, no fade to black — the take runs until time runs out, still inside the chaos.
+
+CINEMATIC CAPTURE: real FPV drone footage — ultra-wide 14mm lens, barrel distortion, 180-degree shutter, heavy motion blur on fast pans, fine 35mm grain, lens flares off the low sun, dust and water hitting the lens. Golden-hour light under a bruised storm sky, one shaft of low gold raking the plain, a living savannah, herds and birds throughout. Grade: dry ochre and bleached gold, documentary contrast — the texture of a BBC nature documentary from a racing drone, NOT a game engine, NOT animation.
+
+The shot opens ALREADY at full speed, skimming grass tips inches behind a sprinting cheetah at 110 km/h, claws throwing dirt at the lens. Ahead — seen ONLY from behind and flank, NEVER its face — an impala jinks hard right; the camera BANKS 90 degrees with it, tearing sideways through grass as guinea fowl burst around the lens. The impala zigzags; the camera snaps left, right, left with each cut, the cheetah's shoulder filling frame. Ahead a zebra herd grazes; the two tear into it and the herd EXPLODES — zebras rear, wheel and bolt in every direction, throwing a wall of dust. The camera stays LOW and threads THROUGH the stampede at knee height, swerving between hammering legs and striped bodies, dust raking the lens, then bursts out the far side back onto the cheetah's tail. Ahead a SHALLOW RIVER CHANNEL cuts the plain — muddy water, black mud. The impala plunges in; the camera drops VERTICALLY off the bank lip after it, out across the water, spray hitting the lens. THE ENTIRE CLIMAX HAPPENS HERE, IN THE WATER AND MUD — the channel never leaves frame. THE REVEAL: half-second slow motion — the cheetah at full stretch in its final lunge, low and flat over the shallows, claws out, seen from behind — then an INSTANT SNAP back to full speed. The paw hooks the flank at an angle; both crash sideways into the shallows, muddy water erupting, the camera driving THROUGH the splash, orbiting tight and low as they thrash, bodies soaked black. The jaws lock; the cheetah drags the kill through the mud, water streaming off its coat, the camera circling recklessly close. It plants its feet in the water over the body, flanks heaving with ragged open-mouthed panting, and lets rip a HIGH, PIERCING CHEETAH YOWL — a rasping chirp-scream breaking into a snarl and hiss, teeth bared, NOT a lion's roar. Vultures drop past the lens, the zebra herd stampedes on the far bank, the camera still arcing around the soaked, snarling cheetah as the runtime runs out mid-chaos.
+
+Sound: a howling wall of grass-rush and wind pitching with every bank and drop, stampeding hooves, a driving score — dropping to one held breath of near-silence at the slow-motion reveal, then a MASSIVE concussive water impact, then sustained escalating chaos: thrashing water, ragged panting, hissing snarls, the piercing yowl, vulture wings, herd thunder, the score building to the final frame.
+
+Global style lock: photoreal cinematic FPV; the camera stays low, the animals stay grounded, nothing rises into the sky; the climax escalates rather than resolves, no directed ending; the prey NEVER turns to face the predator or camera while running; EVERY background animal REACTS and keeps moving — nothing stands still as the chase passes; the river persists thro…
+```
+
+</details>
+
+### Continuous FPV drone shot escaping giant dinosaurs
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125373412910747712/poster.jpg" alt="Continuous FPV drone shot escaping giant dinosaurs" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/abulu8/status/2125373412910747712) · 作者：Syed Abuthahir ∞
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+One single CONTINUOUS FPV drone shot, no cuts, one unbroken take. EXTREME real-time speed, relentless. Only ever moves forward in time — never loops or reverses. NO slow motion except one half-second beat at the reveal, then an instant snap back to full velocity. THE CLIP DOES NOT END IN AN ESCAPE OR EXIT, and there is no fade or cut to black — the take simply runs continuously until time runs out, still inside the chaos.
+
+CINEMATIC CAPTURE: shot as real FPV drone footage on a cinema camera — ultra-wide FPV lens (12–16mm) with subtle barrel distortion at the frame edges, 180-degree shutter with natural heavy motion blur on fast pans, shallow organic depth of field close to the creatures, fine 35mm film grain, subtle chromatic aberration, real lens flares through the canopy gaps, mud flecks briefly contaminating the lens, humid haze softening the deep forest. Early golden-hour light — low sun shafting through the redwood canopy in broken beams. Cinematic color grade: rich jungle greens and warm earth tones, gold highlights only in the sun shafts, lifted blacks, documentary contrast — the texture of a BBC prehistoric-wildlife documentary shot from a racing drone, NOT a game engine, NOT animation.
+
+The flight launches already diving steeply from high above a fern-choked prehistoric canyon at full speed — no calm start — a flight of leathery pterosaurs wheeling far below over the canopy. It punches down through the canopy in a hard vertical breach, bursting through startled flocks of small darting birds that scatter off the branches, banking a full 90° to thread between redwood trunks at ground level, dragonflies flicking through the light shafts. The forest opens into a muddy floodplain where the <<<image_2>>> Thunder-Herd erupts alongside in full charge; the camera corkscrews low between their charging bodies, skimming mud, small scurrying creatures bolting from the herd's path into the ferns. Ahead, the tree line EXPLODES as <<<image_1>>> the Tyrannosaur bursts through at a hard lateral angle, jaws opening wide toward the lens — the single slow-motion beat, teeth and saliva frozen, the herd scattering, every bird in the canopy lifting off at once in a single panicked cloud. Keep <<<image_1>>> design locked through the motion. Then a HARD snap back to full speed: the jaws SNAP SHUT on one fleeing beast from <<<image_2>>>, and the camera commits fully to the kill — whipping into a tight orbiting arc around <<<image_1>>> at point-blank range as it wrenches and thrashes its catch, mud and dust flung with every violent movement. The camera dives beneath the swinging it, arcs up and over the massive head as it rips into the carcass — pterosaurs already circling high above the kill — swoops in close on the jaws tearing and gulping, pulls back for one wide orbit showing the rest of <<<image_2>>> still stampeding past in panic on both sides, then plunges back in tight as <<<image_1>>> lifts its bloodied head and lets out a thunderous roar RIGHT AT the lens, the camera holding close and defiant in the swirling dust and debris, still shaking and whipping around the violence as the take runs out.
+
+Sound: a layered wall of primal chaos over a living jungle bed — insect drone, layered birdsong, distant hoots — wind roaring and pitching with every dive, thundering stampede hooves, deep guttural roars building — the birdsong CUTTING to dead silence the instant before the tree line explodes — near-silence for one held breath at the reveal — then a massive concussive ROAR and bone-crunching SNAP as the jaws close, the entire canopy erupting in shrieking, scattering wingbeats, and from there SUSTAINED, ESCALATING violence: wet tearing and crunching, guttural feeding growls, panicked herd bellows, pterosaur screeches circling above, building to one final earth…
+```
+
+</details>
+
+### Dart and arrow trend at a wedding banquet
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126127498358649073/poster.jpg" alt="Dart and arrow trend at a wedding banquet" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/VeraVCreates/status/2126127498358649073) · 作者：Vera
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+SCENE CONTEXT
+One continuous 30-second chase shot through a wedding banquet hall at , running from the head table, down the 2.5-meter aisle between the round tables, past the stage, to the dessert table at the far end where a bullseye cake stands 1.15 meters off the floor. The bride in @Image1 stands at the aisle mouth. The flight line runs along the aisle's center axis at 1.15 meters.
+
+ACTIVE REFERENCES
+@Image1 (thrower) = The bride — face, hair and build 100% match the reference. She wears an ivory silk gown; the gown replaces the outfit in the reference. Reference pose, background and lighting are not inherited.
+
+LOCATION MAP
+Foreground: dark parquet dance floor with an ivory aisle runner.
+Midground: eight round tables per side in ivory linen with gold chargers, wine-red napkins and tall floral centrepieces; a champagne tower on the left; crystal chandeliers hanging at 4 meters.
+Background: the stage with a red-and-ivory floral arch, the dessert table with the bullseye cake, and 300 guests falling away into warm bokeh.
+The camera runs on the aisle's center axis at 1.15 meters. Chandeliers at 2800K, stage wash at 3200K, a 5600K rim from the hall's rear windows for separation.
+
+FIRST FRAME / BLOCKING
+A stable shot from behind and just over the left shoulder of @Image1 standing at the aisle mouth, her veil and the back of her head filling the left third of the frame. Her right hand is raised beside her head with a small silver dart between two fingers, tip pointing down the aisle. Ahead on the right, a waiter in a black waistcoat walks away from camera with a tray. A flower girl is already running across the aisle 20 meters ahead. 300 guests are already moving, toasting and turning in their seats from frame one.
+
+FORMAT MODE
+One continuous shot, the camera does not cut on its own. Real-time speed throughout.
+
+OPTICS
+Rectilinear lens. FOV per segment, no drift mid-segment: 0–3s at 47°, 3–30s at 63°. The dart stays in sharp focus; background focus pulls to the next target as the dart nears it. Natural motion blur.
+
+CAMERA
+At the release the camera swings forward past her hand and settles 45 centimeters behind the dart's tail and 10 centimeters above its line, matching its speed within 5%. The dart is a 12-centimeter silver dart with a star-shaped cross at the tail; it sits in the lower center of the frame, pointing away from the lens, filling about one fifth of the frame width. The camera travels a straight line with the dart, carrying a 1-centimeter handheld tremor, with no banking and no sideways drift. It passes between the tables on the same line the dart passes. Everything ahead of the dart stays in clear view above it.
+
+ACTION
+0–3s — She winds her right arm back 40 centimeters and snaps her wrist forward; the dart leaves her fingers with a metallic tsk. Her veil lifts in the pressure wave. The camera pushes past her hand and locks in behind the dart. The dart accelerates from 0 to 70 km/h, then eases to 25 km/h.
+END STATE: the dart is 4 meters up the aisle at chest height; the veil is still rising; the waiter's shoulder is starting to turn.
+
+3–6s — A champagne tower stands on the left at 1.15 meters, its coupes filled. At 5s the dart takes the top glass; champagne bursts in a gold ribbon across the lens. The waiter 40 centimeters to the left freezes with his mouth open and his tray still level.
+END STATE: gold spray hangs across the lens; the top coupe tips over; the waiter's tray stays level.
+
+6–9s — A bridesmaid tosses the bouquet above the aisle; it spins and lands on the line at 1.15 meters. At 8s the dart passes through the bouquet's center; rose petals explode outward and tumble past the lens as streamers. The bridesmaids freeze mid-pose, eyes first, then mouths, then shoulders.
+END STATE: petals fall in a slow spiral; six bridesmaids hold a frozen pose with open mouths.
+
+9–12s — A flower boy of nine in a tiny waistcoat holds a party confetti p…
+```
+
+</details>
+
+### Downhill run generated from a single drawing
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2126748539481116691/poster.jpg" alt="Downhill run generated from a single drawing" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/JADM823/status/2126748539481116691) · 作者：Justin Maynard
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Happy to announce I am part of Az8 CPP
+I'm testing the agent workflow to run my first Magi-2 video which was a pretty seamless experience. Details and prompts included:
+
+Created with @AZ8_official and Zumi, its creative agent.
+  🧠 Zumi: wrote the 30 s treatment, beat by beat, from one illustration
+  🎬 Magi-2: one 30 s generation, native 1080p with sound
+  🏷️ AZ8 logo finish
+
+  One drawing in, a whole downhill run out.
+  Which street taught you to fly?
+  #AZ8 #zumi @AZ8official_JP 
+
+Check out my prompt below and Zumi prompt agent response in thread:
+```
+
+</details>
+
+### Fast choreography sequence testing physical motion and weight
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125775625797632020/poster.jpg" alt="Fast choreography sequence testing physical motion and weight" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/VirgowatiShema/status/2125775625797632020) · 作者：Shemakookie
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Say hello to Magi-2, now on Higgsfield 🔥
+
+Fast choreography is one of the things I wanted to test here: movement, timing, camera changes and physical weight all happening in one sequence.  
+
+Prompt in the comment below.
+
+Created with MAGI-2 at Higgsfield
+```
+
+</details>
+
+### Futuristic robot battle in the rain
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125794173051953252/poster.jpg" alt="Futuristic robot battle in the rain" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/VirgowatiShema/status/2125794173051953252) · 作者：Shemakookie
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Magi-2 has officially landed on Higgsfield 🔥
+
+Testing how far I can push physical action and mechanical movement with MAGI-2. The weight, momentum, camera movement and rain interaction are the details I wanted to see.  
+
+Prompt :
+A cinematic ultra-realistic battle in a rain-soaked futuristic city at night. A sleek silver humanoid combat robot with glowing blue eyes faces a massive mechanical beast made of dark industrial metal. Heavy rain falls through neon reflections on the wet street. The two machines sprint toward each other, leap simultaneously, collide in mid-air, exchange several fast mechanical strikes, then slide across the wet pavement and rise into a dramatic final face-off. Realistic metal surfaces, detailed mechanical joints, believable weight and physics, dynamic handheld camera, low-angle tracking shots, fast cinematic cuts, dramatic rim lighting, volumetric rain, sharp reflections, intense but non-graphic action, ultra HD, 1080p, extremely sharp colors, cinematic realism, 16:9.
+
+Created with MAGI-2 at Higgsfield
+```
+
+</details>
+
+### Storm of the Black Tide
+
+<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/poster-39e124670f13f0df.jpg" alt="Storm of the Black Tide" width="360" />
+
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Hope_Ai01 · 语言：en · 另见于：sandbase-lab/awesome-magi-2 (sandbase-magi2)
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+GENRE: Cinematic sea adventure action
+DURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look
+
+STYLE: Shot like a real Hollywood sea adventure film. Natural real-time motion at normal speed, NO slow motion, NO time-lapse. Dynamic handheld camera, sweeping drone shots, low-angle deck shots, shallow depth of field, realistic skin texture, heavy rain, dark storm clouds, lightning flashes, cold blue and grey color grade with warm lantern highlights, subtle film grain, realistic water spray and motion blur.
+
+CHARACTERS (keep identical in every shot):
+- Captain Elena: 35-year-old woman, long dark brown hair tied back and wet from rain, dark red long coat, black tricorn hat, leather belt, determined expression.
+- Jack: 40-year-old man, short grey beard, brown vest, white shirt with rolled sleeves, first mate, strong and focused.
+(Generic fictional crew, no real movie characters.)
+
+SHIP: A large wooden 18th-century pirate sailing ship named "Black Tide" with dark sails and a carved figurehead.
+
+SETTING: Open ocean at night in a violent storm, huge waves, lightning in the sky, rocky sea cliffs ahead.
+
+SHOT 1 (0-6s): Wide drone shot of the Black Tide being tossed on huge waves, sails flapping, lightning cracking across the sky. Cut to deck level: crew members run across the wet deck pulling ropes. Elena stands at the helm holding the wheel with both hands.
+
+SHOT 2 (6-13s): Close-up of Elena's face, rain streaming down. She shouts: "Hold the sails, Jack!" Jack grabs a rope and hauls it with all his strength, boots sliding on the wet deck. A massive wave crashes over the bow and water floods the deck.
+
+SHOT 3 (13-20s): The main mast creaks. A thick rope snaps and whips across the deck. Jack ducks, then jumps and catches a loose rope, tying it fast around a post. Elena turns the wheel hard. Camera follows from behind as the ship tilts sharply.
+
+SHOT 4 (20-26s): Wide shot: giant rocky cliffs appear through the storm, with a narrow gap between them. Elena says: "Hold on!" The ship surges forward and squeezes through the gap, wood scraping rock, spray flying in all directions.
+
+SHOT 5 (26-30s): The ship exits into calmer water. Clouds break and a beam of golden sunrise light hits the sails. Close-up of Elena exhaling, a small smile on her face, Jack beside her nodding. Cut to black. White text on screen: "STORM OF THE BLACK TIDE".
+
+AUDIO: Thunder, roaring waves, howling wind, creaking wood, flapping sails, rope snapping, crew shouting, powerful orchestral action score. English dialogue with natural voice, no music lyrics.
+
+AVOID: Slow motion, blood, gore, guns, cannons firing, skeletons, ghosts, monsters, cartoon look, slideshow effect, static images, real movie characters, face or outfit changes between shots, ship changing shape or color between shots.
 ```
 
 </details>
@@ -17717,7 +22816,7 @@ Shot 1: wide exterior shot of a narrow cobblestone street in heavy rain, warm go
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/cel-animated-dance-120-bpm.webp" alt="A cel-animated dance at 120 BPM" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125504100670530040) · 作者：@criscxuan · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125504100670530040) · 作者：@criscxuan · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -17986,7 +23085,7 @@ generation_requirements:Cuts: seven，分别在4.0秒、7.0秒、10.5秒、13.5�
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/along-the-bian.webp" alt="Along the Bian" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125940739293216834) · 作者：@PixelAigc · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125940739293216834) · 作者：@PixelAigc · 语言：zh · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), zty5678/awesome-magi-2-prompts (zty5678-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18047,7 +23146,7 @@ A：我们去桥上看看。
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/christmas-after-party-mv.webp" alt="Cinematic Christmas music video after a party" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125802832838512782) · 作者：@harboriis · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125802832838512782) · 作者：@harboriis · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18093,7 +23192,7 @@ Digital hyper-sharpness, HDR, plastic skin, heavy fog filters, fake distressed b
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/three-member-rap-mv.webp" alt="Three-Member Rap" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125942688122028532) · 作者：@poruru_ai · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125942688122028532) · 作者：@poruru_ai · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18176,7 +23275,7 @@ Stylish kinetic moving underground fashion magazine spread.
 
 <img src="https://raw.githubusercontent.com/Caho1/magi-2-prompt-templates/main/previews/duet-transfer-new-characters.webp" alt="Transferring a duet to two new characters" width="360" />
 
-来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125918434093310320) · 作者：@johnAGI168 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2)
+来源：[Caho1/magi-2-prompt-templates](https://github.com/Caho1/magi-2-prompt-templates/blob/main/data/cases.json) · [原帖](https://x.com/i/status/2125918434093310320) · 作者：@johnAGI168 · 语言：zh · 另见于：BeatAPI/awesome-magi-2-prompts (beatapi-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18191,6 +23290,310 @@ Stylish kinetic moving underground fashion magazine spread.
 一镜到底，景别、焦段与机位角度与原视频完全一致。0至5秒中近景下，@subject1站在@subject2身后偏左，双手自然扶住她的腰侧并低头贴近耳畔，@subject2先轻搭其手臂律动，随后闭眼微仰、抬右手划弧并轻抚@subject1右脸颊，第5秒手指滑落肩前准备拉开。第6秒随原视频“One, two, three”节拍，两人同步侧身拉开半步呈男左女右四分之三侧面对视，@subject1抬左手于胸前随重鼓点轻推律动，@subject2眼神锁定对方并随鼓点小幅晃动至第9秒。10至11秒镜头平滑推近至肩胸近景，@subject2面向镜头抬双手轻拂耳侧，后方的@subject1同步做出对称手势，随即@subject2双臂向两侧划开并侧头回眸。12至13秒副歌响起，@subject1右臂越过@subject2右肩上方轻搭停顿，@subject2闭眼轻倚后再将双手收于胸前律动。14至15秒镜头顺势推至双人特写，@subject1从右后方贴近，@subject2转头回望，两人鼻尖几乎相触定格。全片按原视频左上方柔和漫射主光对@subject1与@subject2统一重新打光，皮肤高光柔和，衣料随动作自然起褶，手部触碰腰部、脸颊与肩颈处产生真实柔边接触阴影，背景虚化与轻微胶片颗粒统一，彻底消除抠图边缘与角色卡白底反光。@subject1与@subject2的面部身份、发型与穿搭全程锁死不变，运镜、构图与动作节奏与原视频完全一致，严禁残留任何白色人偶质感、光头轮廓、原白衣或底部水印。
 
 仅保留原视频配乐与环境音效：原视频完整节奏音乐、第6秒人声倒数与重鼓点、第12秒副歌人声，叠加极轻微的衣物摩擦声。
+```
+
+</details>
+
+## template (6)
+
+### Action Tracking
+
+来源：[ax3726/magi2-ai-video-prompts](https://github.com/ax3726/magi2-ai-video-prompts/blob/main/magi2_prompt_templates.csv) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Anamorphic tracking shot following a runner across rain-slicked neon pavement, synchronized footsteps and distant city ambiance
+```
+
+</details>
+
+### Character Consistency
+
+来源：[ax3726/magi2-ai-video-prompts](https://github.com/ax3726/magi2-ai-video-prompts/blob/main/magi2_prompt_templates.csv) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Multi-scene narrative maintaining identity across 10 reference stills, steady camera dolly, balanced natural audio
+```
+
+</details>
+
+### Cinematic Dialogue
+
+来源：[ax3726/magi2-ai-video-prompts](https://github.com/ax3726/magi2-ai-video-prompts/blob/main/magi2_prompt_templates.csv) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Medium close-up of a speaker in warm studio lighting, synchronized natural dialogue with subtle room tone and crisp lip-sync, 25fps cinematic motion
+```
+
+</details>
+
+### Long-Form Scene
+
+来源：[ax3726/magi2-ai-video-prompts](https://github.com/ax3726/magi2-ai-video-prompts/blob/main/magi2_prompt_templates.csv) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+30-second continuous vintage documentary shot with atmospheric wind and environmental foley
+```
+
+</details>
+
+### Product Showcase
+
+来源：[ax3726/magi2-ai-video-prompts](https://github.com/ax3726/magi2-ai-video-prompts/blob/main/magi2_prompt_templates.csv) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Vertical social reel of a matte-black gadget rotating on slate stone, smooth first-to-last frame transition, ambient foley clicks
+```
+
+</details>
+
+### Square Social Loop
+
+来源：[ax3726/magi2-ai-video-prompts](https://github.com/ax3726/magi2-ai-video-prompts/blob/main/magi2_prompt_templates.csv) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Seamless 1:1 loop of coffee steam rising at dawn, matched first and last frame, gentle cafe background audio
+```
+
+</details>
+
+## ad (5)
+
+### Cinematic 3D chibi animated commercial
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125821453266546701/poster.jpg" alt="Cinematic 3D chibi animated commercial" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/AIwithSynthia/status/2125821453266546701) · 作者：Synthia
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+WELCOME TO THE COCA-COLA FACTORY – Cinematic 3D Chibi Animated Commercial 🧩
+
+Made using MAGI-2 on @higgsfield
+
+#HiggsfieldPartner
+
+Prompt :
+
+Create a heartwarming, ultra-cute 3D chibi animated commercial inside a massive, magical soft drink factory operated entirely by tiny chibi workers. The factory is bright, spotless, colorful, and beautifully organized, featuring enormous stainless-steel machines, sparkling glass bottles, glowing red conveyor belts, and warm cinematic lighting. Every worker has oversized sparkling eyes, rosy cheeks, tiny proportions, expressive faces, and adorable waddling movements. All workers wear miniature red uniforms, little white gloves, and matching caps.
+
+SCENE 1 – THE GRAND FACTORY ENTRANCE
+
+The video opens with a spectacular cinematic fly-through entering the enormous beverage factory. Hundreds of adorable miniature workers enthusiastically run around, waving to each other and preparing for the day's production. Giant empty glass bottles travel along conveyor belts while tiny workers guide them into position. Some workers operate miniature forklifts carrying stacks of bottles, while others proudly inspect the production lines.
+
+SCENE 2 – THE MAGICAL BEVERAGE PRODUCTION
+
+The camera glides alongside enormous industrial mixing tanks filled with a rich, dark fizzy beverage. Tiny workers in protective uniforms carefully monitor the machines, turn miniature control wheels, and inspect the flowing liquid. One adorable worker stands on a tiny ladder, checking a pressure gauge while another gives an enthusiastic thumbs-up. Bubbles rise through transparent pipes, creating a mesmerizing visual spectacle.
+
+SCENE 3 – BOTTLE FILLING STATION
+
+Transition into a spectacular automated bottling station. Rows of sparkling glass bottles move beneath giant filling machines as the dark fizzy drink pours into each bottle with perfect precision. Tiny workers carefully supervise the process, enthusiastically cheering whenever a bottle gets filled. One little worker proudly holds up a perfectly filled bottle while his colleagues celebrate with tiny high-fives.
+
+SCENE 4 – THE BUBBLE MAGIC
+
+Capture beautiful macro close-ups of sparkling carbonation, tiny bubbles rising inside freshly filled bottles, condensation forming on chilled glass surfaces, and refreshing droplets sliding down the bottles. Miniature workers admire the finished drinks. One worker playfully tries to catch a floating bubble while another carefully polishes a bottle with an oversized cleaning cloth.
+
+SCENE 5 – THE PACKAGING DEPARTMENT
+
+The camera moves through a lively packaging section where hundreds of bottles are automatically capped, labeled, and packed into colorful red cartons. Tiny workers coordinate everything with incredible enthusiasm. Some carefully arrange bottles inside cartons, others seal the packages, while miniature forklifts transport finished products toward the warehouse. One tiny worker proudly stands on top of a carton, directing traffic like a factory supervisor.
+
+SCENE 6 – THE GRAND FINALE
+
+The entire factory becomes a celebration. Hundreds of adorable workers gather around a giant beautifully presented chilled bottle surrounded by sparkling droplets and refreshing ice cubes. They cheer, clap, wave their tiny hands, and perform adorable victory dances. One little worker proudly raises a miniature bottle toward the camera as everyone celebrates another successful production day.
+
+The camera slowly pulls backward and rises above the factory floor, revealing the enormous, beautifully illuminated production facility filled with busy miniature workers and endless rows of finished bottles.
+```
+
+</details>
+
+### Fashion brand creative director arrives at Armani Hotel Milano
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2127795019645915586/poster.jpg" alt="Fashion brand creative director arrives at Armani Hotel Milano" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/PrometheanAIX/status/2127795019645915586) · 作者：Promethean
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Milan — The Next Collection
+
+Model: MAGI-2 | Higgsfield
+
+Duration: 30 seconds
+
+Location: Milan, Italy — Armani Hotel Milano
+Time: Evening
+
+Character: An international fashion brand's creative director attending an exclusive industry presentation to secure executive approval for an upcoming fashion campaign.
+
+Scene 1 | 0–4s — Arrival at Armani Hotel Milano
+Starting from the reference image, Man 1 walks through the elegant hotel entrance surrounded by exquisitely dressed fashion industry professionals. Illuminated Armani Hotel Milano signage, dark polished stone, smoked glass and sophisticated architectural lighting.
+
+Signature camera move 1: A fluid, sweeping 180-degree camera arc from his front three-quarter angle to the opposite side while moving alongside him. Cinematic foreground parallax as guests pass between the camera and protagonist. He surveys the room with composed confidence.
+
+Scene 2 | 4–7s — Professional Connections
+
+Inside the minimalist luxury hotel lobby, he greets an exceptionally beautiful female fashion executive with a handshake. Genuine smiles, direct eye contact and understated professional familiarity.
+Woman 1: “Good to see you.”
+
+Man 1: “I'm so glad you could make it.”
+
+Scene 3 | 7–11s — Collection Preview
+
+Inside a private presentation suite, he reviews luxury garments, fabric samples and campaign mood boards with two fashion designers. One designer presents a fabric sample while Man 1 examines its texture thoughtfully.
+Man 1: “This is exactly the direction we need.”
+
+The designers exchange approving expressions.
+
+Scene 4 | 11–15s — Final Preparations
+
+He discusses the collection with an exquisitely beautiful female fashion model while a stylist makes final adjustments to her elegant avant-garde outfit.
+
+Man 1: “How does it feel?”
+Woman 2: “I love the silhouette.”
+
+He nods with a subtle, satisfied smile.
+
+Scene 5 | 15–19s — Private Runway Presentation
+
+An intimate runway presentation unfolds before an exclusive audience of fashion executives. Beautiful models showcase sophisticated contemporary Italian designs.
+
+Signature camera move 2: A cinematic low-angle tracking shot alongside a passing stunningly beautiful runway model, aged 19, smoothly rising and sweeping toward Man 1 seated in the front row. Finish with a controlled push-in and rack focus onto his face as his expression shifts from intense concentration to understated satisfaction.
+Scene 6 | 19–23s — The International Campaign
+
+He stands beside a distinguished senior fashion executive reviewing campaign imagery on a tablet. Warm architectural lighting, bronze accents and expansive windows overlooking Milan at night.
+
+Man 2: “Are we ready for the international launch?”
+
+Man 1: “Absolutely.”
+
+Confident eye contact and subtle affirmative gestures.
+
+Scene 7 | 23–27s — The Approval
+The senior executive extends his hand.
+
+Man 2: “Let's move forward then.”
+
+Man 1: “Excellent.”
+
+They shake hands. Man 1 displays a genuine expression of professional achievement, restrained excitement and relief. The female executive beside them smiles approvingly.
+Scene 8 | 27–30s — The Evening Continues
+
+Fixed camera positioned in an elegant hotel corridor. Man 1 and Woman 1 walk toward the camera, continuing their conversation with relaxed expressions.
+
+As he passes, he briefly looks directly into the camera and gives a natural, confident smile before returning his attention to his colleague.
+
+Hard cut to black.
+
+Photography & Cinematography
+
+Ultra-photorealistic footage captured on a professional-grade cinema camera with premium cinematic lenses. Exceptional composition, controlled depth of field, organic focus transitions, cinematic foreground layering and natural motion blur.
+Match the reference image's luxury editorial photography…
+```
+
+</details>
+
+### Live-action surf commercial featuring Pyroclash
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2128444142258925876/poster.jpg" alt="Live-action surf commercial featuring Pyroclash" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/zioaxie/status/2128444142258925876) · 作者：Zio.ron
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Guess who's the hottest one on this beach? 🔥
+
+Pyroclash from @fableborne as a live-action surf commercial.
+Season 6 on @Ronin_Network.
+
+Made with MAGI-2.
+
+Workflow + prompt ↓
+```
+
+</details>
+
+### Premium cinematic food commercial for fine dining
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125853960187888050/poster.jpg" alt="Premium cinematic food commercial for fine dining" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/ChillaiKalan__/status/2125853960187888050) · 作者：K
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Culinary art meets cinematic storytelling. Every detail matters. 
+
+Created with MAGI-2 at Higgsfield
+
+PROMPT:
+Create a 15-second premium cinematic food commercial featuring an experienced Japanese master chef preparing an extraordinary fine-dining dish. The chef wears a perfectly clean white uniform and a dark apron.
+SHOT 01 | 0–3s: Extreme macro shot of a razor-sharp Japanese knife slicing a fresh red tomato. Juice droplets hang in the air.
+SHOT 02 | 3–6s: Rapid close-ups of vegetables being chopped, flames rising from a pan and ingredients falling in slow motion.
+SHOT 03 | 6–9s: The chef tosses ingredients into a pan. A beautiful flame briefly illuminates his focused face.
+SHOT 04 | 9–12s: Delicate sauce is poured onto a handmade ceramic plate. Every ingredient is positioned with surgical precision.
+SHOT 05 | 12–15s: The completed dish rotates slowly under dramatic restaurant lighting. Steam rises as the camera pushes into the final presentation.
+BGM: Sophisticated jazz mixed with rhythmic kitchen sounds, knife impacts, sizzling butter and subtle orchestral accents.
+```
+
+</details>
+
+### Product demonstration video created with MAGI-2
+
+<img src="https://www.sandbase.ai/lab/media/x/magi-2/2125700589103591916/poster.jpg" alt="Product demonstration video created with MAGI-2" width="360" />
+
+来源：[sandbase-lab/awesome-magi-2](https://github.com/sandbase-lab/awesome-magi-2/blob/main/data/videos.json) · [原帖](https://x.com/0x_rody/status/2125700589103591916) · 作者：rody
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+This is just crazy...
+
+A studio would quote you around $10k for a video like this. 
+
+I made it in @renoiseai with MAGI-2 for under $10.
+
+here's how:
+
+1. upload one real photo of your product so the model keeps its exact shape
+
+2. describe the result, not the vibe: what's in frame, camera move, length. the agent turns it into a shot list
+
+3. add 2-3 style references (thermal cam, wireframe, neon line art). MAGI-2 takes up to 20
+
+4. time the camera in seconds: "slow orbit, push in on the chrome, cut to wireframe at 4s"
+
+5. ask for sound in the same prompt, it comes out synced
+
+6. if one shot is off, fix just that part instead of regenerating everything
+
+I'll drop the exact prompt and link in the comments
+
+save this for your next product video
 ```
 
 </details>
@@ -18329,158 +23732,1168 @@ Slow crane-up wide shot revealing a colossal wet concrete brutalist observatory 
 
 </details>
 
-## anime (4)
+## uncategorized (4)
 
-### A quiet cup of noodles in anime
+### last_train_i2v
 
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/poster-371fe005b2b15db1.jpg" alt="A quiet cup of noodles in anime" width="360" />
+<img src="https://raw.githubusercontent.com/JialeDeng/awesome-magi-2/main/assets/clerk_window.png" alt="last_train_i2v" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@studio_oneroom · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[JialeDeng/awesome-magi-2](https://github.com/JialeDeng/awesome-magi-2/blob/main/examples/samples.json)
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-添付の画像の人物がカップラーメンを作る動画 ファーストフレームに添付の画像を使わない
-
-セリフは全て日本語、環境音あり。
-
-# スタイル 日本のフルカラーアニメ、映画のような重厚なカラーグレーディング
-
-# 制約 すべてのカットで画角やアングルを変えて単調にしない。
-
-# 情景 場所：深い針葉樹の森の中。日中。木漏れ日が地面に斑に差し込む。 太い切り株の上に腰を下ろしている。 足元に小型ガスバーナーと金属製マグカップ。 カップ麺は赤いカップに白い文字で「NIPPON」のロゴ。
-
-# シーン ひとり森の中でNIPPONのカップ麺を作って食べるまでの一連の所作。 細かい手元の動きをテンポよく見せる。
-
-cut1: マクロショット、真横から。 地面にNIPPONカップだけが置かれている。 木漏れ日が斑にカップを照らす。 環境音：風、鳥の声。
-
-cut2: エクストリームクローズアップ。 親指の爪がカップの蓋の端に引っかかり、ペリペリと剥がし始める。 環境音：蓋を剥がす音。
-
-cut3: マクロショット。 手が小型ガスバーナーを地面に展開する。 環境音：金属の展開音。
-
-cut4: エクストリームクローズアップ。 親指がライターを擦る。一度空振り。 環境音：シャッという空振り音。
-
-cut5: エクストリームクローズアップ。 二度目で青い炎が点く。 【スピードランプ：スロー→着火で加速】 環境音：着火音、炎のボッという音。
-
-cut6: エクストリームクローズアップ。 青い炎がゆっくりゆらめく。 環境音：炎の音。
-
-cut7: マクロショット。 金属マグカップをバーナーの上に乗せる。 環境音：金属が置かれる音。
-
-cut8: エクストリームクローズアップ、真上から俯瞰。 水面に最初の気泡が現れ、ゆっくりと沸騰が始まる。 環境音：水が沸騰していく音。
-
-cut9: エクストリームクローズアップ。 指先がマグカップの縁に一瞬触れ、熱さで素早く引っ込む。 環境音：指が触れる微かな音。
-
-cut10: ワイドショット。 木漏れ日が地面をゆっくり動いている。誰もいない静かな森。 環境音：風が木の葉を揺らす音、鳥の声。長い間。
-
-cut11: マクロショット、斜め横から。 両手がマグカップからNIPPONカップへ湯をゆっくり注ぐ。 白い湯気が木漏れ日をキラキラと照らしながら立ち上る。 環境音：注ぐ音、湯気が立つ音。
-
-cut12: マクロショット。 手が蓋を折り曲げて閉じ、マグカップを蓋の上に重りとして置く。 環境音：蓋を折る音。
-
-cut13: マクロショット。 湯気がNIPPONカップの隙間から立ち上り、風でふわっと消える。 環境音：風。静寂。
-
-cut14: マクロショット。 両手が割り箸を袋から取り出し、パキッと割る。 環境音：パキッという音。
-
-cut15: マクロショット、真上から俯瞰。 手がNIPPONカップの蓋を開け、箸でかき混ぜる。 湯気が一気に広がる。 環境音：箸がカップに当たる音、湯気の音。
-
-cut16: マクロショット、斜め横から。 横顔。箸でラーメンを一口すする。 環境音：すする音。
-
-cut17: バストショット、斜め横から。 ふうっと息を吐いて遠くの木立をぼんやり見る。 目が細くなる。カメラがゆっくり横顔に寄っていく。 環境音：息を吐く音、風。シーン終わりへ向けて環境音がゆっくりフェードアウト。
+Begin on the supplied frame. The clerk looks down and slides the blue ticket toward the camera. Keep the window frame and tray fixed as her wrist turns. A soft scrape ends in a click when the ticket reaches the tray rim. She lifts her gaze and says quietly in Mandarin, “还赶得上。” Hold on her expression as a distant bell rings.
 ```
 
 </details>
 
-### An anime showdown over the last dinner roll
+### last_train_r2v
 
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/poster-d5820091a78de43e.jpg" alt="An anime showdown over the last dinner roll" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[JialeDeng/awesome-magi-2](https://github.com/JialeDeng/awesome-magi-2/blob/main/examples/samples.json)
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-Style: High-energy hand-drawn action anime
-20-second spectacular hand-drawn anime comedy. Two adult siblings, a woman with short black hair wearing a burgundy sweater and a man with messy brown hair wearing a green sweater, notice the final golden dinner roll at the Thanksgiving table. Treat their competition with the intensity of an epic anime confrontation.
-00:00–00:02: Extreme close-up of a single golden dinner roll beneath a dramatic shaft of light.
-00:02–00:04: Split-screen close-up of both siblings' eyes widening simultaneously.
-00:04–00:06: Dynamic low-angle shot as both reach toward the breadbasket.
-00:06–00:08: Slow-motion close-up of their fingertips approaching the roll from opposite directions.
-00:08–00:10: Overhead shot with dramatic anime speed lines surrounding the table.
-00:10–00:12: Their fingers almost touch the roll.
-00:12–00:14: A third hand calmly enters the frame and takes it.
-00:14–00:17: Reverse shot revealing their cheerful grandfather casually eating the roll.
-00:17–00:20: Both siblings stare in complete disbelief as he asks, "What?"
-Maintain identical anime character designs, coherent hand positions, table geography and screen direction. Elaborate action framing, exaggerated anticipation and an abrupt comedic contrast. SFX: dramatic whooshes, heartbeat, bread crunch and synchronized dialogue. No music.
+The clerk from ref_1 wears the same green cardigan throughout. Follow the slow camera push toward the window in ref_2. At dusk she slides a blue ticket through the opening onto a brass tray. A small metallic click punctuates the movement. She looks toward the passenger, then says in Mandarin, “还赶得上。” Use ref_3 for her speaking voice. Let a distant bell ring after the line.
 ```
 
 </details>
 
-### Skateboarding through New York with a cat
+### last_train_t2v
 
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/poster-77163f1dbe5bac6b.jpg" alt="Skateboarding through New York with a cat" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithSynthia · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[JialeDeng/awesome-magi-2](https://github.com/JialeDeng/awesome-magi-2/blob/main/examples/samples.json)
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-Create a cinematic semi-realistic anime sequence using my uploaded girl reference as the exact character identity source; preserve her face, hairstyle, skin tone and body proportions throughout every shot.
-
-She wears a sporty red-and-white skirt with integrated shorts, a fitted white top with red detailing, dark blue Nike sneakers, a beige "Cool" cap, dark blue backpack, black digital watch and headphones around her neck.
-
-Include the same cute small ginger-and-white fluffy cat with amber eyes, maintaining realistic house-cat proportions at the girl's shin/lower-calf height. Keep both characters visually consistent throughout the sequence.
-
-Set the entire story across a vibrant, bustling New York City, featuring Times Square, Broadway, Manhattan skyscrapers, Brooklyn Bridge, yellow NYC taxis, subway entrances, brick buildings, street vendors, traffic lights, graffiti-covered walls and crowded sidewalks.
-
-The girl aggressively skateboards through the streets of Manhattan at extreme speed while the cat races alongside her, naturally weaving between pedestrians, taxis and street obstacles without falling behind.
-
-Use dynamic low ground-level chase-cam cinematography, fast tracking shots, aggressive whip-pans, punchy hard cuts, wheel-level close-ups and subtle handheld micro-shake.
-
-She races through Times Square, dodging yellow taxis and crossing pedestrians. As she passes a busy street coffee cart, she reaches out and grabs a takeaway coffee without slowing down. She takes a quick sip while maintaining perfect balance on her skateboard, then casually flicks the empty cup into a nearby trash bin as she speeds away.
-
-The cat follows closely, jumping over a small street obstacle and landing smoothly beside her.
-
-She suddenly spots a graffiti-covered wall near a narrow alley. Without hesitation, she accelerates, rides up the wall and performs an explosive skateboard wall jump. The cat leaps beside her in perfect synchronization. Both land together and immediately continue at full speed.
-
-Cut seamlessly to Brooklyn Bridge. The girl races along the pedestrian-side pathway, weaving past cyclists and tourists, with the Manhattan skyline and East River visible in the background. Use dramatic sweeping camera movements and dynamic aerial tracking shots.
-
-She launches her skateboard over a series of street obstacles, performs a stylish mid-air kickflip, lands smoothly and continues toward the waterfront.
-
-Transition into an industrial Brooklyn area featuring elevated subway tracks, steel bridges, warehouses, construction zones, rooftop structures and graffiti-covered tunnels.
-
-She ollies onto a low industrial rail, grinds across it, crouches beneath a steel bridge and races alongside a passing subway train. The cat keeps pace beside her, jumping over obstacles with impressive agility.
-
-As the subway train pulls away, she accelerates toward an elevated steel platform and launches into an enormous synchronized jump with the cat.
-
-Final shot: Both characters leap from the elevated structure into a street-level parking area, performing a spectacular synchronized mid-air trick before landing smoothly. The girl continues riding forward while the cat runs beside her. End with a dramatic low-angle tracking shot revealing the New York skyline in the distance.
-
-Maintain premium anime-game splash-art quality, clean linework, painterly cel-shading, crisp character rendering, expressive animation, cinematic New York lighting, dynamic anime speed lines and fluid movement.
-
-Audio: Natural New York street ambience, skateboard wheels rolling, trucks grinding against rails, passing taxis, subway rumbling, city crowds and wind rushing during jumps. No background music.
+A single locked medium shot at a small railway ticket window at dusk. Warm light pools on a brass tray. A clerk in a green cardigan slides one blue ticket under the glass. The ticket clicks against the rim. She looks up and says in Mandarin, “还赶得上。” A distant station bell answers as she withdraws her hand.
 ```
 
 </details>
 
-### Wind and sunlight in hand-drawn animation
+### Prompts
 
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/poster-75f3c316f638ddc6.jpg" alt="Wind and sunlight in hand-drawn animation" width="360" />
-
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/data/prompts.json)
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-Exquisitely detailed hand-drawn anime with traditional painted backgrounds, delicate linework, golden autumn colors and subtle character animation. An original young adult woman with short black hair, a mustard-yellow coat and a red scarf travels on an old countryside train.
-00:00–00:04: Extreme close-up of an autumn maple leaf pressed against the moving train window before the wind carries it away.
-00:04–00:09: Wide aerial tracking shot of a cream-and-green train winding through a vast golden forest.
-00:09–00:14: Interior profile shot of the woman watching the scenery, shifting sunlight passing across her face.
-00:14–00:19: Over-the-shoulder shot as she opens a small notebook and sketches the mountains outside.
-00:19–00:24: Exterior low-angle shot as the train crosses a stone bridge above a glittering river, scattering autumn leaves.
-00:24–00:30: Close-up of her sketchbook. A real maple leaf blows through the slightly open window and lands precisely on her drawing. She smiles.
-Rich layered backgrounds, natural parallax, consistent character design, convincing wind and cloth movement. SFX: rhythmic railway sounds, rustling leaves, pencil strokes and gentle wind. No music or dialogue.
+[
+  {
+    "id": "shes-too-fast",
+    "title": "She's Too Fast",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/shes-too-fast/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/shes-too-fast.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/shes-too-fast.jpg",
+    "reference_image_urls": [
+      "https://magivideo.me/collected-media/references/shes-too-fast-image1.jpg"
+    ],
+    "original_video_post_url": "https://x.com/magiai_hq/status/2125811625198522612",
+    "original_prompt_post_url": "https://x.com/magiai_hq/status/2125811625198522612",
+    "author": "magiai_hq",
+    "duration_seconds": 29.8,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#shes-too-fast"
+  },
+  {
+    "id": "launching-soon",
+    "title": "Launching Soon",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/launching-soon/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/launching-soon.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/launching-soon.jpg",
+    "reference_image_urls": [
+      "https://magivideo.me/collected-media/references/launching-soon-image1.jpg",
+      "https://magivideo.me/collected-media/references/launching-soon-image2.jpg"
+    ],
+    "original_video_post_url": "https://x.com/magiai_hq/status/2125811630210777235",
+    "original_prompt_post_url": "https://x.com/magiai_hq/status/2125811630210777235",
+    "author": "magiai_hq",
+    "duration_seconds": 29.8,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#launching-soon"
+  },
+  {
+    "id": "feet-on-the-ground",
+    "title": "Feet on the Ground",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/feet-on-the-ground/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/feet-on-the-ground.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/feet-on-the-ground.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/magiai_hq/status/2125811634476306885",
+    "original_prompt_post_url": "https://x.com/magiai_hq/status/2125811634476306885",
+    "author": "magiai_hq",
+    "duration_seconds": 17.96,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#feet-on-the-ground"
+  },
+  {
+    "id": "along-the-bian",
+    "title": "Along the Bian",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/along-the-bian/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/along-the-bian.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/along-the-bian.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/PixelAigc/status/2125940739293216834",
+    "original_prompt_post_url": "https://x.com/PixelAigc/status/2125940742518681943",
+    "author": "PixelAigc",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#along-the-bian"
+  },
+  {
+    "id": "the-13th-floor",
+    "title": "The 13th Floor",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/the-13th-floor/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/the-13th-floor.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/the-13th-floor.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/Hope_Ai01/status/2125920173903184107",
+    "original_prompt_post_url": "https://x.com/Hope_Ai01/status/2125920173903184107",
+    "author": "Hope_Ai01",
+    "duration_seconds": 30.176,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#the-13th-floor"
+  },
+  {
+    "id": "little-adventurer",
+    "title": "Little Adventurer",
+    "category": "Miniature & Creative",
+    "prompt_file": "prompts/little-adventurer/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/little-adventurer.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/little-adventurer.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/john_my07/status/2125940546598293935",
+    "original_prompt_post_url": "https://x.com/john_my07/status/2125940546598293935",
+    "author": "john_my07",
+    "duration_seconds": 30.193,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#little-adventurer"
+  },
+  {
+    "id": "buy-the-radish",
+    "title": "Buy the Radish",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/buy-the-radish/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/buy-the-radish.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/buy-the-radish.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/abulu8/status/2125929153639936164",
+    "original_prompt_post_url": "https://x.com/abulu8/status/2125929153639936164",
+    "author": "abulu8",
+    "duration_seconds": 30.279,
+    "aspect_ratio": "2.35:1",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#buy-the-radish"
+  },
+  {
+    "id": "drunken-teahouse",
+    "title": "Drunken Teahouse",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/drunken-teahouse/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/drunken-teahouse.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/drunken-teahouse.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/abulu8/status/2125909905882415605",
+    "original_prompt_post_url": "https://x.com/abulu8/status/2125909905882415605",
+    "author": "abulu8",
+    "duration_seconds": 30.279,
+    "aspect_ratio": "2.35:1",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#drunken-teahouse"
+  },
+  {
+    "id": "rain-on-the-ridge",
+    "title": "Rain on the Ridge",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/rain-on-the-ridge/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/rain-on-the-ridge.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/rain-on-the-ridge.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/abulu8/status/2125950604694667400",
+    "original_prompt_post_url": "https://x.com/abulu8/status/2125950604694667400",
+    "author": "abulu8",
+    "duration_seconds": 30.279,
+    "aspect_ratio": "2.35:1",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#rain-on-the-ridge"
+  },
+  {
+    "id": "foam-snowflake",
+    "title": "Foam Snowflake",
+    "category": "Miniature & Creative",
+    "prompt_file": "prompts/foam-snowflake/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/foam-snowflake.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/foam-snowflake.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/airina_xyz/status/2125953505529823573",
+    "original_prompt_post_url": "https://x.com/airina_xyz/status/2125953505529823573",
+    "author": "airina_xyz",
+    "duration_seconds": 20.271,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#foam-snowflake"
+  },
+  {
+    "id": "a-day-in-london",
+    "title": "A Day in London",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/a-day-in-london/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/a-day-in-london.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/a-day-in-london.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/AIwithkhan/status/2125945816229859418",
+    "original_prompt_post_url": "https://x.com/AIwithkhan/status/2125945816229859418",
+    "author": "AIwithkhan",
+    "duration_seconds": 30.193,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#a-day-in-london"
+  },
+  {
+    "id": "miniature-athlete",
+    "title": "Miniature Athlete",
+    "category": "Miniature & Creative",
+    "prompt_file": "prompts/miniature-athlete/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/miniature-athlete.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/miniature-athlete.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/AIwithkhan/status/2125869765927596471",
+    "original_prompt_post_url": "https://x.com/AIwithkhan/status/2125869765927596471",
+    "author": "AIwithkhan",
+    "duration_seconds": 30.193,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#miniature-athlete"
+  },
+  {
+    "id": "the-unlikely-hero",
+    "title": "The Unlikely Hero",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/the-unlikely-hero/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/the-unlikely-hero.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/the-unlikely-hero.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/AIwithkhan/status/2125811678889791810",
+    "original_prompt_post_url": "https://x.com/AIwithkhan/status/2125811678889791810",
+    "author": "AIwithkhan",
+    "duration_seconds": 30.066,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#the-unlikely-hero"
+  },
+  {
+    "id": "fathers-little-chef",
+    "title": "A Father's Little Chef",
+    "category": "Food & Culinary",
+    "prompt_file": "prompts/fathers-little-chef/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/fathers-little-chef.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/fathers-little-chef.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/AIwithkhan/status/2125522773258952776",
+    "original_prompt_post_url": "https://x.com/AIwithkhan/status/2125522773258952776",
+    "author": "AIwithkhan",
+    "duration_seconds": 30.193,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#fathers-little-chef"
+  },
+  {
+    "id": "lower-the-bow",
+    "title": "Lower the Bow",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/lower-the-bow/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/lower-the-bow.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/lower-the-bow.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/AIwithkhan/status/2125640284830835088",
+    "original_prompt_post_url": "https://x.com/AIwithkhan/status/2125640284830835088",
+    "author": "AIwithkhan",
+    "duration_seconds": 30.193,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#lower-the-bow"
+  },
+  {
+    "id": "goodnight",
+    "title": "Goodnight",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/goodnight/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/goodnight.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/goodnight.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/ai_japan_muse/status/2125961035328921722",
+    "original_prompt_post_url": "https://x.com/ai_japan_muse/status/2125961035328921722",
+    "author": "ai_japan_muse",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#goodnight"
+  },
+  {
+    "id": "wooden-faerie-queen",
+    "title": "Wooden Faerie Queen",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/wooden-faerie-queen/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/wooden-faerie-queen.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/wooden-faerie-queen.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/maxescu/status/2125709346759929957",
+    "original_prompt_post_url": "https://x.com/maxescu/status/2125709351713190191",
+    "author": "maxescu",
+    "duration_seconds": 30.209,
+    "aspect_ratio": "4:3",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#wooden-faerie-queen"
+  },
+  {
+    "id": "sunken-stone-town",
+    "title": "Sunken Stone Town",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/sunken-stone-town/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/sunken-stone-town.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/sunken-stone-town.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/akakuma0219/status/2125953898360029477",
+    "original_prompt_post_url": "https://x.com/akakuma0219/status/2125953967322812908",
+    "author": "akakuma0219",
+    "duration_seconds": 30.232,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#sunken-stone-town"
+  },
+  {
+    "id": "forest-cup-noodle",
+    "title": "Forest Cup Noodle",
+    "category": "Food & Culinary",
+    "prompt_file": "prompts/forest-cup-noodle/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/forest-cup-noodle.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/forest-cup-noodle.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/studio_oneroom/status/2125917531743695064",
+    "original_prompt_post_url": "https://x.com/studio_oneroom/status/2125917531743695064",
+    "author": "studio_oneroom",
+    "duration_seconds": 17.065,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#forest-cup-noodle"
+  },
+  {
+    "id": "market-alley",
+    "title": "Market Alley",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/market-alley/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/market-alley.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/market-alley.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/studio_oneroom/status/2125812181040242977",
+    "original_prompt_post_url": "https://x.com/studio_oneroom/status/2125812181040242977",
+    "author": "studio_oneroom",
+    "duration_seconds": 15.145,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#market-alley"
+  },
+  {
+    "id": "tokyo-rain-chase",
+    "title": "Tokyo Rain Chase",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/tokyo-rain-chase/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/tokyo-rain-chase.mp4?v=20261201",
+    "poster_url": "https://magivideo.me/collected-media/posters/tokyo-rain-chase.jpg?v=20261201",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/PixelAigc/status/2126111473214833082",
+    "original_prompt_post_url": "https://x.com/PixelAigc/status/2126169825525526963",
+    "author": "PixelAigc",
+    "duration_seconds": 20.24,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#tokyo-rain-chase"
+  },
+  {
+    "id": "culinary-master-chef",
+    "title": "Culinary Master Chef",
+    "category": "Food & Culinary",
+    "prompt_file": "prompts/culinary-master-chef/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/culinary-master-chef.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/culinary-master-chef.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/ChillaiKalan__/status/2125853960187888050",
+    "original_prompt_post_url": "https://x.com/ChillaiKalan__/status/2125853960187888050",
+    "author": "ChillaiKalan__",
+    "duration_seconds": 15.133,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#culinary-master-chef"
+  },
+  {
+    "id": "superhero-armor-reveal",
+    "title": "Superhero Armor Reveal",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/superhero-armor-reveal/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/superhero-armor-reveal.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/superhero-armor-reveal.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/Gwsubsa/status/2125923182934639071",
+    "original_prompt_post_url": "https://x.com/Gwsubsa/status/2125923182934639071",
+    "author": "Gwsubsa",
+    "duration_seconds": 15.139,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#superhero-armor-reveal"
+  },
+  {
+    "id": "calico-cat-fight",
+    "title": "Calico Cat Fight",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/calico-cat-fight/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/calico-cat-fight.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/calico-cat-fight.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/PixelAigc/status/2126690918132850895",
+    "original_prompt_post_url": "https://x.com/PixelAigc/status/2126690918132850895",
+    "author": "PixelAigc",
+    "duration_seconds": 12.24,
+    "aspect_ratio": "9:16",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#calico-cat-fight"
+  },
+  {
+    "id": "desktop-wallpaper-girl",
+    "title": "Desktop Wallpaper Girl",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/desktop-wallpaper-girl/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/desktop-wallpaper-girl.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/desktop-wallpaper-girl.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/zhouluobo/status/2126886188158271932",
+    "original_prompt_post_url": "https://x.com/zhouluobo/status/2126886191899279580",
+    "author": "zhouluobo",
+    "duration_seconds": 15.12,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#desktop-wallpaper-girl"
+  },
+  {
+    "id": "coastal-highway-crash",
+    "title": "Coastal Highway Crash",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/coastal-highway-crash/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/coastal-highway-crash.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/coastal-highway-crash.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/manualdeia/status/2126318219728154717",
+    "original_prompt_post_url": "https://x.com/manualdeia/status/2126318219728154717",
+    "author": "manualdeia",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#coastal-highway-crash"
+  },
+  {
+    "id": "zero-percent-turbo-start",
+    "title": "Zero-Percent Turbo Start",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/zero-percent-turbo-start/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/zero-percent-turbo-start.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/zero-percent-turbo-start.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/su_nagomi/status/2126812365740277794",
+    "original_prompt_post_url": "https://x.com/su_nagomi/status/2126812370760851657",
+    "author": "su_nagomi",
+    "duration_seconds": 15,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#zero-percent-turbo-start"
+  },
+  {
+    "id": "arcane-inspired-short",
+    "title": "Arcane-Inspired Short",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/arcane-inspired-short/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/arcane-inspired-short.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/arcane-inspired-short.jpg",
+    "reference_image_urls": [
+      "https://magivideo.me/collected-media/references/arcane-inspired-short-image1.jpg",
+      "https://magivideo.me/collected-media/references/arcane-inspired-short-image2.jpg",
+      "https://magivideo.me/collected-media/references/arcane-inspired-short-image3.jpg"
+    ],
+    "original_video_post_url": "https://x.com/sloosh_ai/status/2126334668060680232",
+    "original_prompt_post_url": "https://x.com/sloosh_ai/status/2126334675333546491",
+    "author": "sloosh_ai",
+    "duration_seconds": 22.16,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#arcane-inspired-short"
+  },
+  {
+    "id": "desert-pickup-commercial",
+    "title": "Desert Pickup Commercial",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/desert-pickup-commercial/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/desert-pickup-commercial.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/desert-pickup-commercial.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/shikoba_86/status/2126727124916584781",
+    "original_prompt_post_url": "https://x.com/shikoba_86/status/2126727124916584781",
+    "author": "shikoba_86",
+    "duration_seconds": 15,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#desert-pickup-commercial"
+  },
+  {
+    "id": "school-hallway-zombie",
+    "title": "School Hallway Zombie Escape",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/school-hallway-zombie/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/school-hallway-zombie.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/school-hallway-zombie.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/chandrapie/status/2126313457301811529",
+    "original_prompt_post_url": "https://x.com/chandrapie/status/2126314962343833949",
+    "author": "chandrapie",
+    "duration_seconds": 11.833,
+    "aspect_ratio": "1080x596",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#school-hallway-zombie"
+  },
+  {
+    "id": "seoul-last-escape",
+    "title": "The Last Escape: Seoul",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/seoul-last-escape/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/seoul-last-escape.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/seoul-last-escape.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/chandrapie/status/2126752368381558951",
+    "original_prompt_post_url": "https://x.com/chandrapie/status/2126752375281164494",
+    "author": "chandrapie",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#seoul-last-escape"
+  },
+  {
+    "id": "hillside-bmx-run",
+    "title": "Hillside BMX Run",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/hillside-bmx-run/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/hillside-bmx-run.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/hillside-bmx-run.jpg",
+    "reference_image_urls": [
+      "https://magivideo.me/collected-media/references/hillside-bmx-run-image1.jpg"
+    ],
+    "original_video_post_url": "https://x.com/JADM823/status/2126748539481116691",
+    "original_prompt_post_url": "https://x.com/JADM823/status/2126748546766663765",
+    "author": "JADM823",
+    "duration_seconds": 30.162,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#hillside-bmx-run"
+  },
+  {
+    "id": "unicorn-first-friend",
+    "title": "The Unicorn's First Friend",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/unicorn-first-friend/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/unicorn-first-friend.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/unicorn-first-friend.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/chandrapie/status/2126680897701454215",
+    "original_prompt_post_url": "https://x.com/chandrapie/status/2126680897701454215",
+    "author": "chandrapie",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#unicorn-first-friend"
+  },
+  {
+    "id": "paris-milan-tokyo",
+    "title": "Paris–Milan–Tokyo Fashion Run",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/paris-milan-tokyo/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/paris-milan-tokyo.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/paris-milan-tokyo.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/ai_lifehack55/status/2126618555668140215",
+    "original_prompt_post_url": "https://x.com/ai_lifehack55/status/2126618560793546759",
+    "author": "ai_lifehack55",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "1:1",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#paris-milan-tokyo"
+  },
+  {
+    "id": "astronaut-visor-reveal",
+    "title": "Astronaut Visor Reveal",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/astronaut-visor-reveal/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/astronaut-visor-reveal.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/astronaut-visor-reveal.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/suzuaiworks/status/2127233169439281263",
+    "original_prompt_post_url": "https://x.com/suzuaiworks/status/2127233254482919577",
+    "author": "suzuaiworks",
+    "duration_seconds": 4.24,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#astronaut-visor-reveal"
+  },
+  {
+    "id": "subway-monster-reversal",
+    "title": "Subway Monster Reversal",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/subway-monster-reversal/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/subway-monster-reversal.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/subway-monster-reversal.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/Adam38363368936/status/2127203113585303627",
+    "original_prompt_post_url": "https://x.com/Adam38363368936/status/2127203386210840857",
+    "author": "Adam38363368936",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#subway-monster-reversal"
+  },
+  {
+    "id": "robot-boxing",
+    "title": "Robot Boxing",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/robot-boxing/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/robot-boxing.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/robot-boxing.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/antonyaigc/status/2127139196637000136",
+    "original_prompt_post_url": "https://x.com/antonyaigc/status/2127139196637000136",
+    "author": "antonyaigc",
+    "duration_seconds": 17.647,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#robot-boxing"
+  },
+  {
+    "id": "ray-ray-snow-day",
+    "title": "Ray Ray & Dodu Snow Day",
+    "category": "Miniature & Creative",
+    "prompt_file": "prompts/ray-ray-snow-day/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/ray-ray-snow-day.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/ray-ray-snow-day.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/samiphere/status/2127417774595268941",
+    "original_prompt_post_url": "https://x.com/samiphere/status/2127417774595268941",
+    "author": "samiphere",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#ray-ray-snow-day"
+  },
+  {
+    "id": "victorian-christmas-eve",
+    "title": "Victorian Christmas Eve POV",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/victorian-christmas-eve/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/victorian-christmas-eve.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/victorian-christmas-eve.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/Nick_mmmAI/status/2127126900355293647",
+    "original_prompt_post_url": "https://x.com/Nick_mmmAI/status/2127127003253870846",
+    "author": "Nick_mmmAI",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "9:16",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#victorian-christmas-eve"
+  },
+  {
+    "id": "wizard-hat-chicken",
+    "title": "Wizard Hat Chicken",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/wizard-hat-chicken/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/wizard-hat-chicken.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/wizard-hat-chicken.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/LudovicCreator/status/2127115550522237352",
+    "original_prompt_post_url": "https://x.com/LudovicCreator/status/2127115573146374465",
+    "author": "LudovicCreator",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#wizard-hat-chicken"
+  },
+  {
+    "id": "sucker-punch-shinobi",
+    "title": "Shinobi vs Giant Samurai",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/sucker-punch-shinobi/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/sucker-punch-shinobi.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/sucker-punch-shinobi.jpg",
+    "reference_image_urls": [
+      "https://magivideo.me/collected-media/references/sucker-punch-shinobi-image1.jpg"
+    ],
+    "original_video_post_url": "https://x.com/neuralshockwave/status/2127076672780562718",
+    "original_prompt_post_url": "https://x.com/neuralshockwave/status/2127076675955327176",
+    "author": "neuralshockwave",
+    "duration_seconds": 29.257,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#sucker-punch-shinobi"
+  },
+  {
+    "id": "ootd-fashion-vlog",
+    "title": "Real-model OOTD Fashion Vlog",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/ootd-fashion-vlog/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/ootd-fashion-vlog.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/ootd-fashion-vlog.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/johnAGI168/status/2126534486795960588",
+    "original_prompt_post_url": "https://x.com/johnAGI168/status/2126534597664031126",
+    "author": "johnAGI168",
+    "duration_seconds": 18,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#ootd-fashion-vlog"
+  },
+  {
+    "id": "goose-stole-the-crown",
+    "title": "A Goose Stole the King's Crown",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/goose-stole-the-crown/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/goose-stole-the-crown.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/goose-stole-the-crown.jpg",
+    "reference_image_urls": [
+      "https://magivideo.me/collected-media/references/goose-stole-the-crown-image1.jpg",
+      "https://magivideo.me/collected-media/references/goose-stole-the-crown-image2.jpg",
+      "https://magivideo.me/collected-media/references/goose-stole-the-crown-image3.jpg"
+    ],
+    "original_video_post_url": "https://x.com/MaAyyoub/status/2127074471181742329",
+    "original_prompt_post_url": "https://x.com/MaAyyoub/status/2127074476336525768",
+    "author": "MaAyyoub",
+    "duration_seconds": 32.8,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#goose-stole-the-crown"
+  },
+  {
+    "id": "paper-collage-japan",
+    "title": "Paper-collage Japan Travel Intro",
+    "category": "Miniature & Creative",
+    "prompt_file": "prompts/paper-collage-japan/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/paper-collage-japan.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/paper-collage-japan.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/aimismatch/status/2127209779185520828",
+    "original_prompt_post_url": "https://x.com/aimismatch/status/2127211722008101083",
+    "author": "aimismatch",
+    "duration_seconds": 31.566,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#paper-collage-japan"
+  },
+  {
+    "id": "summer-festival-night",
+    "title": "Summer Festival Night",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/summer-festival-night/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/summer-festival-night.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/summer-festival-night.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/LudovicCreator/status/2128202625241792964",
+    "original_prompt_post_url": "https://x.com/LudovicCreator/status/2128202648348160495",
+    "author": "LudovicCreator",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#summer-festival-night"
+  },
+  {
+    "id": "girlfriend-doorway-welcome",
+    "title": "Girlfriend at the Door",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/girlfriend-doorway-welcome/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/girlfriend-doorway-welcome.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/girlfriend-doorway-welcome.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/nicebabycat/status/2128405984808935862",
+    "original_prompt_post_url": "https://x.com/nicebabycat/status/2128405984808935862",
+    "author": "nicebabycat",
+    "duration_seconds": 7.221,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#girlfriend-doorway-welcome"
+  },
+  {
+    "id": "night-homecoming-pov",
+    "title": "Night Homecoming Couple POV",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/night-homecoming-pov/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/night-homecoming-pov.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/night-homecoming-pov.jpg",
+    "reference_image_urls": [
+      "https://magivideo.me/collected-media/references/night-homecoming-pov-image2.jpg"
+    ],
+    "original_video_post_url": "https://x.com/lishaoyao/status/2128513629372961080",
+    "original_prompt_post_url": "https://x.com/lishaoyao/status/2128513785023598706",
+    "author": "lishaoyao",
+    "duration_seconds": 15.12,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#night-homecoming-pov"
+  },
+  {
+    "id": "missed-last-train",
+    "title": "Missed the Last Train",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/missed-last-train/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/missed-last-train.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/missed-last-train.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/LudovicCreator/status/2128927343750025564",
+    "original_prompt_post_url": "https://x.com/LudovicCreator/status/2128927366495830165",
+    "author": "LudovicCreator",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "9:16",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#missed-last-train"
+  },
+  {
+    "id": "megalodon-deep-sea",
+    "title": "Megalodon Deep-Sea Pass",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/megalodon-deep-sea/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/megalodon-deep-sea.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/megalodon-deep-sea.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/JasonHeatony7/status/2129119293723779443",
+    "original_prompt_post_url": "https://x.com/JasonHeatony7/status/2129119293723779443",
+    "author": "JasonHeatony7",
+    "duration_seconds": 10,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#megalodon-deep-sea"
+  },
+  {
+    "id": "girl-who-freed-a-star",
+    "title": "The Girl Who Freed a Star",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/girl-who-freed-a-star/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/girl-who-freed-a-star.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/girl-who-freed-a-star.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/art_muse/status/2129619205410767063",
+    "original_prompt_post_url": "https://x.com/art_muse/status/2129619295273415085",
+    "author": "art_muse",
+    "duration_seconds": 30.2,
+    "aspect_ratio": "3:4",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#girl-who-freed-a-star"
+  },
+  {
+    "id": "even-the-dead-fear-spiders",
+    "title": "Even the Dead Fear Spiders",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/even-the-dead-fear-spiders/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/even-the-dead-fear-spiders.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/even-the-dead-fear-spiders.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/anditiarizki/status/2129523749208621212",
+    "original_prompt_post_url": "https://x.com/anditiarizki/status/2129523749208621212",
+    "author": "anditiarizki",
+    "duration_seconds": 30.2,
+    "aspect_ratio": "9:16",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#even-the-dead-fear-spiders"
+  },
+  {
+    "id": "felt-silk-road",
+    "title": "Felt Silk Road",
+    "category": "Miniature & Creative",
+    "prompt_file": "prompts/felt-silk-road/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/felt-silk-road.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/felt-silk-road.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/doctorwasif/status/2129471769249743234",
+    "original_prompt_post_url": "https://x.com/doctorwasif/status/2129471769249743234",
+    "author": "doctorwasif",
+    "duration_seconds": 29.3,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#felt-silk-road"
+  },
+  {
+    "id": "sofa-panties-misunderstanding",
+    "title": "Sofa Panties Misunderstanding",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/sofa-panties-misunderstanding/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/sofa-panties-misunderstanding.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/sofa-panties-misunderstanding.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/TrixiHQ/status/2130215285621719140",
+    "original_prompt_post_url": "https://x.com/TrixiHQ/status/2130215285621719140",
+    "author": "TrixiHQ",
+    "duration_seconds": 15.1,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#sofa-panties-misunderstanding"
+  },
+  {
+    "id": "trick-that-took-70-years",
+    "title": "The Trick That Took 70 Years",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/trick-that-took-70-years/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/trick-that-took-70-years.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/trick-that-took-70-years.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/NexlowX/status/2130600290554380560",
+    "original_prompt_post_url": "https://x.com/NexlowX/status/2130600290554380560",
+    "author": "NexlowX",
+    "duration_seconds": 15.1,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#trick-that-took-70-years"
+  },
+  {
+    "id": "dining-table-dance",
+    "title": "Dining-Table Dance",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/dining-table-dance/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/dining-table-dance.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/dining-table-dance.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/msjiaozhu/status/2130242307811361211",
+    "original_prompt_post_url": "https://x.com/msjiaozhu/status/2130242310889976299",
+    "author": "msjiaozhu",
+    "duration_seconds": 25.1,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#dining-table-dance"
+  },
+  {
+    "id": "rooftop-selfie-duel",
+    "title": "Rooftop Selfie Duel",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/rooftop-selfie-duel/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/rooftop-selfie-duel.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/rooftop-selfie-duel.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/ai_lifehack55/status/2130959051001577537",
+    "original_prompt_post_url": "https://x.com/ai_lifehack55/status/2130959051001577537",
+    "author": "ai_lifehack55",
+    "duration_seconds": 30.2,
+    "aspect_ratio": "1:1",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#rooftop-selfie-duel"
+  },
+  {
+    "id": "missed-the-bus",
+    "title": "Missed the Bus, Not the Class",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/missed-the-bus/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/missed-the-bus.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/missed-the-bus.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/anditiarizki/status/2130973300994211891",
+    "original_prompt_post_url": "https://x.com/anditiarizki/status/2130973300994211891",
+    "author": "anditiarizki",
+    "duration_seconds": 20.2,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#missed-the-bus"
+  },
+  {
+    "id": "kabukicho-group-walk",
+    "title": "Kabukicho Night Group Walk",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/kabukicho-group-walk/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/kabukicho-group-walk.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/kabukicho-group-walk.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/K01357405/status/2130980875643064585",
+    "original_prompt_post_url": "https://x.com/K01357405/status/2130982527196373262",
+    "author": "K01357405",
+    "duration_seconds": 30.2,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#kabukicho-group-walk"
+  },
+  {
+    "id": "santa-maria-princess",
+    "title": "Santa Maria Princess",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/santa-maria-princess/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/santa-maria-princess.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/santa-maria-princess.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/ESTEBUENOSTUDIO/status/2131323244288344553",
+    "original_prompt_post_url": "https://x.com/ESTEBUENOSTUDIO/status/2131323244288344553",
+    "author": "ESTEBUENOSTUDIO",
+    "duration_seconds": 15.1,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#santa-maria-princess"
+  },
+  {
+    "id": "time-keeper-toki",
+    "title": "Time Keeper TOKI",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/time-keeper-toki/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/time-keeper-toki.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/time-keeper-toki.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/ai_lifehack55/status/2131595448129642691",
+    "original_prompt_post_url": "https://x.com/ai_lifehack55/status/2131595448129642691",
+    "author": "ai_lifehack55",
+    "duration_seconds": 30.2,
+    "aspect_ratio": "1:1",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#time-keeper-toki"
+  },
+  {
+    "id": "doorway-shoulder-dance",
+    "title": "Doorway Shoulder Dance",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/doorway-shoulder-dance/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/doorway-shoulder-dance.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/doorway-shoulder-dance.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/msjiaozhu/status/2131602083036221675",
+    "original_prompt_post_url": "https://x.com/msjiaozhu/status/2131602086265823556",
+    "author": "msjiaozhu",
+    "duration_seconds": 12.2,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#doorway-shoulder-dance"
+  },
+  {
+    "id": "mobile-city-sprint",
+    "title": "Mobile City Sprint",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/mobile-city-sprint/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/mobile-city-sprint.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/mobile-city-sprint.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/AllaAisling/status/2131804273105424463",
+    "original_prompt_post_url": "https://x.com/AllaAisling/status/2131804273105424463",
+    "author": "AllaAisling",
+    "duration_seconds": 15.1,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#mobile-city-sprint"
+  },
+  {
+    "id": "christmas-gifts-we-deserved",
+    "title": "Christmas Gifts We Deserved",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/christmas-gifts-we-deserved/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/christmas-gifts-we-deserved.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/christmas-gifts-we-deserved.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/LHaviuk/status/2131938715937448042",
+    "original_prompt_post_url": "https://x.com/LHaviuk/status/2131938715937448042",
+    "author": "LHaviuk",
+    "duration_seconds": 27.5,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#christmas-gifts-we-deserved"
+  },
+  {
+    "id": "school-memories",
+    "title": "School Memories",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/school-memories/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/school-memories.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/school-memories.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/abs_crea8or/status/2132037819334021474",
+    "original_prompt_post_url": "https://x.com/abs_crea8or/status/2132037819334021474",
+    "author": "abs_crea8or",
+    "duration_seconds": 30.2,
+    "aspect_ratio": "9:16",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#school-memories"
+  },
+  {
+    "id": "grocery-robbery-romance",
+    "title": "Grocery Store Robbery Romance",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/grocery-robbery-romance/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/grocery-robbery-romance.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/grocery-robbery-romance.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/Rosey_watson/status/2132113303103066577",
+    "original_prompt_post_url": "https://x.com/Rosey_watson/status/2132113303103066577",
+    "author": "Rosey_watson",
+    "duration_seconds": 27.8,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#grocery-robbery-romance"
+  },
+  {
+    "id": "orchestra-of-extinct-creatures",
+    "title": "The Orchestra of Extinct Creatures",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/orchestra-of-extinct-creatures/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/orchestra-of-extinct-creatures.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/orchestra-of-extinct-creatures.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/DeCat2025/status/2132322437618405427",
+    "original_prompt_post_url": "https://x.com/DeCat2025/status/2132322437618405427",
+    "author": "DeCat2025",
+    "duration_seconds": 15.1,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#orchestra-of-extinct-creatures"
+  },
+  {
+    "index": 67,
+    "id": "time-to-fight-ink-god",
+    "title": "Time to Fight: Nobody's Getting Out of Here",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/time-to-fight-ink-god/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/time-to-fight-ink-god.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/time-to-fight-ink-god.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/iamzvai/status/2133744059114045727",
+    "original_prompt_post_url": "https://x.com/iamzvai/status/2133744059114045727",
+    "author": "iamzvai",
+    "duration_seconds": 16.2,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#time-to-fight-ink-god"
+  },
+  {
+    "index": 68,
+    "id": "molten-saw-chakrams",
+    "title": "Molten Saw-Chakrams vs. Abyssal Spiral Spear",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/molten-saw-chakrams/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/molten-saw-chakrams.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/molten-saw-chakrams.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/iamzvai/status/2133766714542145720",
+    "original_prompt_post_url": "https://x.com/iamzvai/status/2133766714542145720",
+    "author": "iamzvai",
+    "duration_seconds": 22.9,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#molten-saw-chakrams"
+  }
+]
 ```
 
 </details>
@@ -18491,7 +24904,7 @@ Rich layered backgrounds, natural parallax, consistent character design, convinc
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/neon-night-run-edm/preview.jpg" alt="Neon Night Run Music Video (128 BPM EDM)" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/53df4174-2cc7-4d5f-9862-5dfce6bacb32.mp4) · 语言：en
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/53df4174-2cc7-4d5f-9862-5dfce6bacb32.mp4) · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18525,7 +24938,7 @@ Generate with full audio: a loud continuous EDM music soundtrack must play from 
 
 <img src="https://raw.githubusercontent.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/main/assets/examples/cms-1e3de6a6/preview.jpg" alt="隔离区巨兽失控（三模型对照）" width="360" />
 
-来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/22015349-a265-49aa-b4aa-42e7ee61533a.mp4) · 语言：zh-CN
+来源：[RaphaelAI-OpenLab/awesome-magi-2-prompts](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts/blob/main/content/prompts.json) · [原帖](https://awesome.raphael.app/materials/22015349-a265-49aa-b4aa-42e7ee61533a.mp4) · 语言：zh-CN · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18542,7 +24955,7 @@ Generate with full audio: a loud continuous EDM music soundtrack must play from 
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/poster-2578547704f3fec2.jpg" alt="An ASICS running shoe in a creator's hands" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Sheldon056 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Sheldon056 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18610,7 +25023,7 @@ Finished ad direction: A genuine creator-style product recommendation with a str
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/inside-a-chibi-coca-cola-factory/poster-dff28037703b26df.jpg" alt="Inside a chibi Coca-Cola factory" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithSynthia · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@AIwithSynthia · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18653,7 +25066,7 @@ The camera slowly pulls backward and rises above the factory floor, revealing th
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/poster-d3b735d4a0fdc8ef.jpg" alt="A late-night conversation at home" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@prjcthrzn_ · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@prjcthrzn_ · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18706,7 +25119,7 @@ Cinematic, grounded, intimate drama. Ultra-sharp detail, natural realistic skin 
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/poster-7d0f0c3f1122cb76.jpg" alt="Two coffees and a folded boarding pass" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@johnAGI168 · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18807,45 +25220,208 @@ SOUND: Keep hallway tone across the cut. End dialogue by 00:10; hold room tone t
 
 </details>
 
-## action (1)
+## Food & Culinary (1)
 
-### Storm of the Black Tide
+### Forest Cup Noodle
 
-<img src="https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/poster-39e124670f13f0df.jpg" alt="Storm of the Black Tide" width="360" />
+<img src="https://magivideo.me/collected-media/posters/forest-cup-noodle.jpg" alt="Forest Cup Noodle" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@Hope_Ai01 · 语言：en
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/forest-cup-noodle/prompt.txt) · [原帖](https://x.com/studio_oneroom/status/2125917531743695064) · 作者：studio_oneroom
 
 <details>
 <summary>展开提示词</summary>
 
 ```text
-GENRE: Cinematic sea adventure action
-DURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look
+Created with MAGI-2 at Higgsfield
 
-STYLE: Shot like a real Hollywood sea adventure film. Natural real-time motion at normal speed, NO slow motion, NO time-lapse. Dynamic handheld camera, sweeping drone shots, low-angle deck shots, shallow depth of field, realistic skin texture, heavy rain, dark storm clouds, lightning flashes, cold blue and grey color grade with warm lantern highlights, subtle film grain, realistic water spray and motion blur.
+私はコピペで動くプロンプトを沢山作ってきたので、新しいツールの検証は過去に作ったプロンプトで検証することが多いです。
+これらのプロンプトは最低でも10回以上生成しているので、ちゃんと動いているかどうかの見極めが出来ます。
 
-CHARACTERS (keep identical in every shot):
-- Captain Elena: 35-year-old woman, long dark brown hair tied back and wet from rain, dark red long coat, black tricorn hat, leather belt, determined expression.
-- Jack: 40-year-old man, short grey beard, brown vest, white shirt with rolled sleeves, first mate, strong and focused.
-(Generic fictional crew, no real movie characters.)
+このカップ麺のプロンプトも懐かしいですね。
+例えば、割り箸を割くところが変ですけど、これは元からこうなりがちでした。
+だから MAGI-2 が悪いと言うより元のプロンプトからそんな出来でした。
 
-SHIP: A large wooden 18th-century pirate sailing ship named "Black Tide" with dark sails and a carved figurehead.
+このような感じでかなり MAGI-2 で生成しながら検証をしてみました。
 
-SETTING: Open ocean at night in a violent storm, huge waves, lightning in the sky, rocky sea cliffs ahead.
+私の結論は『これはマジで使える！』です。
+正直、1080pでこのコストは激安です。
 
-SHOT 1 (0-6s): Wide drone shot of the Black Tide being tossed on huge waves, sails flapping, lightning cracking across the sky. Cut to deck level: crew members run across the wet deck pulling ropes. Elena stands at the helm holding the wheel with both hands.
+欲を言えば720pとかでもっと安くして欲しいのとフレームレートが25fpsというところですかね。（24fpsが良かった）
 
-SHOT 2 (6-13s): Close-up of Elena's face, rain streaming down. She shouts: "Hold the sails, Jack!" Jack grabs a rope and hauls it with all his strength, boots sliding on the wet deck. A massive wave crashes over the bow and water floods the deck.
+-------- プロンプト（コピペで使えます） --------
 
-SHOT 3 (13-20s): The main mast creaks. A thick rope snaps and whips across the deck. Jack ducks, then jumps and catches a loose rope, tying it fast around a post. Elena turns the wheel hard. Camera follows from behind as the ship tilts sharply.
+添付の画像の人物がカップラーメンを作る動画 ファーストフレームに添付の画像を使わない
 
-SHOT 4 (20-26s): Wide shot: giant rocky cliffs appear through the storm, with a narrow gap between them. Elena says: "Hold on!" The ship surges forward and squeezes through the gap, wood scraping rock, spray flying in all directions.
+セリフは全て日本語、環境音あり。
 
-SHOT 5 (26-30s): The ship exits into calmer water. Clouds break and a beam of golden sunrise light hits the sails. Close-up of Elena exhaling, a small smile on her face, Jack beside her nodding. Cut to black. White text on screen: "STORM OF THE BLACK TIDE".
+# スタイル 日本のフルカラーアニメ、映画のような重厚なカラーグレーディング
 
-AUDIO: Thunder, roaring waves, howling wind, creaking wood, flapping sails, rope snapping, crew shouting, powerful orchestral action score. English dialogue with natural voice, no music lyrics.
+# 制約 すべてのカットで画角やアングルを変えて単調にしない。
 
-AVOID: Slow motion, blood, gore, guns, cannons firing, skeletons, ghosts, monsters, cartoon look, slideshow effect, static images, real movie characters, face or outfit changes between shots, ship changing shape or color between shots.
+# 情景 場所：深い針葉樹の森の中。日中。木漏れ日が地面に斑に差し込む。 太い切り株の上に腰を下ろしている。 足元に小型ガスバーナーと金属製マグカップ。 カップ麺は赤いカップに白い文字で「NIPPON」のロゴ。
+
+# シーン ひとり森の中でNIPPONのカップ麺を作って食べるまでの一連の所作。 細かい手元の動きをテンポよく見せる。
+
+cut1: マクロショット、真横から。 地面にNIPPONカップだけが置かれている。 木漏れ日が斑にカップを照らす。 環境音：風、鳥の声。
+
+cut2: エクストリームクローズアップ。 親指の爪がカップの蓋の端に引っかかり、ペリペリと剥がし始める。 環境音：蓋を剥がす音。
+
+cut3: マクロショット。 手が小型ガスバーナーを地面に展開する。 環境音：金属の展開音。
+
+cut4: エクストリームクローズアップ。 親指がライターを擦る。一度空振り。 環境音：シャッという空振り音。
+
+cut5: エクストリームクローズアップ。 二度目で青い炎が点く。 【スピードランプ：スロー→着火で加速】 環境音：着火音、炎のボッという音。
+
+cut6: エクストリームクローズアップ。 青い炎がゆっくりゆらめく。 環境音：炎の音。
+
+cut7: マクロショット。 金属マグカップをバーナーの上に乗せる。 環境音：金属が置かれる音。
+
+cut8: エクストリームクローズアップ、真上から俯瞰。 水面に最初の気泡が現れ、ゆっくりと沸騰が始まる。 環境音：水が沸騰していく音。
+
+cut9: エクストリームクローズアップ。 指先がマグカップの縁に一瞬触れ、熱さで素早く引っ込む。 環境音：指が触れる微かな音。
+
+cut10: ワイドショット。 木漏れ日が地面をゆっくり動いている。誰もいない静かな森。 環境音：風が木の葉を揺らす音、鳥の声。長い間。
+
+cut11: マクロショット、斜め横から。 両手がマグカップからNIPPONカップへ湯をゆっくり注ぐ。 白い湯気が木漏れ日をキラキラと照らしながら立ち上る。 環境音：注ぐ音、湯気が立つ音。
+
+cut12: マクロショット。 手が蓋を折り曲げて閉じ、マグカップを蓋の上に重りとして置く。 環境音：蓋を折る音。
+
+cut13: マクロショット。 湯気がNIPPONカップの隙間から立ち上り、風でふわっと消える。 環境音：風。静寂。
+
+cut14: マクロショット。 両手が割り箸を袋から取り出し、パキッと割る。 環境音：パキッという音。
+
+cut15: マクロショット、真上から俯瞰。 手がNIPPONカップの蓋を開け、箸でかき混ぜる。 湯気が一気に広がる。 環境音：箸がカップに当たる音、湯気の音。
+
+cut16: マクロショット、斜め横から。 横顔。箸でラーメンを一口すする。 環境音：すする音。
+
+cut17: バストショット、斜め横から。 ふうっと息を吐いて遠くの木立をぼんやり見る。 目が細くなる。カメラがゆっくり横顔に寄っていく。 環境音：息を吐く音、風。シーン終わりへ向けて環境音がゆっくりフェードアウト。
+```
+
+</details>
+
+## Miniature & Creative (1)
+
+### Ray Ray & Dodu Snow Day
+
+<img src="https://magivideo.me/collected-media/posters/ray-ray-snow-day.jpg" alt="Ray Ray & Dodu Snow Day" width="360" />
+
+来源：[zty5678/awesome-magi-2-prompts](https://github.com/zty5678/awesome-magi-2-prompts/blob/main/prompts/ray-ray-snow-day/prompt.txt) · [原帖](https://x.com/samiphere/status/2127417774595268941) · 作者：samiphere
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+RAY RAY & DODU — SNOW DAY
+30 seconds · 16:9 · 25 shots · Sound on
+
+THE SETUP
+
+Plush Christmas slapstick with fast cuts and synced sound. Set it in a handcrafted bakery courtyard at winter dawn. Put amber bakery windows and a small wreath on the right, a snowy brick wall and wooden gate on the left, and two low snowbanks at opposite corners. Soft, diffuse winter daylight.
+
+CHARACTER REFERENCES
+
+Use @[Image 1](image_1) for Ray Ray and @[Image 2](image_2) for Dodu. Match their original colors, eye shapes, proportions and plush texture across the cuts.
+
+Ray Ray is comically earnest. Dodu is happily improvising. Keep Ray Ray on the left and Dodu on the right in the wide shots.
+
+CUT PACE
+
+Give the opening reveal, giant snowball lift and reaction holds more room. Keep throws, dodges and whip pans fast and at natural speed.
+
+Use quick wind-ups, decisive releases and abrupt stops. Cut on throws or landings. Keep faces sharp on the brief reaction holds. Use whip pans to follow visible action and stop the camera on the payoff.
+
+Make each snowball travel from mitten to landing with a readable arc. Let the scarf and hat leaves lag and settle after jumps.
+
+THE STAREDOWN
+
+01 · 0.0–2.5s
+Snow-level lateral glide. Ray Ray squeezes a snowball. Slide past his fort to reveal Dodu across the yard.
+
+02 · 2.5–3.5s
+Ray Ray close-up. He plants his feet and gives a ridiculously serious stare.
+
+03 · 3.5–4.6s
+Reverse close-up. Dodu answers with a tiny cheeky grin. Hold it for a beat.
+
+THE FIRST VOLLEY
+
+04 · 4.6–6.6s
+Diagonal wide. Ray Ray winds up and flicks. Snap-pan with the throw. Dodu drops flat, then springs back up.
+
+05 · 6.6–7.3s
+Over Dodu’s shoulder. His return toss leaves his mitten with a sharp fwip.
+
+06 · 7.3–8.3s
+Ray Ray reaction. He overducks, trips against the edge of his fort and tips forward.
+
+07 · 8.3–9.2s
+Wide reset. Ray Ray lands belly-first with a soft whump. In the background, Dodu flicks a second small snowball as Ray Ray lifts his head.
+
+08 · 9.2–10.5s
+Medium close. The second snowball drops onto Ray Ray’s hood, bounces once and breaks into powder.
+
+09 · 10.5–11.3s
+Dodu close-up. One delighted hop, with his hat leaves flicking upward.
+
+THE GIANT SNOWBALL
+
+10 · 11.3–13.0s
+Low side track. Ray Ray scoops up one oversized snowball. His boots skid under its weight.
+
+11 · 13.0–14.1s
+Low insert. He heaves the giant ball overhead. Tiny effort grunt.
+
+12 · 14.1–14.8s
+Tight Dodu reaction. Mouth pops into a small O. Brief quiet before the dodge.
+
+13 · 14.8–17.3s
+Wide side follow. Ray Ray waddles in fast, uneven steps. Dodu springs sideways. The big ball drops into the space Dodu just left with a deep poof. Ray Ray’s boots skid and he slips into a nearby drift.
+
+THE SCRAMBLE
+
+14 · 17.3–18.5s
+High angle. Dodu scampers around his snowbank. Fast little snow crunches.
+
+15 · 18.5–20.2s
+Ground-level two-shot. Ray Ray scrambles up and flicks a small ball. Dodu leans way back so it sails past.
+
+16 · 20.2–21.3s
+Wider reset. Dodu plants and hops back into position. Ray Ray shakes loose snow off his scarf.
+
+17 · 21.3–22.2s
+Close on Ray Ray’s mitten. He snaps another small throw, lunging too far into his follow-through.
+
+18 · 22.2–23.8s
+Whip-pan with the ball. Dodu ducks. Pan back as Ray Ray oversteps and slides toward his own fort.
+
+19 · 23.8–24.5s
+Low reaction. Ray Ray’s boots pop up on the tumble. His scarf flaps once.
+
+THE LAST TOSS
+
+20 · 24.5–25.4s
+Dodu close-up. He lobs a small ball over the fort with a quick wrist flick.
+
+21 · 25.4–26.1s
+High wide. Follow its arc over the fort. It lands short, puffing snow at Ray Ray’s feet.
+
+22 · 26.1–26.8s
+Tight Ray Ray. He peeks over the bank, thinking it’s over.
+
+23 · 26.8–27.3s
+Wide. Dodu springs up and releases one last small snowball.
+
+24 · 27.3–28.1s
+Tight on the fort. The ball bursts on the rim. A soft cloud dusts Ray Ray’s hood.
+
+25 · 28.1–30.0s
+Dodu foreground. One quick victory bounce, then hold his grin. Ray Ray peeks out behind him. A tiny giggle and a soft landing crunch.
+
+SOUND ON
+
+Quiet winter courtyard ambience, boot crunch, scarf swish, fast snowball whooshes and soft contact sounds synced to visible movement. Make the big snowball land lower and fuller than the small ones. Keep the pause before the dodge audible.
+
+No spoken lines, music, narration, text or logos.
 ```
 
 </details>
@@ -18900,7 +25476,7 @@ Counts, repetitions, cuts, identity and state locks, and necessary exclusions.
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/poster-5e72e4df4d539c4a.jpg" alt="Thanksgiving dinner on the runway" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@airina_xyz · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -18927,7 +25503,7 @@ Maintain exact garment construction and consistent character identities. Realist
 
 <img src="https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/poster-1bef96a736434c9d.jpg" alt="A thirty-second open-world gameplay reel" width="360" />
 
-来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@mehvishs25 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2)
+来源：[BeatAPI/awesome-magi-2-prompts](https://github.com/BeatAPI/awesome-magi-2-prompts/blob/main/data/videos.json) · 作者：@mehvishs25 · 语言：en · 另见于：RaphaelAI-OpenLab/awesome-magi-2-prompts (raphael-magi2), freebeatfit/awesome-magi-2-prompts (freebeatfit-2), sandbase-lab/awesome-magi-2 (sandbase-magi2)
 
 <details>
 <summary>展开提示词</summary>

@@ -859,7 +859,7 @@ Image 1 is the lead guitarist and vocalist (keep his messy bangs, silver ring, a
 
 <img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-210-b91c8d7f9980.gif" alt="Fall, Acceleration and Impact Comparison" width="360" />
 
-来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/fall-acceleration-and-impact-comparison.md) · [原帖](https://x.com/vladimircherner/status/2129436996221169996) · 作者：@vladimircherner · 语言：en
+来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/fall-acceleration-and-impact-comparison.md) · [原帖](https://x.com/vladimircherner/status/2129436996221169996) · 作者：@vladimircherner · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -953,7 +953,7 @@ iPhone手持直出实拍质感，真实日常自然光，无电影调色与特�
 
 <img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-420-d27a1766168f.gif" alt="Three Reference Images Across Models" width="360" />
 
-来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/three-reference-images-across-models.md) · [原帖](https://x.com/ertanlabs/status/2128086965870338468) · 作者：@ertanlabs · 语言：en
+来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/three-reference-images-across-models.md) · [原帖](https://x.com/ertanlabs/status/2128086965870338468) · 作者：@ertanlabs · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1104,7 +1104,7 @@ iPhone相机拍摄：从侧面平稳跟拍身着大衣的女模特全身，移�
 
 <img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-355-bfb4e6d6086b.gif" alt="Two Dancers from a Blank Rig" width="360" />
 
-来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/two-dancers-from-a-blank-rig.md) · [原帖](https://x.com/lgwny0120/status/2128347077298233682) · 作者：@lgwny0120 · 语言：en
+来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/two-dancers-from-a-blank-rig.md) · [原帖](https://x.com/lgwny0120/status/2128347077298233682) · 作者：@lgwny0120 · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>
@@ -1122,7 +1122,7 @@ Two young East Asian women perform a synchronized duo dance, following the refer
 
 <img src="https://raw.githubusercontent.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/main/assets/gifs/case-639-367e5ea87135.gif" alt="A Timed Neo-Noir Action Sequence" width="360" />
 
-来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/a-timed-neo-noir-action-sequence.md) · [原帖](https://x.com/OxbfnoHome/status/2126935935355162832) · 作者：@OxbfnoHome · 语言：en
+来源：[cheercheung/awesome-magi-2.5-use-cases-and-prompts](https://github.com/cheercheung/awesome-magi-2.5-use-cases-and-prompts/blob/main/prompts/a-timed-neo-noir-action-sequence.md) · [原帖](https://x.com/OxbfnoHome/status/2126935935355162832) · 作者：@OxbfnoHome · 语言：en · 另见于：freebeatfit/awesome-magi-2-prompts (freebeatfit-2)
 
 <details>
 <summary>展开提示词</summary>

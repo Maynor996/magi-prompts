@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 13:34:39",
+  "generated_at": "2026-12-31 14:28:41",
   "sources": [
     {
       "id": "sandai-official-skill",
@@ -131,6 +131,66 @@
       "url": "https://github.com/MoonXW/magi-2.5",
       "files": 3,
       "entries": 3,
+      "status": "ok"
+    },
+    {
+      "id": "freebeatfit-2",
+      "owner": "freebeatfit",
+      "repo": "awesome-magi-2-prompts",
+      "model": "MAGI-2",
+      "label": "Awesome MAGI-2 Prompts (191 with previews)",
+      "license": "MIT; 提示词归原作者",
+      "url": "https://github.com/freebeatfit/awesome-magi-2-prompts",
+      "files": 1,
+      "entries": 191,
+      "status": "ok"
+    },
+    {
+      "id": "sandbase-magi2",
+      "owner": "sandbase-lab",
+      "repo": "awesome-magi-2",
+      "model": "MAGI-2",
+      "label": "Awesome MAGI-2 (curated videos & shared prompts)",
+      "license": "详见源仓库 LICENSE; 提示词归原作者",
+      "url": "https://github.com/sandbase-lab/awesome-magi-2",
+      "files": 1,
+      "entries": 83,
+      "status": "ok"
+    },
+    {
+      "id": "zty5678-magi2",
+      "owner": "zty5678",
+      "repo": "awesome-magi-2-prompts",
+      "model": "MAGI-2",
+      "label": "Curated MAGI-2 video prompts with real examples",
+      "license": "详见源仓库; 提示词归原作者",
+      "url": "https://github.com/zty5678/awesome-magi-2-prompts",
+      "files": 69,
+      "entries": 69,
+      "status": "ok"
+    },
+    {
+      "id": "jialedeng-magi2",
+      "owner": "JialeDeng",
+      "repo": "awesome-magi-2",
+      "model": "MAGI-2",
+      "label": "Awesome MAGI-2 (sample prompts)",
+      "license": "详见源仓库; 提示词归原作者",
+      "url": "https://github.com/JialeDeng/awesome-magi-2",
+      "files": 1,
+      "entries": 3,
+      "status": "ok"
+    },
+    {
+      "id": "ax3726-magi2",
+      "owner": "ax3726",
+      "repo": "magi2-ai-video-prompts",
+      "model": "MAGI-2",
+      "label": "MAGI-2 structured prompt templates (CSV)",
+      "license": "MIT; 模板归原作者",
+      "url": "https://github.com/ax3726/magi2-ai-video-prompts",
+      "files": 1,
+      "entries": 6,
       "status": "ok"
     }
   ]

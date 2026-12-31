@@ -9,7 +9,9 @@ entries into data/prompts.json, and regenerates README.md + catalog/*.md.
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
+import io
 import json
 import os
 import re
@@ -165,6 +167,8 @@ def list_files(src: dict) -> list[tuple[str, str]]:
     if len(candidates) > max_files:
         log(f" {src['id']}: {len(candidates)} files found, capping at {max_files}")
         candidates = candidates[:max_files]
+    if src.get("extra_files"):
+        candidates = sorted(set(candidates) | set(src["extra_files"]))
     return [(p, sha_map.get(p, "")) for p in candidates]
 
 
@@ -232,6 +236,20 @@ def raw_asset_url(src: dict, rel_path: str) -> str:
     if rel_path.startswith(("http://", "https://", "data:")):
         return rel_path
     return f"{RAW_BASE}/{src['owner']}/{src['repo']}/{src['branch']}/{rel_path.lstrip('/')}"
+
+
+def clean_sandbase_prompt(text: str) -> str:
+    """Extract the actual prompt from a shared social post body."""
+    text = (text or "").strip()
+    if not text:
+        return ""
+    for marker in ("Prompt 👇", "Prompt👇", "Prompt:", "提示词："):
+        idx = text.rfind(marker)
+        if idx >= 0:
+            candidate = re.sub(r"^[\s:：\-–—]+", "", text[idx + len(marker):].strip())
+            if len(candidate) >= 40:
+                return candidate
+    return text
 
 
 def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
@@ -339,11 +357,72 @@ def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
                 file_path=file_path,
                 image=pick(item, "thumbnail", "poster"),
             ))
+    elif fmt == "sandbase_videos":
+        items = data if isinstance(data, list) else data.get("videos", [])
+        for item in items:
+            if not item.get("promptShared") and not item.get("promptText"):
+                continue
+            author_obj = item.get("author") or {}
+            author = (author_obj.get("name") or author_obj.get("handle") or "") if isinstance(author_obj, dict) else str(author_obj)
+            entries.append(make_entry(
+                src,
+                title=local_text({"en": item.get("title"), "zh": item.get("title_zh")}) or pick(item, "title"),
+                prompt=clean_sandbase_prompt(pick(item, "promptText")),
+                category=pick(item, "category"),
+                author=author,
+                original_url=pick(item, "postUrl", "labUrl"),
+                file_path=file_path,
+                image=pick(item, "poster"),
+            ))
+    elif fmt == "generic_json_prompts":
+        items = data if isinstance(data, list) else (data.get("samples") or data.get("prompts") or data.get("cases") or [])
+        for item in items:
+            entries.append(make_entry(
+                src,
+                title=pick(item, "name", "title"),
+                prompt=pick(item, "prompt", "structured_prompt"),
+                category=pick(item, "category"),
+                language=pick(item, "language"),
+                author=pick(item, "author", "creator"),
+                original_url=pick(item, "source_url", "post_url"),
+                file_path=file_path,
+                image=raw_asset_url(src, pick(item, "image", "preview")),
+            ))
+    return [e for e in entries if e]
+
+
+def parse_csv_entries(src: dict, text: str, file_path: str) -> list[dict]:
+    entries = []
+    for row in csv.DictReader(io.StringIO(text)):
+        prompt = (row.get("prompt_template") or "").strip()
+        if prompt:
+            entries.append(make_entry(
+                src,
+                title=pick(row, "shot_type", "title"),
+                prompt=prompt,
+                category="template",
+                language="en",
+                file_path=file_path,
+                extra_tags=[f"{row[k]}s" for k in ("duration_sec",) if row.get(k)],
+            ))
     return [e for e in entries if e]
 
 
 def parse_markdown_entries(src: dict, text: str, file_path: str,
                            image_map: dict | None = None) -> list[dict]:
+    if src["format"] == "zty5678_prompt_txt":
+        meta = (image_map or {}).get(file_path, {})
+        entry = make_entry(
+            src,
+            title=pick(meta, "title", default=Path(file_path).stem.replace("-", " ").title()),
+            prompt=text,
+            category=pick(meta, "category"),
+            author=pick(meta, "author"),
+            original_url=pick(meta, "original_prompt_post_url", "original_video_post_url"),
+            file_path=file_path,
+            image=pick(meta, "poster_url"),
+        )
+        return [entry] if entry else []
     title = ""
     for line in text.splitlines():
         m = re.match(r"^#\s+(.+?)\s*$", line)
@@ -645,13 +724,18 @@ def main() -> int:
                 try:
                     layout = json.loads(layout_path.read_text(encoding="utf-8"))
                     cases = layout.get("cases", layout) if isinstance(layout, dict) else layout
-                    image_map = {c["slug"]: c for c in cases if isinstance(c, dict) and c.get("slug")}
+                    if cases and isinstance(cases[0], dict) and cases[0].get("prompt_file"):
+                        image_map = {c["prompt_file"]: c for c in cases if isinstance(c, dict) and c.get("prompt_file")}
+                    else:
+                        image_map = {c["slug"]: c for c in cases if isinstance(c, dict) and c.get("slug")}
                 except Exception as exc:  # noqa: BLE001
                     log(f" LAYOUT ERROR {src['id']}: {exc}")
         for file_path, content in files:
             try:
-                if src["format"] == "markdown_prompts":
+                if src["format"] in ("markdown_prompts", "zty5678_prompt_txt"):
                     entries.extend(parse_markdown_entries(src, content, file_path, image_map))
+                elif src["format"] == "csv_templates":
+                    entries.extend(parse_csv_entries(src, content, file_path))
                 else:
                     entries.extend(parse_json_entries(src, content, file_path))
             except Exception as exc:  # noqa: BLE001
